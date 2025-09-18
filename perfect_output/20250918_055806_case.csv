@@ -1,0 +1,863 @@
+product_name,product_sku,product_price,brand,model,form_factor,mainboard_support,vga_support,cpu_cooler_support,power_supply_support,front_io,expansion_slots,drive_bays_support,fan_installment,fan_support,radiator_support,color,dimensions_DWH,weight,warranty,scrap_url,scrap_date,category
+PLENTY,SKU-128446,1090.0,PLENTY,G15,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",265mm,160mm,ATX PSU,"1 x USB-A 3.0
+2 x USB-A 2.0
+1 x Headphone jack
+1 x Microphone Jack",6 Slots,"3.5"" x2 , 2.5"" x2",120mm x3 RGB Fans,"Front : 3 x 120mm
+Top : 2 x 120mm
+Rear : 1 x 120mm","Front : 240mm
+Top : 240mm
+Rear : 120mm",BLACK,185 x 332 x 413 mm,N/A,1 Year,https://ihavecpu.com/product/4569/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-plenty-g15-(black)(atx),2025-09-18 05:34:04.304524+07:00,Case
+iHAVECPU,SKU-240317863,1290.0,iHAVECPU,INFINITY MINI,Mini-Tower,"Mini-ITX
+Micro-ATX",330mm,155mm,ATX PSU,"1 x USB-A 3.0
+2 x USB-A 2.0
+1 x Headphone jack
+1 x Microphone Jack
+1 x Power Button
+1 x Reset Button
+1 x LED Button",4 Slots,3.5,120mm x3 RGB Fans,"Top : 2 x 120mm or 2 x 140mm
+Side : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm or 2 x 140mm","Top : 240,280mm
+Side : 240,280mm
+Rear : 120mm
+Bottom : 240,280mm",BLACK,336 x 270 x 350 mm,N/A,1 Year,https://ihavecpu.com/product/17863/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ihavecpu-infinity-mini-(black)(matx)-(1y),2025-09-18 05:34:08.533617+07:00,Case
+GIGABYTE,SKU-240922869,1290.0,GIGABYTE,C102,Mid-Tower,"Mini-ITX
+Micro-ATX",410mm,165mm,ATX PSU,"2 x USB-A 3.0
+1 x Audio In & Out",5 Slots,"3.5"" x1, 2.5""x2",120mm x2 Fans,"Front : 3 x 120mm or 2 x 140mm
+Top : 3 x 120mm or 2 x 140mm
+Side : 2 x 120mm
+Rear : 1 x 120mm","Front : 360mm
+Top : 360mm
+Side : 240mm
+Rear : 120mm",BLACK,450 x 210 x 450 mm,5.79 Kg,1 Year,https://ihavecpu.com/product/22869/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-gigabyte-c102-glass-(black)(matx)-(1y),2025-09-18 05:34:12.616971+07:00,Case
+GIGABYTE,SKU-240922870,1290.0,GIGABYTE,C102,Mid-Tower,"Mini-ITX
+Micro-ATX",410mm,165mm,ATX PSU,"2 x USB-A
+1 x Audio Out / Mic-in",5 Slots,"3.5"" x1, 2.5""x2",120mm x2 Fans,"Front : 3 x 120mm or 2 x 140mm
+Top : 3 x 120mm or 2 x 140mm
+Side : 2 x 120mm
+Rear : 1 x 120mm","Front : 360mm
+Top : 360mm
+Side : 240mm
+Rear : 120mm",WHITE,450 x 210 x 450 mm,5.79 Kg,1 Year,https://ihavecpu.com/product/22870/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-gigabyte-c102-glass-ice-(white)(matx)-(1y),2025-09-18 05:34:16.670591+07:00,Case
+iHAVECPU,SKU-250432447,1290.0,iHAVECPU,OM01,Mini-Tower,"Mini-ITX
+Micro-ATX",315mm,180mm,ATX PSU,"1 x USB 3.0 Type-A Port
+1 x USB-A 1.0
+1 x Audio In & Out",4 Slots,"3.5"" x1+1 , 2.5"" x1",3FANS ARGB,"Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Top : 240mm
+Rear : 120mm",BLACK,218 x 330 x 380 mm,3.5 kg,1 Year,https://ihavecpu.com/product/32447/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ihavecpu-om01-(black)(matx)-(1y),2025-09-18 05:35:09.431394+07:00,Case
+iHAVECPU,SKU-250432448,1290.0,iHAVECPU,OM01,Mini-Tower,"Mini-ITX
+Micro-ATX",315mm,180mm,ATX PSU,"1 x USB 3.0 Type-A Port
+1 x USB-A 1.0
+1 x Audio In & Out",4 Slots,"3.5"" x1+1 , 2.5"" x1",3FANS ARGB,"Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Top : 240mm
+Rear : 120mm",WHITE,218 x 330 x 380 mm,3.5 kg,1 Year,https://ihavecpu.com/product/32448/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ihavecpu-om01-(white)(matx)-(1y),2025-09-18 05:35:13.493534+07:00,Case
+-,SKU-15745,1390.0,SAMA,SAMA GZS,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",330mm,177mm,ATX PSU,"1 x USB-A 3.0
+2 x USB-A 2.0
+1 x Audio Out / Mic-in
+1 x Power Button
+1 x LED Button",7 Slots,"3.5"" x2 , 2.5"" x2",120mm x4 RGB Fans,"Front : 3 x 120mm
+Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm","Front : 120,240,280,360mm
+Top : 240mm
+Rear : 120mm",WHITE,383 x 215 x 465 mm,5.7 kg,1 Year,https://ihavecpu.com/product/10852/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-sama-gzs-white-(atx),2025-09-18 05:35:41.979147+07:00,Case
+iHAVECPU,SKU-240720947,1490.0,iHAVECPU,G390,Mini-Tower,"Mini-ITX
+Micro-ATX",380mm,165mm,ATX PSU,"1 x USB 3.0 Type-A Port
+1 x USB-A 1.0
+1 x Audio In & Out",5 Slots,"3.5"" x1 , 2.5""x2",120mm x3 ARGB Fans,"Top : 3 x 120mm
+Side : 2 x 120mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm","Side : 240mm
+Rear : 120mm",BLACK,395 x 228 x 415 mm,4.1 kg,1 Year,https://ihavecpu.com/product/20947/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ihavecpu-g390-v2-(black)(matx)-(1y),2025-09-18 05:36:43.140612+07:00,Case
+iHAVECPU,SKU-240720948,1490.0,iHAVECPU,G390,Mini-Tower,"Mini-ITX
+Micro-ATX",380mm,165mm,ATX PSU,"1 x USB 3.0 Type-A Port
+1 x USB-A 1.0
+1 x Audio In & Out",5 Slots,"3.5"" x1 , 2.5""x2",120mm x3 ARGB Fans,"Top : 3 x 120mm
+Side : 2 x 120mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm","Side : 240mm
+Rear : 120mm",WHITE,395 x 228 x 415 mm,4.1 kg,1 Year,https://ihavecpu.com/product/20948/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ihavecpu-g390-v2-(white)(matx)-(1y),2025-09-18 05:36:47.231499+07:00,Case
+iHAVECPU,SKU-250432445,1490.0,iHAVECPU,OA01,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",315mm,180mm,ATX PSU,"1 x USB 3.0 Type-A Port
+1 x USB-A 1.0
+1 x Audio In & Out",7 Slots,"3.5"" x1+1 , 2.5"" x1",120mm x3 ARGB Fans,"Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Top : 240mm
+Rear : 120mm",BLACK,330 x 218 x 445 mm,3.5 kg,1 Year,https://ihavecpu.com/product/32445/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ihavecpu-oa01-(black)(atx)-(1y),2025-09-18 05:38:53.157927+07:00,Case
+iHAVECPU,SKU-250432446,1490.0,iHAVECPU,OA01,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",315mm,180mm,ATX PSU,"1 x USB 3.0 Type-A Port
+1 x USB-A 1.0
+1 x Audio In & Out",7 Slots,"3.5"" x1+1 , 2.5"" x1",120mm x3 ARGB Fans,"Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Top : 240mm
+Rear : 120mm",WHITE,330 x 218 x 445 mm,3.5 kg,1 Year,https://ihavecpu.com/product/32446/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ihavecpu-oa01-(white)(atx)-(1y),2025-09-18 05:38:57.268471+07:00,Case
+iHAVECPU,SKU-250735618,1490.0,iHAVECPU,IHC R07 ARGB,Mini-Tower,"Mini-ITX
+Micro-ATX",330mm,175mm,ATX PSU,"1 x USB-A 3.0
+1 x USB-A 1.1
+1 x Audio In & Out",4 Slots,"3.5"" x 2 , 2.5"" x 1",120mm x3 ARGB Fans,"Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Top : 240,280mm
+Rear : 120mm",BLACK,365 x 220 x 395 mm.,4.0 kg,1 Year,https://ihavecpu.com/product/35618/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ihavecpu-ihc-r07-argb-(black)(matx)-(1y),2025-09-18 05:39:01.473480+07:00,Case
+iHAVECPU,SKU-250735619,1490.0,iHAVECPU,IHC R07 ARGB,Mini-Tower,"Mini-ITX
+Micro-ATX",330mm,175mm,ATX PSU,"1 x USB-A 3.0
+1 x USB-A 1.1
+1 x Audio In & Out",4 Slots,"3.5"" x 2 , 2.5"" x 1",120mm x3 ARGB Fans,"Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Top : 240,280mm
+Rear : 120mm",WHITE,365 x 220 x 395 mm.,4.0 kg,1 Year,https://ihavecpu.com/product/35619/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ihavecpu-ihc-r07-argb-(white)(matx)-(1y),2025-09-18 05:39:05.651451+07:00,Case
+OCYPUS,SKU-250837630,1490.0,OCYPUS,GAMMA C52 ARGB,Mini-Tower,"Mini-ITX
+Micro-ATX",425mm,170mm,ATX,"1 x USB-A 3.0
+2 x USB-A 2.0
+1 x HD Audio",5 Slots,"3.5"" x1+1 , 2.5"" x1",120mm x3 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 2 x 120mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm","Top : 240,360mm
+Side : 240mm",WHITE,434 x 218 x 414 mm,6.2 kg,2 Years,https://ihavecpu.com/product/37630/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ocypus-x-ihavecpu-gamma-c52-argb-(white)(matx)-(2y),2025-09-18 05:39:09.679651+07:00,Case
+OCYPUS,SKU-250837636,1490.0,OCYPUS,GAMMA C52 ARGB,Mini-Tower,"Mini-ITX
+Micro-ATX",425mm,170mm,ATX,"1 x USB-A 3.0
+2 x USB-A 2.0
+1 x HD Audio",5 Slots,"3.5"" x1+1 , 2.5"" x1",120mm x3 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 2 x 120mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm","Top : 240,360mm
+Side : 240mm",BLACK,434 x 218 x 414 mm,6.2 kg,2 Years,https://ihavecpu.com/product/37636/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ocypus-x-ihavecpu-gamma-c52-argb-(black)(matx)-(2y),2025-09-18 05:39:22.088681+07:00,Case
+MSI,SKU-140015,1590.0,MSI,FORGE M100R,Mid-Tower,"Mini-ITX
+Micro-ATX",300mm,160mm,ATX PSU,"1 x USB-A 3.2 Gen 1
+2 x USB-A 2.0
+1 x Audio Out
+1 x Microphone Jack",4 Slots,"3.5"" x2 , 2.5"" x 2",120mm x4 ARGB Fans,"Front : 3 x 120mm
+Top : 2 x 120mm
+Rear : 1 x 120mm","Front : 120,240mm
+Top : 120,240mm
+Rear : 120mm",BLACK,388 x 200 x 423 mm,N/A,1 Year,https://ihavecpu.com/product/4257/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-msi-mag-forge-m100r-(black)(matx)-(1y),2025-09-18 05:39:26.105076+07:00,Case
+MSI,SKU-250432084,1590.0,MSI,MAG FORGE M100R,Mid-Tower,"Mini-ITX
+Micro-ATX",300mm,160mm,ATX,"1 x USB-A 3.2 Gen 1
+2 x USB-A 2.0
+1 x Audio Out
+1 x Microphone Jack",4 Slots,"3.5"" x1 3.5""/2.5"" x1 , 2.5"" x2",120mm x4 Fans,"Front : 3 x 120mm
+Top : 2 x 120mm
+Rear : 1 x 120mm","Front : 120,240mm
+Top : 120,240mm
+Rear : 120mm",WHITE,388 x 200 x 423 mm,4.1 kg,1 Year,https://ihavecpu.com/product/32084/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-msi-mag-forge-m100r-(white)(matx)-(1y),2025-09-18 05:39:54.504117+07:00,Case
+ANTEC,SKU-250634905,1590.0,ANTEC,AX83 RGB EXTREME,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",300mm,165mm,ATX PSU,"2 x USB-A 2.0
+1 x USB-A 3.0
+1 x Audio Out / Mic-in
+1 x Power Button
+1 x Reset Button
+1 x LED Button",7 Slots,"2.5"" x2
+3.5"" x1",120mm x6 RGB Fans,"Front : 3 x 120mm or 3 x 140mm
+Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Front : 120,140,240,280,360mm
+Top : 120,240mm
+Rear : 120mm",BLACK,380 x 218 x 486 mm,5.8 Kg,1 Year,https://ihavecpu.com/product/34905/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-antec-ax83-rgb-extreme-(black)-(e-atx)-(1y),2025-09-18 05:39:58.545936+07:00,Case
+OCYPUS,SKU-250837632,1790.0,OCYPUS,GAMMA C72 ARGB,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",425mm,170mm,ATX,"1 x USB-A 3.0
+2 x USB-A 2.0
+1 x Audio Out
+1 x Microphone Jack",7 Slots,"3.5"" x2
+2.5"" x1+1",120mm x4 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm","Top : 240,360mm
+Side : 240mm",WHITE,434 x 218 x 454 mm,7.1 kg,2 Years,https://ihavecpu.com/product/37632/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ocypus-x-ihavecpu-gamma-c72-argb-(white)(atx)-(2y),2025-09-18 05:43:25.776717+07:00,Case
+OCYPUS,SKU-250837635,1790.0,OCYPUS,GAMMA C72 ARGB,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",425mm,170mm,ATX,"1 x USB-A 3.0
+2 x USB-A 2.0
+1 x Audio Out
+1 x Microphone Jack",7 Slots,"3.5"" x2
+2.5"" x1+1",120mm x4 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm","Top : 240,360mm
+Side : 240mm",BLACK,434 x 218 x 454 mm,7.1 kg,2 Years,https://ihavecpu.com/product/37635/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-ocypus-x-ihavecpu-gamma-c72-argb-(black)(atx)-(2y),2025-09-18 05:43:29.817117+07:00,Case
+DEEPCOOL,SKU-250837024,1890.0,DEEPCOOL,CH160 PLUS,Mid-Tower,"Mini-ITX
+Micro-ATX",342mm,164mm,"ATX, SFX, SFX - L","2 x USB-A 3.0
+1 x USB-C Gen 2
+1 x Audio Out / Mic-in",4 Slots,"3.5"" x1 , 2.5"" x1+1",NONE,"Front : 1 x 120mm or 1 x 140mm
+Top : 2 x 120mm
+Rear : 1 x 120mm","Top : 120,240mm
+Rear : 120mm",BLACK,375 x 195 x 323.5 mm,4.2 kg,1 Year,https://ihavecpu.com/product/37024/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-deepcool-ch160-plus-(black)(matx)-(1y),2025-09-18 05:44:22.543550+07:00,Case
+NZXT,SKU-250634541,1990.0,NZXT,CC-H31FW-01,Mini-Tower,"Mini-ITX
+Micro-ATX",377mm,170mm,ATX PSU,"1 x USB-A 3.2
+1 x USB-C 3.2 Gen 2×2
+1 x Power Button",4 Slots,"3.5"" x1
+2.5"" x1+2",120mm x1 Fan,"Front : 2 x 120mm or 2 x 140mm
+Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Front : 280mm
+Top : 240mm",WHITE,389 x 225 x 400 mm,4.8 kg,2 Years,https://ihavecpu.com/product/34541/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h3-flow-2025-(white)(cc-h31fw-01)(matx)-(2y),2025-09-18 05:44:26.623834+07:00,Case
+ASUS,SKU-250837797,2190.0,ASUS,A31,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",380mm,165mm,ATX PSU,"1 x USB-C 3.2 Gen 2×2
+2 x USB-A 3.2 Gen 1
+1 x Mic-in/Headphone-out combo",7 Slots,"3.5""/2.5"" x2",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 3 x 120mm","Top : 120,140,240,280,360mm
+Rear : 120mm",BLACK,435 x 238 x 511 mm,8.2 kg,2 Years,https://ihavecpu.com/product/37797/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-asus-a31-tempered-glass-(black)(atx)-(2y),2025-09-18 05:44:30.662436+07:00,Case
+DEEPCOOL,SKU-250330929,2290.0,DEEPCOOL,CH260,Mid-Tower,"Mini-ITX
+Micro-ATX",388/413mm,174mm,ATX,"1 x USB-C Gen 2
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",4 Slots,"3.5"" x 1 , 2.5"" x 1",NONE,"Front : 2 x 120mm
+Top : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm","Top : 120,240,360mm
+Rear : 120mm",BLACK,438 x 225 x 312.5 mm,5.3 kg,1 Year,https://ihavecpu.com/product/30929/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-deepcool-ch260-(black)(matx)-(1y),2025-09-18 05:44:34.705341+07:00,Case
+ASUS,SKU-250837798,2290.0,ASUS,A31,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",380mm,165mm,ATX PSU,"1 x USB-C 3.2 Gen 2×2
+2 x USB-A 3.2 Gen 1
+1 x Mic-in/Headphone-out combo",7 Slots,"3.5""/2.5"" x2",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 3 x 120mm","Top : 120,140,240,280,360mm
+Rear : 120mm",WHITE,435 x 238 x 511 mm,8.2 kg,2 Years,https://ihavecpu.com/product/37798/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-asus-a31-tempered-glass-(white)(atx)-(2y),2025-09-18 05:44:38.717598+07:00,Case
+GIGABYTE,SKU-240821751,2390.0,GIGABYTE,FIGHTER CSAZ-290,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",400mm,170mm,ATX PSU,"USB 3.0 Type-A(x2) , USB 3.1 Type-C(x1) , Speaker (x1) , Mic-in (x1) Power , LED Switch",7 Slots,"3.5"" x2 , 2.5"" x2",120mm x4 RGB Fans,"Front : 3 x 120mm
+Top : 3 x 120mm
+Rear : 1 x 120mm","Front : 240,280,360mm
+Top : 240,280,360mm
+Rear : 120mm",BLACK,530 x 282 x 530 mm,7.8 kg,2 Years,https://ihavecpu.com/product/21751/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-gigabyte-c301g-glass-v2-(black)(e-atx)-(2y),2025-09-18 05:44:42.720586+07:00,Case
+DEEPCOOL,SKU-241024762,2390.0,DEEPCOOL,CH170,Mini-Tower,Mini-ITX,305mm,172mm,"ATX, SFX, SFX - L","1 x USB-C Gen 2
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",3 Slots,"3.5"" x1 , 2.5""x1",NONE,"Top : 1 x 120mm
+Side : 2 x 120mm
+Rear : 2 x 120mm
+Bottom : 1 x 120mm",Side : 240mm,BLACK,250 x 200 x 380 mm,3.4 kg,1 Year,https://ihavecpu.com/product/24762/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-deepcool-ch170-digital-(black)(mini-itx)-(1y),2025-09-18 05:44:46.717213+07:00,Case
+DEEPCOOL,SKU-250330936,2390.0,DEEPCOOL,CH260 WH,Mid-Tower,"Mini-ITX
+Micro-ATX",388/413mm,174mm,ATX,"1 x USB-C Gen 2
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",4 Slots,"3.5"" x 1 , 2.5"" x 1",NONE,"Front : 2 x 120mm
+Top : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm","Top : 120,240,360mm
+Rear : 120mm",WHITE,438 x 225 x 312.5 mm,5.3 kg,1 Year,https://ihavecpu.com/product/30936/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-deepcool-ch260-(white)(matx)-(1y),2025-09-18 05:45:23.603613+07:00,Case
+GIGABYTE,SKU-06853,2490.0,GIGABYTE,C301 GLASS V2,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",400mm,170mm,ATX PSU,"1 x USB-C 3.1 Gen 2
+2 x USB-A 3.0
+1 x Audio In & Out
+1 x LED Button",7 Slots,"3.5"" x2 , 2.5"" x2",120mm x4 ARGB PWM Fans,"Front : 3 x 120mm or 3 x 140mm
+Top : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm","Front : 360mm
+Top : 360mm
+Rear : 120mm",WHITE,473 x 220 x 486 mm,7.8 kg,2 Years,https://ihavecpu.com/product/6853/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-gigabyte-c301-glass-v2-(white)(e-atx),2025-09-18 05:45:27.638873+07:00,Case
+GIGABYTE,SKU-240619692,2490.0,GIGABYTE,C301 GLASS V2,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",400mm,170mm,ATX PSU,USB 3.1 Gen2 Type-C x1/ USB 3.0 x2 / Audio In & Out (supports HD Audio) / LED Switch,7 Slots,"3.5"" x2 , 2.5"" x2",120mm x4 RGB Fans,"Rear : 1 x 120mm
+Front : 3 x 120mm
+Top : 3 x 120mm","Front : 240,280,360mm
+Top : 240,280,360mm
+Rear : 120mm",WHITE,486 x 220 x 473 mm.,9.0 kg,2 Years,https://ihavecpu.com/product/19692/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-gigabyte-c301g-glass-v2-(white)(e-atx)-(2y),2025-09-18 05:45:31.665727+07:00,Case
+GIGABYTE,SKU-240923030,2490.0,GIGABYTE,C500 PANORAMIC STEALTH,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",410mm,176mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.0
+1 x Audio In & Out",7 Slots,"3.5"" x2, 2.5""x2",120mm x4 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 3 x 120mm","Top : 360mm
+Side : 360mm
+Rear : 140mm",BLACK,520 x 318 x 560 mm,8.1 kg,1 Year,https://ihavecpu.com/product/23030/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-gigabyte-c500-panoramic-stealth-(black)(atx)-(1y),2025-09-18 05:45:35.710079+07:00,Case
+GIGABYTE,SKU-240923031,2490.0,GIGABYTE,C500 PANORAMIC STEALTH,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",410mm,176mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.0
+1 x Audio In & Out",7 Slots,"3.5"" x2, 2.5""x2",120mm x4 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 3 x 120mm","Top : 360mm
+Side : 360mm
+Rear : 140mm",SNOW WHITE,520 x 318 x 560 mm,8.1 kg,1 Year,https://ihavecpu.com/product/23031/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-gigabyte-c500-panoramic-stealth-ice-(white)(atx)-(1y),2025-09-18 05:45:39.736099+07:00,Case
+DEEPCOOL,SKU-241024764,2490.0,DEEPCOOL,CH170,Mini-Tower,Mini-ITX,305mm,172mm,"ATX, SFX, SFX - L","1 x USB-C Gen 2
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",3 Slots,"3.5"" x1 , 2.5""x1",NONE,"Top : 1 x 120mm
+Side : 2 x 120mm
+Rear : 2 x 120mm
+Bottom : 1 x 120mm",Side : 240mm,WHITE,250 x 200 x 380 mm,3.4 kg,1 Year,https://ihavecpu.com/product/24764/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-deepcool-ch170-digital-(white)(mini-itx)-(1y),2025-09-18 05:45:43.773238+07:00,Case
+CORSAIR,SKU-240620107,2190.0,CORSAIR,3500X,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",410mm,170mm,ATX PSU,"USB 3.2 Gen 2 Type-C, (2x) USB 3.2 Gen 1 Type-A, (1x) Audio in/out",7 Slots + 4vertical,"3.5"" x2 , 2.5"" x2",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm or 1 x 140mm","Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120mm",BLACK,460 x 240 x 506 mm,9.71 kg,2 Years,https://ihavecpu.com/product/20107/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-3500x-tempered-glass-(black)(atx)-(2y),2025-09-18 05:46:36.527069+07:00,Case
+CORSAIR,SKU-240620108,2190.0,CORSAIR,3500X,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",410mm,170mm,ATX PSU,"USB 3.2 Gen 2 Type-C, (2x) USB 3.2 Gen 1 Type-A, (1x) Audio in/out",7 Slots + 4vertical,"3.5"" x2 , 2.5"" x2",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm or 1 x 140mm","Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120mm",WHITE,460 x 240 x 506 mm,10.54 kg,2 Years,https://ihavecpu.com/product/20108/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-3500x-tempered-glass-(white)(atx)-(2y),2025-09-18 05:46:40.592450+07:00,Case
+MSI,SKU-240923156,2590.0,MSI,MAG FORGE 320R AIRFLOW,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",390mm,160mm,ATX PSU,"2 x USB-A 3.2 Gen 1
+1 x Audio Out
+1 x Microphone Jack
+1 x LED Button",7 Slots,"2.5"" 2 x 2.5"" / 3.5""",120mm x4 ARGB Fans,"Front : 3 x 120mm or 2 x 140mm
+Top : 3 x 120mm or 2 x 140mm
+Side : 2 x 120mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Front : 120,140,240mm
+Top : 120,240,280,360mm
+Rear : 120mm",WHITE,472.5 x 210 x 498 mm,7.05 kg,1 Year,https://ihavecpu.com/product/23156/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-msi-mag-forge-320r-airflow-(white)(atx)-(1y),2025-09-18 05:47:17.494411+07:00,Case
+NZXT,SKU-250127242,2890.0,NZXT,CC-H52FW-01,Mid-Tower,"E-ATX (Up to 277 mm wide)
+ATX
+Mini-ITX
+Micro-ATX",410mm,170mm,"ATX, SFX, SFX - L","1 x USB-C 3.2 Gen 2×2
+1 x USB-A 3.2
+1 x Headphone jack",7 Slots,"3.5"" x1 , 2.5"" x2",1 x F120Q (Case Version included),"Front : 3 x 120mm or 2 x 140mm
+Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Front : 360mm
+Top : 240mm",WHITE,430 x 225 x 465 mm,7.28 kg,2 Years,https://ihavecpu.com/product/27242/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h5-flow-2024-(white)(e-atx)-(2y),2025-09-18 05:48:10.208864+07:00,Case
+DEEPCOOL,SKU-250330935,2890.0,DEEPCOOL,CH270 DIGITAL,Mid-Tower,"Mini-ITX
+Micro-ATX",388/413mm,174mm,ATX,"1 x USB-C Gen 2
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",4 Slots,"3.5"" x 1 , 2.5"" x 1",NONE,"Top : 2 x 120mm
+Side : 3 x 120mm or 2 x 140mm
+Bottom : 1 x 120mm","Side : 120,240,360mm
+Bottom : 120mm",BLACK,296 x 225 x 486 mm,5.8 Kg,1 Year,https://ihavecpu.com/product/30935/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-deepcool-ch270-digital-(black)(matx)-(1y),2025-09-18 05:48:14.229977+07:00,Case
+CORSAIR,SKU-250228422,2750.0,CORSAIR,FRAME 4000D,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",430mm,170mm,ATX,"2 x USB-A 3.2 Gen 1
+1 x USB-C 3.2 Gen 2
+1 x Audio Out / Mic-in",7 Horizontal or 3 Vertical,"3.5"" x2 , 2.5"" x 4",NONE,"Front : 3 x 120mm or 2 x 140mm
+Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 2 x 120mm","Front : 240,280,360mm
+Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120,140mm",BLACK,490 x 239 x 486 mm,10.05 kg,2 Years,https://ihavecpu.com/product/28422/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-frame-4000d-tempered-glass-(black)(e-atx)-(2y),2025-09-18 05:48:18.287405+07:00,Case
+CORSAIR,SKU-250228423,2750.0,CORSAIR,FRAME 4000D,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",430mm,170mm,ATX,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio Out / Mic-in",7 Horizontal or 3 Vertical,"3.5"" x2 , 2.5"" x 4",NONE,"Front : 3 x 120mm or 2 x 140mm
+Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 2 x 120mm","Front : 240,280,360mm
+Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120,140mm",WHITE,490 x 239 x 486 mm,10.05 kg,2 Years,https://ihavecpu.com/product/28423/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-frame-4000d-tempered-glass-(white)(e-atx)-(2y),2025-09-18 05:48:22.343961+07:00,Case
+DEEPCOOL,SKU-250330937,2990.0,DEEPCOOL,CH270 DIGITAL WH,Mid-Tower,"Mini-ITX
+Micro-ATX",388/413mm,174mm,ATX,"1 x USB-C Gen 2
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",4 Slots,"3.5"" x 1 , 2.5"" x 1",NONE,"Top : 2 x 120mm
+Side : 3 x 120mm or 2 x 140mm
+Bottom : 1 x 120mm","Side : 120,240,360mm
+Bottom : 120mm",WHITE,296 x 225 x 486 mm,5.8 Kg,1 Year,https://ihavecpu.com/product/30937/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-deepcool-ch270-digital-(white)(matx)-(1y),2025-09-18 05:48:50.721822+07:00,Case
+ASUS,SKU-250634704,2990.0,ASUS,A31 PLUS,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",380mm,165mm,ATX PSU,"2 x USB-A 3.2 Gen 1
+1 x USB-C 3.2 Gen 2×2
+1 x Headphone jack",7 Slots,"3.5""/2.5"" x2",120mm x4 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Side : 3 x 120mm
+Bottom : 3 x 120mm","Top : 120,140,240,280,360mm
+Rear : 120mm",BLACK,435 x 238 x 511 mm,9.1 kg,2 Years,https://ihavecpu.com/product/34704/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-asus-a31-plus-tempered-glass-argb-(black)(atx)-(2y),2025-09-18 05:48:54.724901+07:00,Case
+ASUS,SKU-250634705,2990.0,ASUS,A31 PLUS,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",380mm,165mm,ATX PSU,"2 x USB-A 3.2 Gen 1
+1 x USB-C 3.2 Gen 2×2
+1 x Headphone jack",7 Slots,"3.5""/2.5"" x2",120mm x4 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Side : 3 x 120mm
+Bottom : 3 x 120mm","Top : 120,140,240,280,360mm
+Rear : 120mm",WHITE,435 x 238 x 511 mm,9.1 kg,2 Years,https://ihavecpu.com/product/34705/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-asus-a31-plus-tempered-glass-argb-(white)(atx)-(2y),2025-09-18 05:48:58.863931+07:00,Case
+NZXT,SKU-05985,2690.0,NZXT,H5 FLOW,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",365mm,165mm,ATX PSU,"1 x USB-C 3.2
+1 x USB-A 3.2
+1 x Audio Out / Mic-in",7 Slots,"3.5"" x1 , 2.5"" x1+1",120mm x2 Fans,"Front : 2 x 120mm or 2 x 140mm
+Top : 2 x 120mm
+Rear : 1 x 120mm
+Bottom : 1 x 120mm","Front : 120,140,240,280mm
+Top : 120,240mm
+Rear : 120mm",WHITE,446 x 227 x 464 mm,7.01 kg,2 Years,https://ihavecpu.com/product/5985/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h5-flow-(white)(atx)-(2y),2025-09-18 05:49:35.686258+07:00,Case
+CORSAIR,SKU-240620109,2790.0,CORSAIR,3500X,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",410mm,170mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",7 Slots + 4vertical,"3.5"" x2 , 2.5"" x2",120mm x3 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm or 1 x 140mm","Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120mm",BLACK,460 x 240 x 506 mm,10.54 kg,2 Years,https://ihavecpu.com/product/20109/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-3500x-argb-tempered-glass-(black)(e-atx)-(2y),2025-09-18 05:49:39.734021+07:00,Case
+CORSAIR,SKU-240620110,2790.0,CORSAIR,3500X,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",410mm,170mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",7 Slots + 4vertical,"3.5"" x2 , 2.5"" x2",120mm x3 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm or 1 x 140mm","Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120mm",WHITE,460 x 240 x 506 mm,10.54 kg,2 Years,https://ihavecpu.com/product/20110/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-3500x-argb-tempered-glass-(white)(e-atx)-(2y),2025-09-18 05:49:43.773602+07:00,Case
+LIAN LI,SKU-241024430,3550.0,LIAN LI,O11VPX Black,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",408mm,164mm,ATX PSU,"1 x USB-C 3.1
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",6+1 Slots,"3.5"" x 2 , 2.5"" 2",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm
+Rear : 2 x 120mm
+Bottom : 3 x 120mm","Top : 240,280,360mm
+Side : 240,360mm
+Bottom : 240,360mm",BLACK,447 x 287 x 446 mm,N/A,1 Year,https://ihavecpu.com/product/24430/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-lian-li-o11-vision-compact-(black)(atx)-(1y),2025-09-18 05:49:47.808549+07:00,Case
+LIAN LI,SKU-241024431,3550.0,LIAN LI,O11VPW White,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",408mm,164mm,ATX PSU,"1 x USB-C 3.1
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",6+1 Slots,"3.5"" x 2 , 2.5"" 2",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm
+Rear : 2 x 120mm
+Bottom : 3 x 120mm","Top : 240,280,360mm
+Side : 240,360mm
+Bottom : 240,360mm",WHITE,447 x 287 x 446 mm,N/A,1 Year,https://ihavecpu.com/product/24431/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-lian-li-o11-vision-compact-(white)(atx)-(1y),2025-09-18 05:49:51.862977+07:00,Case
+CORSAIR,SKU-250228424,3290.0,CORSAIR,FRAME 4000D,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",430mm,170mm,ATX,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",7 Horizontal or 3 Vertical,"3.5"" x2 , 2.5"" x 4",120mm x3 ARGB Fans,"Front : 3 x 120mm or 2 x 140mm
+Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 2 x 120mm","Front : 240,280,360mm
+Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120mm",BLACK,490 x 239 x 486 mm,10.38 kg,2 Years,https://ihavecpu.com/product/28424/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-frame-4000d-rs-argb-(black)(e-atx)-(2y),2025-09-18 05:49:55.924749+07:00,Case
+CORSAIR,SKU-250228425,3290.0,CORSAIR,FRAME 4000D,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",430mm,170mm,ATX,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",7 Horizontal or 3 Vertical,"3.5"" x2 , 2.5"" x 4",120mm x3 ARGB Fans,"Front : 3 x 120mm or 2 x 140mm
+Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 2 x 120mm","Front : 240,280,360mm
+Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120,140mm",WHITE,490 x 239 x 486 mm,10.38 kg,2 Years,https://ihavecpu.com/product/28425/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-frame-4000d-rs-argb-(white)(e-atx)-(2y),2025-09-18 05:49:59.999633+07:00,Case
+NZXT,SKU-14104,3890.0,NZXT,H6 FLOW,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",365mm,163mm,ATX PSU,"1 x USB-C 3.2 Gen 2×2 20Gbps
+2 x USB-A 3.2 Gen 1
+1 x Headphone jack",7 Slots,"3.5"" x1 , 2.5"" x2",120mm x3 Fans,"Front : 3 x 120mm
+Top : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 140mm","Top : 360mm
+Rear : 120mm",BLACK,415 x 287 x 435 mm,9.4 kg,2 Years,https://ihavecpu.com/product/10823/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h6-flow-(black)(atx)-cc-h61fb-01,2025-09-18 05:50:04.114713+07:00,Case
+NZXT,SKU-14103,3890.0,NZXT,H6 FLOW,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",365mm,163mm,ATX PSU,"1 x USB-C 3.2 Gen 2×2 20Gbps
+2 x USB-A 3.2 Gen 1
+1 x Headphone jack",7 Slots,"3.5"" x1 , 2.5"" x2",120mm x3 Fans,"Front : 3 x 120mm
+Top : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 140mm","Top : 360mm
+Rear : 120mm",WHITE,415 x 287 x 435 mm,9.4 kg,2 Years,https://ihavecpu.com/product/10824/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h6-flow-(white)(atx)-cc-h61fw-01,2025-09-18 05:50:08.200929+07:00,Case
+NZXT,SKU-250127243,3990.0,NZXT,CC-H52FW-R1,Mid-Tower,"E-ATX (Up to 277 mm wide)
+ATX
+Mini-ITX
+Micro-ATX",410mm,170mm,"ATX, SFX, SFX - L","1 x USB-A 3.2
+1 x USB-C 3.2 Gen 2×2 20Gbps
+1 x Headphone jack
+1 x Power Button",7 Slots,"3.5"" x1 , 2.5"" x2","1xF360 RGB Core, 1xF120Q (Case Version included)","Front : 3 x 120mm or 2 x 140mm
+Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Front : 360mm
+Top : 240mm",WHITE,430 x 225 x 465 mm,7.63 kg,2 Years,https://ihavecpu.com/product/27243/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h5-flow-rgb-2024-(white)(e-atx)-(2y),2025-09-18 05:50:12.248041+07:00,Case
+NZXT,SKU-250127244,3990.0,NZXT,CC-H52FB-R1,Mid-Tower,"E-ATX (Up to 277 mm wide)
+ATX
+Mini-ITX
+Micro-ATX",410mm,170mm,"ATX, SFX, SFX - L","1 x USB-A 3.2
+1 x USB-C 3.2 Gen 2×2 20Gbps
+1 x Headphone jack
+1 x Power Button",7 Slots,"3.5"" x1 , 2.5"" x2","1xF360 RGB Core, 1xF120Q (Case Version included)","Front : 3 x 120mm or 2 x 140mm
+Top : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm","Front : 360mm
+Top : 240mm",BLACK,430 x 225 x 465 mm,7.63 kg,2 Years,https://ihavecpu.com/product/27244/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h5-flow-rgb-2024-(black)(e-atx)-(2y),2025-09-18 05:50:16.299755+07:00,Case
+ASUS,SKU-250837746,3990.0,ASUS,PRIME AP202 ARGB,Mini-Tower,"Mini-ITX
+Micro-ATX",420mm,175mm,ATX,"1 x USB-C 3.2 Gen 2×2
+2 x USB-A 3.2 Gen 1
+1 x Audio Out / Mic-in",4 Slots,"3.5""/2.5"" x2",120mm x3 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 2 x 120mm
+Rear : 1 x 120mm",Top : 360mm,BLACK,441 x 236 x 460 mm,9.0 kg,2 Years,https://ihavecpu.com/product/37746/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-asus-prime-ap202-argb-(black)(matx)-(2y),2025-09-18 05:51:17.463073+07:00,Case
+THERMALTAKE,SKU-250127816,4190.0,THERMALTAKE,THE TOWER 250,Mini-Tower,Mini-ITX,360mm,210mm,SFX or ATX PSU (optional),"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.0
+1 x HD Audio",3 Slots,"3.5"" x1 , 2.5"" x2",120mm x2 Fans,"Top : 2 x 120mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 2 x 120mm or 2 x 140mm
+Bottom : 1 x 120mm or 1 x 140mm","Side : 120,140,240,280,360mm",SNOW WHITE,281 x 300 x 506 mm,7.1 kg,2 Years,https://ihavecpu.com/product/27816/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-thermaltake-the-tower-250-(snow-white)(mini-itx)-(2y),2025-09-18 05:51:45.853170+07:00,Case
+ASUS,SKU-250837745,4190.0,ASUS,PRIME AP202 ARGB,Mini-Tower,"Mini-ITX
+Micro-ATX",420mm,175mm,ATX,"1 x USB-C 3.2 Gen 2×2
+2 x USB-A 3.2 Gen 1
+1 x Audio Out / Mic-in",4 Slots,"3.5""/2.5"" x2",120mm x3 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 2 x 120mm
+Rear : 1 x 120mm",Top : 360mm,WHITE,441 x 236 x 460 mm,9.0 kg,2 Years,https://ihavecpu.com/product/37745/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-asus-prime-ap202-argb-(white)(matx)-(2y),2025-09-18 05:51:49.918457+07:00,Case
+NZXT,SKU-05983,3990.0,NZXT,H5 ELITE,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",365mm,165mm,ATX PSU,"1 x USB-C 3.2 Gen 2×2 20Gbps
+2 x USB-A 3.2 Gen 1
+1 x Headphone jack",7 Slots,"3.5"" x1 , 2.5"" x1+1","140mm x2 RGB Fans , 120mm x1 Fan","Front : 2 x 140mm
+Top : 2 x 120mm
+Rear : 1 x 120mm
+Bottom : 1 x 120mm","Front : 280mm
+Top : 240mm
+Rear : 120mm",WHITE,446 x 227 x 464 mm,8.5 kg,2 Years,https://ihavecpu.com/product/5983/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h5-elite-(white)(atx)-(2y),2025-09-18 05:51:53.963742+07:00,Case
+THERMALTAKE,SKU-16321,3690.0,THERMALTAKE,THE TOWER 300,Mini-Tower,"Mini-ITX
+Micro-ATX",400mm,210mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.0
+1 x HD Audio",4 Slots,"3.5"" x 3,2.5"" x 3",140mm x2 Fans,"Top : 2 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 3 x 140mm
+Rear : 2 x 120mm or 2 x 140mm
+Bottom : 1 x 120mm or 1 x 140mm","Side : 120,140,240,280,360,420mm",BLACK,218 x 342 x 551 mm,8.3 kg,2 Years,https://ihavecpu.com/product/10857/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-thermaltake-the-tower-300-(black)(matx),2025-09-18 05:51:57.981759+07:00,Case
+THERMALTAKE,SKU-16322,3890.0,THERMALTAKE,THE TOWER 300,Mini-Tower,"Mini-ITX
+Micro-ATX",400mm,210mm,ATX PSU,"1 x USB-C Gen 2
+2 x USB-A 3.0
+1 x HD Audio",4 Slots,"3.5"" x 3,2.5"" x 3",140mm x2 Fans,"Top : 2 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 3 x 140mm
+Rear : 2 x 120mm or 2 x 140mm
+Bottom : 1 x 120mm or 1 x 140mm","Side : 120,140,240,280,360,420mm",SNOW,218 x 342 x 551 mm,8.3 kg,2 Years,https://ihavecpu.com/product/10858/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-thermaltake-the-tower-300-(snow)(matx)-(2y),2025-09-18 05:52:02.000079+07:00,Case
+CORSAIR,SKU-240620111,3990.0,CORSAIR,3500X,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",410mm,170mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",7 Slots + 4vertical,"3.5"" x2 , 2.5"" x2",120mm x3 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm or 1 x 140mm","Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120mm",BLACK,460 x 240 x 506 mm,10.54 kg,2 Years,https://ihavecpu.com/product/20111/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-icue-link-3500x-rgb-tempered-glass-(black)(atx)-(2y),2025-09-18 05:52:06.010695+07:00,Case
+CORSAIR,SKU-240620112,3990.0,CORSAIR,3500X,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",410mm,170mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",7 Slots + 4vertical,"3.5"" x2 , 2.5"" x2",120mm x3 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm or 1 x 140mm","Top : 240,280,360mm
+Side : 240,280,360mm
+Rear : 120mm",WHITE,460 x 240 x 506 mm,10.54 kg,2 Years,https://ihavecpu.com/product/20112/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-icue-link-3500x-rgb-tempered-glass-(white)(atx)-(2y),2025-09-18 05:52:10.029725+07:00,Case
+-,SKU-15010,4890.0,HYTE,Y40,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",422mm,183mm,ATX PSU,"1 x USB-C 3.2
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",6 Slots + 4vertical,"3.5"" x1 , 2.5"" x2",120mm x2 Fans,"Top : 3 x 120mm
+Side : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 1 x 120mm or 1 x 140mm","Top : 120,240,360mm
+Side : 120,140,240,280mm
+Rear : 120mm",BLACK,439 x 240 x 472 mm,N/A,3 Years,https://ihavecpu.com/product/10779/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y40-(black-black)(atx)-(3y),2025-09-18 05:52:14.163939+07:00,Case
+HYTE,SKU-15013,4890.0,HYTE,Y40,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",422mm,183mm,ATX PSU,"2 x USB-A 3.0
+1 x USB-C 3.2
+1 x Audio Out / Mic-in",6 Slots + 4vertical,"3.5"" x1 , 2.5"" x2",120mm x2 Fans,"Top : 3 x 120mm
+Side : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 1 x 120mm or 1 x 140mm","Top : 120,240,360mm
+Side : 120,140,240,280mm
+Rear : 120mm",SNOW WHITE,439 x 240 x 472 mm,N/A,3 Years,https://ihavecpu.com/product/10781/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y40-(snow-white)(atx),2025-09-18 05:52:18.193860+07:00,Case
+NZXT,SKU-14106,4890.0,NZXT,H6 FLOW RGB,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",365mm,163mm,ATX PSU,"1 x USB-C 3.2 Gen 2×2 20Gbps
+2 x USB-A Gen 1
+1 x Headphone jack",7 Slots,"3.5"" x1 , 2.5"" x2",120mm x3 RGB Fans,"Front : 3 x 120mm
+Top : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 140mm","Top : 360mm
+Rear : 120mm",BLACK,415 x 287 x 435 mm,9.4 kg,2 Years,https://ihavecpu.com/product/10825/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h6-flow-rgb-(black)(atx)-cc-h61fb-r1,2025-09-18 05:52:30.627492+07:00,Case
+NZXT,SKU-14105,4890.0,NZXT,H6 FLOW RGB,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",365mm,163mm,ATX PSU,"1 x USB-C 3.2 Gen 2×2 20Gbps
+2 x USB-A 3.2 Gen 1
+1 x Headphone jack",7 Slots,"3.5"" x1 , 2.5"" x2",120mm x3 RGB Fans,"Front : 3 x 120mm
+Top : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 140mm","Top : 360mm
+Rear : 120mm",WHITE,415 x 287 x 435 mm,9.4 kg,2 Years,https://ihavecpu.com/product/10826/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-nzxt-h6-flow-rgb-(white)(atx)-cc-h61fw-r1,2025-09-18 05:52:34.685633+07:00,Case
+GAMEMAX,SKU-250837615,4900.0,GAMEMAX,N80,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",415mm,175mm,ATX,"1 x USB-C Gen 2
+1 x USB-A 3.0
+1 x Mic-in/Headphone-out combo",7 Slots,"3.5"" x 2 , 2.5"" x 2",120mm x6 ARGB Fans,"Top : 3 x 120mm or 2 x 140mm
+Side : 2 x 120mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm","Top : 120,140,240,280,360mm
+Side : 120,240mm
+Rear : 120mm",WHITE,439 x 240.5 x 530 mm,10.5 kg,1 Year,https://ihavecpu.com/product/37615/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-gamemax-n80-(white)(atx)-(1y),2025-09-18 05:52:38.719400+07:00,Case
+THERMALTAKE,SKU-240922876,4990.0,THERMALTAKE,CA-1Z1-00M1WN-00,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",400mm,210mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.0
+1 x HD Audio",7 Slots,"3.5"" x1, 2.5""x2",NONE,"Top : 3 x 120mm or 2 x 140mm
+Right : 3 x 120mm or 3 x 140mm
+Left : 3 x 120mm
+Rear : 2 x 120mm or 2 x 140mm
+Bottom : 1 x 120mm","Right : 120,140,240,280,360,420mm
+Left : 120,140,240,280,360mm",BLACK,286 x 420 x 550 mm,9.70 kg,2 Years,https://ihavecpu.com/product/22876/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-thermaltake-the-tower-600-(black)(atx)-(2y),2025-09-18 05:53:31.554311+07:00,Case
+THERMALTAKE,SKU-11201,5190.0,THERMALTAKE,CTE C750 AIR,Full-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",420mm,190mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+4 x USB-A 3.0
+1 x HD Audio",7 Slots,"3.5"" x7 , 2.5"" x12",140mm x3 Fans,"Front : 3 x 120mm 3 x 140mm 2 x 200mm
+Top : 2 x 120mm 2 x 140mm
+Side : 3 x 120mm 3 x 140mm
+Rear : 3 x 120mm 3 x 140mm 2 x 200mm
+Bottom : 3 x 120mm 3 x 140mm","Front : 120,140,240,280,360,420mm
+Top : 120,140,240mm
+Side : 120,140,240,280,360,420mm
+Rear : 120,140,240,280,360,420mm
+Bottom : 120,140,240,280,360mm",SNOW,599.2 x 327 x 565.2 mm,16.7 kg,2 Years,https://ihavecpu.com/product/10836/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-thermaltake-cte-c750-air-(snow)(e-atx),2025-09-18 05:53:35.585029+07:00,Case
+THERMALTAKE,SKU-241126284,5190.0,THERMALTAKE,CA-1Z1-00M6WN-00,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",400mm,210mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.0
+1 x HD Audio",7 Slots,"3.5"" x1, 2.5""x2",NONE,"Top : 3 x 120mm or 2 x 140mm
+Right : 3 x 120mm or 3 x 140mm
+Left : 3 x 120mm
+Rear : 2 x 120mm or 2 x 140mm
+Bottom : 1 x 120mm","Right : 120,140,240,280,360,420mm
+Left : 120,140,240,280,360mm",SNOW,286 x 420 x 550 mm,9.70 kg,2 Years,https://ihavecpu.com/product/26284/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-thermaltake-the-tower-600-(snow-white)(atx)-(2y),2025-09-18 05:53:39.615862+07:00,Case
+THERMALTAKE,SKU-250431589,5190.0,THERMALTAKE,CA-1Z1-00MNWN-00,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",400mm,210mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+4 x USB-A 3.0
+1 x HD Audio",7 Slots,"3.5” x1 , 2.5” x2 or 2.5"" x3",NONE,"Top : 3 x 120mm or 2 x 140mm
+Right : 3 x 120mm or 3 x 140mm
+Left : 3 x 120mm
+Rear : 2 x 120mm or 2 x 140mm
+Bottom : 1 x 120mm or 1 x 140mm","Right : 120,140,240,280,360,420mm
+Left : 120,240,360mm",FUTURE DUSK,286 x 420 x 550 mm,9.70 kg,2 Years,https://ihavecpu.com/product/31589/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-thermaltake-the-tower-600-(future-dusk)(atx)-(2y),2025-09-18 05:53:43.663272+07:00,Case
+THERMALTAKE,SKU-11203,5690.0,THERMALTAKE,CTE C750 TG ARGB,Full-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",420mm,190mm,ATX PSU,"4 x USB-A 3.0
+1 x USB-C 3.2 Gen 2
+1 x HD Audio",7 Slots,"3.5"" x7 , 2.5"" x12",140mm x3 ARGB Fans,"Front : 3 x 120mm 3 x 140mm 2 x 200mm
+Top : 2 x 120mm 2 x 140mm
+Side : 3 x 120mm 3 x 140mm
+Rear : 3 x 120mm 3 x 140mm 2 x 200mm
+Bottom : 3 x 120mm 3 x 140mm","Front : 120,140,240,280,360,420mm
+Top : 120,140,240mm
+Side : 120,140,240,280,360,420mm
+Rear : 120,140,240,280,360,420mm
+Bottom : 120,140,240,280,360mm",SNOW,599.2 x 327 x 565.2 mm,16.7 kg,2 Years,https://ihavecpu.com/product/10838/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-thermaltake-cte-c750-tg-argb-(snow)(e-atx),2025-09-18 05:54:36.466989+07:00,Case
+ASUS,SKU-08618,5490.0,ASUS,ASUS TUF GAMING GT502,Mid-Tower,"ATX
+Mini-ITX
+Micro-ATX",400mm,163mm,ATX PSU,"USB 3.1 Type-A (x2) , USB 3.2 Type-C(x1) , Speaker/Mic-in Combo (x1) , Power , Reset , LED Control","8 Slots , 3 additional vertical","3.5""/2.5"" x4",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm
+Rear : 1 x 120mm
+Bottom : 3 x 120mm","Top : 120,140,240,280,360mm
+Side : 120,240,360mm
+Rear : 120mm
+Bottom : 120,240,360mm",WHITE,450 x 285 x 446 mm,11 kg,2 Years,https://ihavecpu.com/product/8618/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-asus-tuf-gaming-gt502-(white)(atx),2025-09-18 05:54:48.900011+07:00,Case
+HYTE,SKU-15007,6590.0,HYTE,Y60,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",375mm,160mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.0
+1 x Audio Out / Mic-in",7 Slots + 3vertical,"3.5"" x2 , 2.5"" x4",120mm x3 Fans,"Top : 3 x 120mm
+Side : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm or 2 x 140mm","Top : 120,240,360mm
+Side : 120,140,240,280mm
+Rear : 120mm",BLACK,456 x 285 x 462 mm,9.6 kg,3 Years,https://ihavecpu.com/product/10782/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y60-(black-black)(e-atx),2025-09-18 05:54:52.918090+07:00,Case
+HYTE,SKU-15008,6590.0,HYTE,Y60,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",375mm,160mm,ATX PSU,"2 x USB-A 3.0
+1 x USB-C 3.2 Gen 2
+1 x Audio Out / Mic-in",7 Slots + 3vertical,"3.5"" x2 , 2.5"" x4",120mm x3 Fans,"Top : 3 x 120mm
+Side : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm or 2 x 140mm","Top : 120,240,360mm
+Side : 120,140,240,280mm
+Rear : 120mm",BLACK & RED,456 x 285 x 462 mm,9.6 kg,3 Years,https://ihavecpu.com/product/10783/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y60-(black-red)(e-atx),2025-09-18 05:54:56.921855+07:00,Case
+HYTE,SKU-15012,6590.0,HYTE,Y60,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",375mm,160mm,ATX PSU,"2 x USB-A 3.0
+1 x USB-C 3.2 Gen 2
+1 x Audio Out / Mic-in",7 Slots + 3vertical,"3.5"" x2 , 2.5"" x4",120mm x3 Fans,"Top : 3 x 120mm
+Side : 2 x 120mm or 2 x 140mm
+Rear : 1 x 120mm
+Bottom : 2 x 120mm or 2 x 140mm","Top : 120,240,360mm
+Side : 120,140,240,280mm
+Rear : 120mm",SNOW WHITE,456 x 285 x 462 mm,9.6 kg,3 Years,https://ihavecpu.com/product/10989/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y60-(snow-white)(e-atx),2025-09-18 05:55:00.995460+07:00,Case
+HAVN,SKU-241125128,6990.0,HAVN,HS 420,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",470mm,195mm,"ATX, SFX, SFX - L","1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",6 Slots,"3.5"" x4 , 2.5"" x8",NONE,"Top : 3 x 120mm or 3 x 140mm
+Side : 3 x 120mm or 3 x 140mm
+Bottom : 3 x 120mm or 3 x 140mm
+Rear : 2 x 120mm or 2 x 140mm","Top : 280,360,420mm
+Side : 280,360,420mm
+Bottom : 280,360,420mm",WHITE,541 x 259 x 547 mm,17.84 kg,3 Years,https://ihavecpu.com/product/25128/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-havn-hs420-base-edition-(white)(e-atx)-(3y),2025-09-18 05:55:05.136976+07:00,Case
+HAVN,SKU-241125129,6990.0,HAVN,HS 420,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",470mm,195mm,ATX,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",6 Slots,"3.5"" x4 , 2.5"" x8",NONE,"Top : 3 x 120mm or 3 x 140mm
+Side : 3 x 120mm or 3 x 140mm
+Bottom : 3 x 120mm or 3 x 140mm
+Rear : 2 x 120mm or 2 x 140mm","Top : 280,360,420mm
+Side : 280,360,420mm
+Bottom : 280,360,420mm",BLACK,541 x 259 x 547 mm,17.84 kg,3 Years,https://ihavecpu.com/product/25129/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-havn-hs420-base-edition-(black)(e-atx)-(3y),2025-09-18 05:55:09.187746+07:00,Case
+HYTE,SKU-241125020,7490.0,HYTE,Y70,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",422mm,180mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x 3.5mm combo headphone with microphone jack",7 Slots + 4vertical,"3.5"" x2 , 2.5"" x4",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 3 x 120mm or 2 x 140mm","Top : 120,140,240,280,360mm
+Side : 120,140,240,280,360mm
+Rear : 120,140mm",PINK,470 x 320 x 470 mm,11.62 kg,3 Years,https://ihavecpu.com/product/25020/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y70-with-riser-non-lcd-strawberry-milk-(pink)(e-atx)-(3y),2025-09-18 05:55:13.280957+07:00,Case
+TRYX,SKU-241226917,7990.0,‎TRYX,LUCA L70,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",460mm,170mm,"ATX, SFX, SFX - L","1 x USB-C 3.2 Gen 2×2
+4 x USB-A 3.2 Gen 1
+1 x Audio Out",7 Slots,"3.5"" x2, 2.5""x9",NONE,"Top : 3 x 120mm or 3 x 140mm
+Side : 3 x 120mm or 3 x 140mm
+Bottom : 3 x 120mm or 3 x 140mm
+Rear : 1 x 120mm","Top : 240,280,360,420mm
+Side : 240,280,360,420mm
+Bottom : 240,280,360mm",WHITE,540 x 262 x 572 mm,19.6 kg,2 Years,https://ihavecpu.com/product/26917/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-tryx-luca-l70-(white)(e-atx)-(2y),2025-09-18 05:55:41.746694+07:00,Case
+TRYX,SKU-241226918,7990.0,‎TRYX,LUCA L70,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",460mm,170mm,"ATX, SFX, SFX - L","1 x USB-C 3.2 Gen 2×2
+4 x USB-A 3.2 Gen 1
+1 x Audio Out",7 Slots,"3.5"" x2, 2.5""x9",NONE,"Top : 3 x 120mm or 3 x 140mm
+Side : 3 x 120mm or 3 x 140mm
+Bottom : 3 x 120mm or 3 x 140mm
+Rear : 1 x 120mm","Top : 240,280,360,420mm
+Side : 240,280,360,420mm
+Bottom : 240,280,360mm",BLACK,540 x 262 x 572 mm,19.6 kg,2 Years,https://ihavecpu.com/product/26918/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-tryx-luca-l70-(black)(e-atx)-(2y),2025-09-18 05:55:45.795591+07:00,Case
+HYTE,SKU-240518691,7490.0,HYTE,Y70,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",422mm,180mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio Out / Mic-in",7 Slots + 4vertical,"3.5"" x2 , 2.5"" x4",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : or 1 x 140mm","Top : 120,140,240,280,360mm
+Side : 120,140,240,280,360mm
+Rear : 120,140mm",BLACK,470 x 320 x 470 mm,11.62 kg,3 Years,https://ihavecpu.com/product/18691/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y70-with-riser-non-lcd-(black-black)(e-atx)(3y),2025-09-18 05:55:49.943601+07:00,Case
+HYTE,SKU-240518694,7490.0,HYTE,Y70,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",422mm,180mm,ATX PSU,"1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio Out / Mic-in",7 Slots + 4vertical,"3.5"" x2 , 2.5"" x4",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 3 x 120mm or 2 x 140mm","Top : 120,140,240,280,360mm
+Side : 120,140,240,280,360mm
+Rear : 120,140mm",SNOW,470 x 320 x 470 mm,11.62 kg,3 Years,https://ihavecpu.com/product/18694/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y70-with-riser-non-lcd-(snow-white)(e-atx)(3y),2025-09-18 05:55:53.996210+07:00,Case
+HAVN,SKU-241125130,9990.0,HAVN,HS 420 VGPU,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",470mm,185mm,"ATX, SFX, SFX - L","1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",6 Slots + 4 Vertical,"3.5"" x4 , 2.5"" x8",NONE,"Top : 3 x 120mm or 3 x 140mm
+Side : 3 x 120mm or 3 x 140mm
+Bottom : 3 x 140mm
+Rear : 2 x 120mm or 2 x 140mm","Top : 280,360,420mm
+Side : 280,360,420mm",WHITE,541 x 259 x 547 mm,19 kg,3 Years,https://ihavecpu.com/product/25130/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-havn-hs420-vgpu-edition-(white)(e-atx)-(3y),2025-09-18 05:57:18.916238+07:00,Case
+HAVN,SKU-241125131,9990.0,HAVN,HS 420 VGPU,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",470mm,185mm,"ATX, SFX, SFX - L","1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio In & Out",6 Slots + 4 Vertical,"3.5"" x4 , 2.5"" x8",NONE,"Top : 3 x 120mm or 3 x 140mm
+Side : 3 x 120mm or 3 x 140mm
+Bottom : 3 x 140mm
+Rear : 2 x 120mm or 2 x 140mm","Top : 280,360,420mm
+Side : 280,360,420mm",BLACK,541 x 259 x 547 mm,19 kg,3 Years,https://ihavecpu.com/product/25131/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-havn-hs420-vgpu-edition-(black)(e-atx)-(3y),2025-09-18 05:57:23.107703+07:00,Case
+HYTE,SKU-250228921,16490.0,HYTE,Y70 TOUCH,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",422mm,180mm,"ATX, SFX, SFX - L","1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio Out / Mic-in",7 Slots + 4 Vertical,"3.5"" x 2 , 2.5"" x 4",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 3 x 120mm or 2 x 140mm","Top : 120,140,240,280,360mm
+Side : 120,140,240,280,360mm
+Rear : 120,140mm",BLACK,470 x 320 x 470 mm,12.9 kg,3 Years,https://ihavecpu.com/product/28921/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y70-14.9-touch-infinite-(black-black)(3y),2025-09-18 05:57:51.432487+07:00,Case
+HYTE,SKU-250228922,16490.0,HYTE,Y70 TOUCH,Mid-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX",422mm,180mm,"ATX, SFX, SFX - L","1 x USB-C 3.2 Gen 2
+2 x USB-A 3.2 Gen 1
+1 x Audio Out / Mic-in",7 Slots + 4 Vertical,"3.5"" x 2 , 2.5"" x 4",NONE,"Top : 3 x 120mm or 2 x 140mm
+Side : 3 x 120mm or 2 x 140mm
+Rear : 1 x 120mm or 1 x 140mm
+Bottom : 3 x 120mm or 2 x 140mm","Top : 120,140,240,280,360mm
+Side : 120,140,240,280,360mm
+Rear : 120,140mm",SNOW WHITE,470 x 320 x 470 mm,12.9 kg,3 Years,https://ihavecpu.com/product/28922/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-hyte-y70-14.9-touch-infinite-(snow-white)(3y),2025-09-18 05:57:55.486990+07:00,Case
+CORSAIR,SKU-250229175,17990.0,CORSAIR,9000D RGB AIRFLOW SUPER,Full-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX
+EEB",580mm,180mm,ATX,"4 x USB-A 3.2 Gen 1
+2 x USB-C 3.2 Gen 2
+1 x Audio In & Out",8 Horizontal (or 4 Vertical) + 2 Vertical (For Secondary Motherboard),"3.5"" x5 , 2.5""x6",NONE,"Front : 8 x 120mm 3 x 140mm 2 x 200mm
+Top : 8 x 120mm 3 x 140mm 2 x 200mm
+Side : 3 x 120mm
+Rear : 2 x 120mm 1 x 140mm","Front : 120,140,240,280,360,420,480mm
+Top : 120,140,240,280,360,420,480mm
+Side : 240,360mm
+Rear : 120,140,240mm",BLACK,698 x 307 x 698 mm,34.38 kg,2 Years,https://ihavecpu.com/product/29175/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-9000d-rgb-airflow-super-full-tower-(black)(e-atx)-(2y),2025-09-18 05:57:59.525936+07:00,Case
+CORSAIR,SKU-250229176,17990.0,CORSAIR,9000D RGB AIRFLOW SUPER,Full-Tower,"E-ATX
+ATX
+Mini-ITX
+Micro-ATX
+EEB",580mm,180mm,ATX,"4 x USB-A 3.2 Gen 1
+2 x USB-C 3.2 Gen 2
+1 x Audio Out / Mic-in
+1 x Power Button
+1 x Reset Button",8 Horizontal (or 4 Vertical) + 2 Vertical (For Secondary Motherboard),"3.5"" x5 , 2.5""x6",NONE,"Front : 8 x 120mm 3 x 140mm 2 x 200mm
+Top : 8 x 120mm 3 x 140mm 2 x 200mm
+Side : 3 x 120mm
+Rear : 2 x 120mm 1 x 140mm","Front : 120,140,240,280,360,420,480mm
+Top : 120,140,240,280,360,420,480mm
+Side : 240,360mm
+Rear : 120,140,240mm",WHITE,698 x 307 x 698 mm,34.38 kg,2 Years,https://ihavecpu.com/product/29176/case-(%E0%B9%80%E0%B8%84%E0%B8%AA)-corsair-9000d-rgb-airflow-super-full-tower-(white)(e-atx)-(2y),2025-09-18 05:58:03.521549+07:00,Case

@@ -1,0 +1,1410 @@
+﻿product_name,product_price,product_sku,scrap_url,category,scrap_date,url,brands,display_size_(in.),panel_size_(in.),resolution,resolution_type,display_color,brightness,contrast_ratio,response_time,aspect_ratio,refresh_rate,screen_curvature,pixel_pitch_(h_x_v),viewing_angle_(cr≧10),color_gamut,adaptive_sync,display_surface,flicker_free,low_blue_light,connectivity,power_consumption,dimension_(w_x_h_x_d),weight_(esti.),color,accessory_in_box,warranty,signal_frequency,optimum_resolution,built_in_speaker,mechanical,display_viewing_area_(h_x_v),hdr_support,pixel_per_inch_(h_x_v),color_accuracy
+MSI,1990.0,SKU-250127901,https://ihavecpu.com/product/27901/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-pro-mp225v-21.5-va-fhd-100hz-(3y),Keyboard,2025-09-18 23:21:46.231193+07:00,https://ihavecpu.com/product/27901/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-pro-mp225v-21.5-va-fhd-100hz-(3y),MSI,"22""","21.45"" VA",1920 x 1080,FHD,1.07 Billion,300 nits,4000 : 1,"1ms (MPRT)
+4ms (GtG)",16 : 9,100Hz,Flat screen,0.2493 (H) 0.241 (V),178° (H) / 178° (V),sRGB : 100% (CIE1976),Adaptive-Sync,Anti-Glare,Yes,Yes,"1 x HDMI 1.4
+1 x VGA",N/A,492.9 x 182.4 x 377.8 mm,2.5 kg,BLACK,"Monitor
+1 x HDMI Cable
+1 x Quick Start Guide
+1 x AC Power Cable",3 Years,,,,,,,,
+VIEWSONIC,1990.0,SKU-240720315,https://ihavecpu.com/product/20315/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-va220-h-21.5-va-fhd-100hz-(3y),Keyboard,2025-09-18 23:21:52.540505+07:00,https://ihavecpu.com/product/20315/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-va220-h-21.5-va-fhd-100hz-(3y),VIEWSONIC,"22""","21.5"" VA",1920 x 1080,FHD (Full HD),16.7 Million 8 bits,250 cd/m² (Typical),"50 Million : 1 (DCR)
+4000 : 1 (Typ.)",1ms (MPRT),16 : 9,100Hz,Flat screen,0.249 x 0.241 mm,178° (H) / 178° (V),"NTSC : 72% (Typ)
+sRGB : 104% (Typ)",,"Anti-Glare
+3H Hard Coating",Yes,Yes,"1 x HDMI 1.4
+1 x VGA
+Power in : DC Socket (Center Positive)","Voltage : AC 100-240V
+Power Supply : External Power Adaptor
+Stand-by : 0.3 Watt
+Eco Mode (Conserve) : 16 Watt
+Eco Mode (Optimized) : 18 Watt
+Consumption (typical) : 20 Watt
+Consumption (max) : 22 Watt",494.65 x 382.02 x 188.98 mm.,"Net Weight : 2.5 kg
+Net Weight without stand : 2.10 kg
+Gross Weight : 3.3 kg",BLACK,,3 Years,"Frequency Horizontal : RGB Analog : 24 ~ 86KHz (H) / HDMI : 30 ~ 120KHz (H)
+Frequency Vertical : RGB Analog : 48~75Hz (V) / HDMI : 48 ~ 100 Hz(V)",HDMI : 1920 x 1080 (Up to 100Hz),No,"VESA Mount : 75x75mm
+Kensington Lock : Yes
+Tilt : -2° ~ 15°",,,,
+DAHUA,2790.0,SKU-250837408,https://ihavecpu.com/product/37408/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm25-b221b-24.5-ips-fhd-144hz-(3y),Keyboard,2025-09-18 23:21:59.131789+07:00,https://ihavecpu.com/product/37408/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm25-b221b-24.5-ips-fhd-144hz-(3y),DAHUA,"25""","24.5"" IPS",1920 x 1080,FHD,16.7 Million,300 cd/m² (Typ.),1500 : 1,1ms (MPRT),16 : 9,144Hz,Flat screen,0.2832 x 0.2802 mm,178° (H) / 178° (V),"NTSC : 85% (Typ)
+sRGB : 99%",,"Haze 25%
+3H",,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Audio Out","Consumption (max) : 23.8 Watt
+Consumption (typical) : 19 Watt
+Power Standby Mode : <0.5 Watt
+Power Supply : 12VDC 2.5A
+Power Type : External Power Adaptor",557.7 x 330.6 x 58.1 mm,"Net Weight : 2.9 kg
+Gross Weight : 3.90 kg",BLACK,"1 x HDMI Cable
+Setup Guide / User manual
+Power adapter",3 Years,,,,"VESA Mount : 100x100mm
+Tilt : -5° ~ +20°",543.744 x 302.616 (mm),HDR10,,
+VIEWSONIC,3050.0,SKU-250837410,https://ihavecpu.com/product/37410/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-va24g1-h-23.8-ips-fhd-144hz-(3y),Keyboard,2025-09-18 23:22:05.795355+07:00,https://ihavecpu.com/product/37410/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-va24g1-h-23.8-ips-fhd-144hz-(3y),VIEWSONIC,"24""","23.8"" IPS",1920 x 1080,FHD,16.7 Million 8 bits (6bits+FRC),400 cd/m² (Typ.),"50 Million : 1 (DCR)
+1500 : 1 (Typ.)",1ms (MPRT),16 : 9,144Hz,Flat screen,0.275 x 0.275 mm,178° (H) / 178° (V),"NTSC : 80% (Typ)
+sRGB : 114% (Typ)",,Anti-Glare 3H Hard Coating,Yes,Yes,"1 x HDMI 1.4
+1 x VGA
+DC Socket","Consumption (max) : 24 Watt
+Consumption (typical) : 21 Watt
+Eco Mode (Conserve) : 13W
+Eco Mode (Optimized) : 17 Watt
+Stand-by : 0.5 Watt
+Voltage : AC 100-240V
+Power Supply : External Power Adaptor",542.18 x 419.07 x 189.2 mm,"Net Weight without stand : 2.5 kg
+Net Weight with stand : 2.8 kg
+Weight with Packaging : 4.0 kg",BLACK,"1 x HDMI Cable
+1 x AC/DC Adapter
+1 x Quick Start Guide
+1 x Power plug or 2",3 Years,"RGB Analog : 24 ~ 86KHz (H) / 48~75Hz (V)
+HDMI : 30~182KHz (H) / 48 ~ 144Hz (V)",,,"VESA Mount : 100x100mm
+Tilt : -5° ~ +20°",,,,
+AOC,3290.0,SKU-250837812,https://ihavecpu.com/product/37812/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-27b36x-67-27-ips-fhd-144hz-(3y),Keyboard,2025-09-18 23:22:12.452219+07:00,https://ihavecpu.com/product/37812/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-27b36x-67-27-ips-fhd-144hz-(3y),AOC,"27""","27"" IPS",1920 x 1080,FHD,16.7 Million,300 cd/m²,"20 Million : 1 (DCR)
+1500 : 1","0.5ms (MPRT)
+4ms (GtG)",16 : 9,144Hz,Flat screen,0.3114 mm,178° (H) / 178° (V),"sRGB : 128.4% (CIE1976)
+DCI-P3 : 95.5% (CIE1976)
+Adobe RGB : 91.5% (CIE1976)",Adaptive-Sync,"Anti-Glare
+3H hardness",Yes,Yes,"1 x HDMI 1.4
+1 x DisplayPort 1.4
+1 x Headphone jack",,616 x 447.4 x 205.6 mm.,"Net Weight without stand : 2.8 kg
+Net Weight with stand : 3.11 kg
+Gross Weight : 5.4 kg",BLACK,"1 x HDMI Cable
+1 x Power cable",3 Years,30 ~ 160KHz (H) / 48 ~ 144Hz (V),,,"VESA Mount : 100x100mm
+Tilt : -5° ~ +23°",,HDR10,81.59,
+DAHUA,3390.0,SKU-250837407,https://ihavecpu.com/product/37407/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm27-b221b-27-ips-fhd-144hz-(3y),Keyboard,2025-09-18 23:22:18.933740+07:00,https://ihavecpu.com/product/37407/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm27-b221b-27-ips-fhd-144hz-(3y),DAHUA,"27""","27"" IPS",1920 x 1080,FHD,16.7 Million,300 cd/m² (Typ.),1300: 1,1ms (MPRT),16 : 9,144Hz,Flat screen,0.3114 x 0.3114 mm,178° (H) / 178° (V),"NTSC : 85% (Typ)
+sRGB : 99%",,"Haze 25%
+3H",,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Audio Out","Consumption (typical) : 25 Watt
+Consumption (max) : 35 Watt
+Power Standby Mode : <0.5 Watt
+Power Type : External Power Adaptor
+Power Supply : 12VDC 2.5A",614.3 x 366.8 x 57.2 mm,"Net Weight : 3.7 kg
+Gross Weight : 4.95 kg",BLACK,"1 x HDMI Cable
+Setup Guide / User manual
+Power adapter",3 Years,,,,"VESA Mount : 100x100mm
+Tilt : -5° ~ +20°",597.888 x 336.312 mm,HDR10,,
+DAHUA,3450.0,SKU-250837411,https://ihavecpu.com/product/37411/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm25-e231bn-24.5-ips-fhd-200hz-(3y),Keyboard,2025-09-18 23:22:25.501353+07:00,https://ihavecpu.com/product/37411/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm25-e231bn-24.5-ips-fhd-200hz-(3y),DAHUA,"25""","24.5"" IPS",1920 x 1080,FHD,16.7 Million 8 bits,350 cd/m² (Typ.),1000 : 1,"0.5ms (OD)
+1ms (MPRT)",16 : 9,200Hz,Flat screen,0.0944X 0.2802,178° (H) / 178° (V),"NTSC : 85%
+sRGB : 99%",Adaptive-Sync,"Haze 25%
+3H",,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Audio Out","Consumption (typical) : 19 Watt
+Consumption (max) : 23.8 Watt
+Power Standby Mode : <0.5 Watt
+Power Type : Power Adapter
+Power Supply : 12VDC 3A",557.7 x 330.6 x 58.1 mm,"Net Weight : 2.93 kg
+Gross Weight : 4.0 kg",BLACK,"1 x DisplayPort Cable
+Setup Guide / User manual
+Power adapter",3 Years,,,,"VESA Mount : 100x100mm
+Tilt : -5° ~ +20°",543.744 x 302.616 (mm),HDR10,,
+DAHUA,3790.0,SKU-250837753,https://ihavecpu.com/product/37753/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm27-e231bn-27-ips-fhd-200hz-(3y),Keyboard,2025-09-18 23:22:32.069619+07:00,https://ihavecpu.com/product/37753/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm27-e231bn-27-ips-fhd-200hz-(3y),DAHUA,"27""","27"" IPS",1920 x 1080,FHD,16.7 Million 8 bits,350 cd/m² (Typ.),1000 : 1,"1ms (MPRT)
+0.5ms (OD)",16 : 9,200Hz,Flat screen,0.3114 x 0.3114 mm,178° (H) / 178° (V),"NTSC : 85%
+sRGB : 99%",Adaptive-Sync,Haze 25% 3H,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Audio Out","Consumption (typical) : 24.6 Watt
+Consumption (max) : 32 Watt
+Power Standby Mode : <0.5 Watt
+Power Supply : 12VDC 4A
+Power Type : Power Adapter",614.3 x 366.8 x 57.2 mm,"Net Weight : 3.55 kg
+Gross Weight : 4.85 kg",BLACK,"1 x DisplayPort Cable
+Setup Guide / User manual
+Power adapter",3 Years,,,,"VESA Mount : 100x100mm
+Tilt : -5° ~ +20°",597.888 x 336.312 mm,HDR10,,
+LENOVO,3690.0,SKU-250938360,https://ihavecpu.com/product/38360/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lenovo-legion-r27s-27-ips-fhd-144hz-(3y),Keyboard,2025-09-18 23:22:38.815558+07:00,https://ihavecpu.com/product/38360/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lenovo-legion-r27s-27-ips-fhd-144hz-(3y),LENOVO,"27""","27"" IPS",1920 x 1080,FHD,16.7 Million,250 cd/m²,1500 : 1,1ms (MPRT),16 : 9,144Hz,Flat screen,0.3114 x 0.3114 mm,178° (H) / 178° (V),sRGB : 99% (CIE1931),VESA Media Sync,Anti-Glare,Yes,Yes,"1 x HDMI 2.1 (TMDS)
+1 x DisplayPort 1.2","Consumption (typical) : 12.5 Watt
+Consumption (max) : 22 Watt
+Power Standby Mode : <0.5 Watt
+Power Off Mode : <0.3 Watt",612.2 x 446.2 x 205 mm.,"Net Weight without stand : 3.2 kg
+Net Weight with stand : 3.7 kg
+Weight with Packaging : 6.0 kg",BLACK,"1 x Quick Start Guide
+1 x DisplayPort Cable
+Warranty Card
+1 x Power cable",3 Years,,,No,"VESA Mount : 100x100mm
+Tilt : -5° ~ +22°",597.89 x 336.31 mm,HDR10,81,
+AOC,2990.0,SKU-250127586,https://ihavecpu.com/product/27586/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-24g42e-67-23.8-ips-fhd-180hz-(3y),Keyboard,2025-09-18 23:22:45.661346+07:00,https://ihavecpu.com/product/27586/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-24g42e-67-23.8-ips-fhd-180hz-(3y),AOC,"24""","23.8"" IPS",1920 x 1080,FHD,16.7 Million,300 cd/m²,1000 : 1 (Typical) MBR Sync,"1ms (GtG)
+0.5ms (MPRT)",16 : 9,180Hz,Flat screen,0.2745 x 0.2745 mm,178° (H) / 178° (V) (CR > 10),"NTSC : 106% (CIE1976)
+sRGB : 129% (CIE1931)
+DCI-P3 : 97% (CIE1976)",Adaptive-Sync,,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4",19 Watt,395 x 610 x 126 mm,5.6 kg,BLACK & RED,,3 Years,,1920 x 1080,No,,,HDR10,,Delta E< 2
+DAHUA,3390.0,SKU-250127578,https://ihavecpu.com/product/27578/portable-monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%81%E0%B8%9E%E0%B8%B2)-dahua-dhi-pm16-s201s-15.6-ips-fhd-60hz-(3y),Keyboard,2025-09-18 23:22:52.299602+07:00,https://ihavecpu.com/product/27578/portable-monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%81%E0%B8%9E%E0%B8%B2)-dahua-dhi-pm16-s201s-15.6-ips-fhd-60hz-(3y),DAHUA,"16""","15.6"" IPS",1920 x 1080,FHD,16.7 Million,250 cd/m²,800: 1,6ms (OD),16 : 9,60Hz,,,170° (H) / 170° (V),NTSC : 45%,N/A,,Yes,Yes,"1 x Mini HDMI
+2 x USB 2.0 Type-C Ports
+1 x Headphone jack",15 Watt,355 x 210 x 12.25 mm,1.47 kg,BLACK,,3 Years,,,2 x 1 Watt Speakers,,,,,
+GIGABYTE,3590.0,SKU-250229624,https://ihavecpu.com/product/29624/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-gs25f2-24.5-ips-fhd-200hz-(3y),Keyboard,2025-09-18 23:22:58.248174+07:00,https://ihavecpu.com/product/29624/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-gs25f2-24.5-ips-fhd-200hz-(3y),GIGABYTE,"25""","24.5"" SS IPS",1920 x 1080,FHD,16.7 Million,300 cd/m² (Typ.),1000 : 1,1ms (GtG),16 : 9,200Hz,Flat screen,0.0944X 0.2802,178° (H) / 178° (V),sRGB : 120%,AMD FreeSync™ Premium,Non-Glare,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Earphone Jack",18 Watt,556.9 x 402.0 x 179.4 mm,"Net Weight without stand : 2.37Kg
+Net Weight with stand : 3.11 kg",BLACK,,3 Years,,,2 x 2 Watt Speakers,,543.744 x 302.616 (mm),HDR10,,
+MSI,3690.0,SKU-250431906,https://ihavecpu.com/product/31906/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-255f-e20-24.5-rapid-ips-fhd-200hz-(3y),Keyboard,2025-09-18 23:23:13.442061+07:00,https://ihavecpu.com/product/31906/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-255f-e20-24.5-rapid-ips-fhd-200hz-(3y),MSI,"25""","24.5"" Rapid IPS",1920 x 1080,FHD,1.07 Billion (8bits+FRC) (10 bits),300 cd/m²,1000 : 1,0.5ms (GtG at Min),16 : 9,200Hz,Flat screen,0.2832 x 0.2802 mm,178° (H) / 178° (V),"sRGB : 100% (CIE1976)
+DCI-P3 : 78% (CIE1976)
+Adobe RGB : 83% (CIE1976)",AMD FreeSync™ Premium,Anti-Glare,Yes,Yes,"2 x HDMI 2.0b
+1 x DisplayPort 1.2a (HBR2)
+1 x Audio Out",Power Input : 100-240 V 50/60Hz,557.1 x 418.5 x 220.1 mm,Weight (NW / GW) : 5.12 kg 3.24 kg,BLACK,"1 x HDMI Cable
+1 x AC/DC Adapter
+1 x Quick Start Guide",3 Years,,,No,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Tilt : -5° ~ +20°",543.744 x 302.616 (mm),HDR Ready,,
+AOC,3990.0,SKU-250432396,https://ihavecpu.com/product/32396/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-24g11ze-67-23.8-ips-fhd-240hz(oc)-(3y),Keyboard,2025-09-18 23:23:20.377268+07:00,https://ihavecpu.com/product/32396/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-24g11ze-67-23.8-ips-fhd-240hz(oc)-(3y),AOC,"24""","23.8"" Fast IPS",1920 x 1080,FHD,16.7 Million,300 cd/m² (Typ.),"1000 : 1 (Typ.)
+80 Million : 1 (DCR)","1ms (GtG)
+0.3ms (MPRT)",16 : 9,200Hz up to 240Hz (overclock),Flat screen,0.2745 mm (H) x 0.2745 mm (V),178° (H) / 178° (V),"sRGB : 127% (CIE1931)
+DCI-P3 : 94% (CIE1976)",Adaptive-Sync,,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Earphone Jack",Consumption (typical) : 30 Watt,539.7 x 433.3 x 196.2 mm,"Net Weight without stand : 2.93 kg
+Net Weight with stand : 3.3 kg
+Gross Weight : 4.27 kg",BLACK & RED,,3 Years,,"HDMI : 1920 x 1080 @200Hz (Up to 240Hz)
+DisplayPort : 1920 x 1080 @200Hz (Up to 240Hz)",No,"Kensington Lock : Yes
+VESA Wall Mounting : 100x100mm
+Tilt : -5° ~ +20°",527.04 x 296.46 mm,HDR10,,Delta E< 2
+LG,3090.0,SKU-240619485,https://ihavecpu.com/product/19485/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-24gs50f-b-23.7-va-fhd-180hz-(3y),Keyboard,2025-09-18 23:23:27.322737+07:00,https://ihavecpu.com/product/19485/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-24gs50f-b-23.7-va-fhd-180hz-(3y),LG,"24""","23.7"" VA",1920 x 1080,FHD,16.7 Million 8 bits (6bits+FRC),"200 cd/m² (Min)
+250 cd/m² (Typ.)","3000 : 1 (Typ.)
+1800 : 1 (Min.)","1ms (MBR)
+5ms (GtG at Faster)",16 : 9,180Hz,Flat screen,0.2739 x 0.2739 mm,178° (H) / 178° (V),NTSC : 72% (CIE1931) (Typ),AMD FreeSync™,Anti-Glare,Yes,Yes,"1 x DisplayPort 1.4
+2 x HDMI 2.0","Power Input : 100-240 V 50/60Hz
+DC Output : 19V 1.3A
+Power Type : External Power Adaptor
+Consumption (DC Off) : 0.3 Watt
+Consumption (Sleep Mode) : 0.5 Watt
+Consumption (typical) : 15.7 Watt
+Consumption (max) : 16 Watt
+Consumption (Energy Star) : 18 Watt",539.5 x 414.2 x 195.6 mm,"Net Weight without stand : 2.9 kg
+Net Weight with stand : 3.5 kg
+Net Weight with Packaging : 5.3 kg",BLACK,"Monitor
+Stand
+1 x HDMI Cable
+1 x AC/DC Adapter
+Setup Guide / User manual",3 Years,,,No,"Display Position Adjustments : Tilt
+Wall Mountable : 100x100mm",,HDR10,,
+DAHUA,3190.0,SKU-240822266,https://ihavecpu.com/product/22266/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm24-e230cn-23.6-va-fhd-curved-180hz-(3y),Keyboard,2025-09-18 23:23:34.163962+07:00,https://ihavecpu.com/product/22266/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm24-e230cn-23.6-va-fhd-curved-180hz-(3y),DAHUA,"24""","23.6"" VA",1920 x 1080,FHD,16.7 Million 8 bits,250 cd/m² (Typ.),3000 : 1 (Typ.),1ms (MPRT),16 : 9,180Hz,Curved screen 1500R,,178° (H) / 178° (V),"sRGB : 99%
+NTSC : 83%
+DCI-P3 : 85%
+Adobe RGB : 80%",Adaptive-Sync,,Yes,Yes,"2 x HDMI
+1 x DisplayPort","Power Input : 100-240 V 12V 2.5A
+Power Type : External Adaptor
+Power Standby Mode : Less than 0.5 Watt
+Consumption (typical) : 24 Watt
+Consumption (max) : 35 Watt",537.86 x 333.54 x 73.96 mm.,"Net Weight : 3.2 kg
+Gross Weight : 4.9 kg",BLACK,,3 Years,,,No,"VESA Mount : 75x75mm
+Tilt -5° ~ +15°",,,,
+AOC,3990.0,SKU-241125901,https://ihavecpu.com/product/25901/portable-monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%81%E0%B8%9E%E0%B8%B2)-aoc-16t10-67-15.6-ips-fhd-60hz-(3y),Keyboard,2025-09-18 23:23:40.437079+07:00,https://ihavecpu.com/product/25901/portable-monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%81%E0%B8%9E%E0%B8%B2)-aoc-16t10-67-15.6-ips-fhd-60hz-(3y),AOC,"16""","15.6"" IPS",1920 x 1080,FHD (Full HD),16.7 Million,250 cd/m²,"50 Million : 1 (DCR)
+700: 1 (Typical)",5ms (GtG),16 : 9,60Hz,Flat screen,0.17925 x 0.17925,178° (H) / 178° (V) (CR > 10),,,,Yes,Yes,"1 x Mini HDMI
+2 x USB Type C",10 Watt,354.2 x 222.4 x 9.6 mm,1.1 kg,BLACK,,3 Years,,,2 x 1 Watt Speakers,,,,,
+AOC,4290.0,SKU-250634408,https://ihavecpu.com/product/34408/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-24g4h-67-23.8-ips-fhd-200hz-(3y),Keyboard,2025-09-18 23:23:46.680424+07:00,https://ihavecpu.com/product/34408/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-24g4h-67-23.8-ips-fhd-200hz-(3y),AOC,"24""","23.8"" IPS",1920 x 1080,FHD,16.7 Million,300 cd/m² (Typical),"1000 : 1 (Typical)
+80 Million : 1 (DCR)","1ms (GtG)
+0.3ms (MPRT)",16 : 9,200Hz,Flat screen,0.0915 x 0.2745 mm,178° (H) / 178° (V) (CR > 10),"NTSC : 105% (CIE1976)
+sRGB : 126% (CIE1931)
+DCI-P3 : 96% (CIE1976)",Adaptive-Sync,,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Earphone Jack",Consumption (typical) : 22 Watt,540 x 382.1~495.1 x 239.7 mm,"Net Weight without stand :
+Net Weight with stand : 3.93 kg
+Weight with Packaging :",BLACK & RED,,3 Years,,"HDMI : 1920 x 1080 @200Hz
+DisplayPort : 1920 x 1080 @200Hz",No,"VESA Mount : 100x100mm
+Height Adjustment : 130mm
+Tilt : -5° ~ +23°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°",527.04 x 296.46 mm,HDR10,,Delta E< 2
+ACER,3790.0,SKU-241126182,https://ihavecpu.com/product/26182/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-acer-nitro-vg240y-x1bmiipx-23.8-ips-fhd-200hz(oc)-(3y),Keyboard,2025-09-18 23:23:53.662537+07:00,https://ihavecpu.com/product/26182/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-acer-nitro-vg240y-x1bmiipx-23.8-ips-fhd-200hz(oc)-(3y),ACER,"24""","23.8"" IPS",1920 x 1080,FHD (Full HD),16.7 Million (6bits+FRC),250 cd/m² (Typ.),"1000 : 1 (Native)
+100 Million : 1 Max (ACM)","1ms (VRB)
+1ms / 0.5ms (GtG at Min)",16 : 9,200Hz,Flat screen,0.275 x 0.275 mm,178° (H) / 178° (V),sRGB 99%,AMD FreeSync™ Premium,,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort","Power Supply : Internal 100-240 V
+Power Off Mode : 0.3 Watt
+Power Saving Mode : 0.5 Watt
+Power On Mode : 14.63 Watt",540.03 x 410.56 x 190.93 mm,3.0 kg,BLACK,1 x HDMI Cable,3 Years,,"HDMI : 1920 x 1080 (Up to 200Hz)
+DisplayPort : 1920 x 1080 (Up to 200Hz)",2 Watt Speakers,"VESA Wall Mounting : 100x100mm
+Tilt : -5° ~ +25°",527.04 x 296.46 mm,HDR10,,
+ACER,4650.0,SKU-250229164,https://ihavecpu.com/product/29164/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-acer-vg270-x1bmiipx-27-ips-fhd-200hz-(3y),Keyboard,2025-09-18 23:24:00.710929+07:00,https://ihavecpu.com/product/29164/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-acer-vg270-x1bmiipx-27-ips-fhd-200hz-(3y),ACER,"27""","27"" IPS",1920 x 1080,FHD,16.7 Million,250 nits,"1000 : 1 (Native)
+100 Million : 1 Max (ACM)","1ms
+0.5ms (GtG at Min)",16 : 9,200Hz (overclock),Flat screen,,178° (H) / 178° (V),sRGB : 99%,AMD FreeSync™ Premium,,Yes,Yes,"2 x HDMI
+1 x DisplayPort
+1 x Audio line-out",,681 x 612 x 365 mm,3.4 kg,BLACK,,3 Years,,,2 x 2 Watt Speakers,,,HDR10,,
+AOC,4690.0,SKU-250330679,https://ihavecpu.com/product/30679/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-27g11ze2-67-27-ips-fhd-240hz-(3y),Keyboard,2025-09-18 23:24:07.091294+07:00,https://ihavecpu.com/product/30679/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-27g11ze2-67-27-ips-fhd-240hz-(3y),AOC,"27""","27"" Fast IPS",1920 x 1080,FHD,16.7 Million,300 cd/m² (Typ.),1000 : 1 (Typ) 80 Million : 1 (DCR),"1ms (GtG)
+0.3ms (MPRT)",16 : 9,200Hz up to 240Hz (overclock),Flat screen,0.31125 x 0.31125 mm,178° (H) / 178° (V) (CR > 10),"sRGB : 123% (CIE1931)
+DCI-P3 : 92% (CIE1976)",Adaptive-Sync,,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x 3.5mm Audio Out",Consumption (typical) : 34 Watt,614.6 x 460.6 x 197.6 mm,"Net Weight without stand : 3.6 kg
+Net Weight with stand : 4.0 kg
+Net Weight with Packaging : 5.54 kg",BLACK RED,,3 Years,,"DisplayPort : 1920 x 1080 @200Hz (Up to 240Hz)
+HDMI : 1920 x 1080 @200Hz",No,"VESA Mount : Yes
+VESA Mounting Interface : 100x100mm
+Tilt / -5° ~ +20°",597.6 x 336.15 mm,HDR10,,Delta E< 2
+LG,3490.0,SKU-240619704,https://ihavecpu.com/product/19704/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-24gs60f-b-23.8-ips-fhd-180hz-(3y),Keyboard,2025-09-18 23:24:14.010160+07:00,https://ihavecpu.com/product/19704/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-24gs60f-b-23.8-ips-fhd-180hz-(3y),LG,"24""","23.8"" IPS",1920 x 1080,FHD,16.7 Million,"300 cd/m² (Typ.)
+240 cd/m² (Min)","1000 : 1 (Typ.)
+700: 1 (Min.)",1ms (GtG at Faster),16 : 9,180Hz,Flat screen,0.2745 x 0.2745 mm,178° (H) / 178° (V),"sRGB : 99% (CIE1931) (Typ)
+sRGB : 90% (CIE1931) (Min)","NVIDIA® G-SYNC® Compatible
+AMD FreeSync™",Anti-Glare,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4","Power Input : 100-240 V 50/60Hz
+Power Type : External Power Adaptor
+Consumption (DC Off) : Less than 0.3 Watt
+Consumption (Sleep Mode) : Less than 0.5 Watt
+Power On Mode : 17 Watt",540.8 x 408.9 x 180.5 mm.,"Net Weight without stand : 3.5 kg
+Net Weight with stand : 4.0 kg
+Net Weight with Packaging : 5.2 kg",BLACK,,3 Years,,,No,"Wall Mountable : 100x100mm
+Tilt -5° ~ +15°",,HDR10,,
+VIEWSONIC,3590.0,SKU-241226906,https://ihavecpu.com/product/26906/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-vx2479a-hd-pro-23.8-ips-fhd-240hz-(3y),Keyboard,2025-09-18 23:24:20.730548+07:00,https://ihavecpu.com/product/26906/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-vx2479a-hd-pro-23.8-ips-fhd-240hz-(3y),VIEWSONIC,"24""","23.8"" IPS",1920 x 1080,FHD (Full HD),16.7 Million,250 cd/m² (Typ.),1000 : 1 (Typ.),1ms (MPRT),16 : 9,240Hz,Flat screen,,178° (H) / 178° (V),"NTSC : 72% (Typ)
+sRGB : 102% (Typ)",AMD FreeSync™,"Anti-Glare
+3H Hard Coating",Yes,Yes,"2 x HDMI 1.4
+1 x DisplayPort
+1 x 3.5mm Audio Out","Eco Mode (Conserve) : 19 Watt
+Eco Mode (Optimized) : 22 Watt
+Consumption (typical) : 26 Watt
+Consumption (max) : 28 Watt
+Voltage : AC 100-240V
+Stand-by : 0.5 Watt
+Power Supply : External Power Adaptor",605 x 400 x 120 mm,"Net : 7.1 kg
+Net Without Stand : 6.1 kg
+Gross : 9.3 kg",BLACK,,3 Years,,,,,,HDR10,,Delta E< 1
+ASROCK,4990.0,SKU-250635213,https://ihavecpu.com/product/35213/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asrock-pg27qft1b-27-ips-180hz-2k-(3y),Keyboard,2025-09-18 23:24:27.125380+07:00,https://ihavecpu.com/product/35213/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asrock-pg27qft1b-27-ips-180hz-2k-(3y),ASROCK,"27""","27"" IPS",2560 x 1440,2K QHD,1.07 Billion (8bits+FRC),400 cd/m² (Typ.),1000 : 1 (Typ.),"1ms (MPRT)
+5ms (GtG)",16 : 9,180Hz,Flat screen,0.2331 mm,178° (H) / 178° (V),"sRGB : 99%
+DCI-P3 : 90%",AMD FreeSync™,Anti-Glare,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Earphone Jack","Consumption (max) : 55 Watt
+Power Saving Mode : ≦0.5 Watt
+Power Off Mode : ≦0.3 Watt",614 x 460 x 237 mm,"Net Weight without stand : 5.35 kg
+Net Weight with stand : 5.8 Kg
+Weight with Packaging : 7.4 kg",,"1 x HDMI Cable
+1 x DisplayPort Cable
+Setup Guide / User manual
+1 x Power cable",3 Years,"HDMI : 15 ~ 215KHz (H) / 48 ~ 144Hz (V)
+DisplayPort : 265 ~ 265KHz (H) / 48~180 Hz(V)",,2 x 2 Watt Speakers,"VESA Mount : 100x100mm
+Tilt : -5° ~ +20°",596.736 x 335.664 mm,VESA DisplayHDR™ 400,,
+LG,3850.0,SKU-240822440,https://ihavecpu.com/product/22440/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-27gs50f-b-27-va-fhd-180hz-(3y),Keyboard,2025-09-18 23:24:42.319838+07:00,https://ihavecpu.com/product/22440/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-27gs50f-b-27-va-fhd-180hz-(3y),LG,"27""","27"" VA",1920 x 1080,FHD,16.7 Million,"200 cd/m² (Min)
+250 cd/m² (Typ.)","3000 : 1 (Typ.)
+2400 : 1 (Min.)",5ms (GtG at Faster),16 : 9,180Hz,Flat screen,0.3114 x 0.3114 mm,178° (H) / 178° (V),"NTSC : 72% (CIE1931) (Typ)
+NTSC : 68% (CIE1931) (Min)",AMD FreeSync™,Anti-Glare,Yes,Yes,"1 x DisplayPort 1.4
+2 x HDMI 2.0","Power Input : 100-240 V 50/60Hz
+Power Type : External Power Adaptor
+Consumption (DC Off) : Less than 0.3 Watt
+Consumption (Sleep Mode) : Less than 0.5 Watt
+Consumption (max) : 20 Watt",613.69 x 201.61 x 456.05 mm,"Net Weight without stand : 3.2 kg
+Net Weight with stand : 3.8 kg
+Net Weight with Packaging : 5.9 kg",BLACK,"Monitor
+Stand
+1 x HDMI Cable
+1 x AC/DC Adapter",3 Years,,,No,"Wall Mountable : 100x100mm
+Tilt -5° ~ +15°",,"HDR10
+HDR Effect",,
+AOC,5390.0,SKU-250330680,https://ihavecpu.com/product/30680/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-q27g11e-67-27-ips-2k-180hz-(3y),Keyboard,2025-09-18 23:24:49.173960+07:00,https://ihavecpu.com/product/30680/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-q27g11e-67-27-ips-2k-180hz-(3y),AOC,"27""","27"" Fast IPS",2560 x 1440,2K QHD,16.7 Million,300 cd/m² (Typ.),1000 : 1 (Typ) 80 Million : 1 (DCR),"1ms (GtG)
+0.5ms (MPRT)",16 : 9,180Hz,Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V) (CR > 10),"sRGB : 99% (CIE1931)
+DCI-P3 : 90% (CIE1931)",Adaptive-Sync,,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x 3.5mm Audio Out",Consumption (typical) : 42 Watt,614.6 x 460.6 x 197.6 mm,"Net Weight without stand : 3.6 kg
+Net Weight with stand : 4.01 kg
+Weight with Packaging : 5.34 kg",BLACK RED,,3 Years,,"DisplayPort : 2560 x 1440 @180Hz
+HDMI : 2560 x 1440 @144Hz",No,"VESA Mount : Yes
+VESA Mounting Interface : 100x100mm
+Tilt : -5° ~ +20°",596.736 x 335.664 mm,HDR10,,Delta E< 2
+MSI,4990.0,SKU-250228910,https://ihavecpu.com/product/28910/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-255pxf-24.5-rapid-ips-fhd-300hz-(3y),Keyboard,2025-09-18 23:24:56.022829+07:00,https://ihavecpu.com/product/28910/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-255pxf-24.5-rapid-ips-fhd-300hz-(3y),MSI,"25""","24.5"" Rapid IPS",1920 x 1080,FHD,1.07 Billion (10 bits) (8bits+FRC),250 nits (SDR),1000 : 1,0.5ms (GtG at Min),16 : 9,300Hz,Flat screen,0.2832 x 0.2802 mm,178° (H) / 178° (V),"Adobe RGB : 87% (CIE1976)
+DCI-P3 : 90% (CIE1976)
+sRGB : 120% (CIE1976)",AMD FreeSync™ Premium,Anti-Glare,Yes,Yes,"2 x HDMI 2.0b (FHD@240Hz)
+1 x DisplayPort 1.4a
+1 x Headphone",,557.1 x 227.9 x 511.9 mm,Weight (NW / GW) : 5.3 kg / 7.8 kg,BLACK,"1 x Quick Start Guide
+1 x DisplayPort Cable (1.4a)
+1 x Power cord (C13)
+4x Stand Screw",3 Years,53.28~333KHz (H) 48~300Hz (V),,2 x 2 Watt Speakers,,,HDR Ready,,
+VIEWSONIC,4690.0,SKU-250330023,https://ihavecpu.com/product/30023/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg2409a-23.8-ips-fhd-240hz-(3y),Keyboard,2025-09-18 23:25:02.721390+07:00,https://ihavecpu.com/product/30023/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg2409a-23.8-ips-fhd-240hz-(3y),VIEWSONIC,"24""","23.8"" IPS",1920 x 1080,(Full HD),16.7 Million,250 cd/m² (Typ.),1000 : 1 (Typ.),1ms (MPRT),16 : 9,240Hz,Flat screen,,178° (H) / 178° (V),NTSC : 72% (Typ),AMD FreeSync™,Anti-Glare 3H Hard Coating,Yes,Software solution,"2 x HDMI 1.4
+1 x DisplayPort
+1 x 3.5mm Audio Out
+Power in : DC Socket","Eco Mode (Conserve) : 19 Watt
+Eco Mode (Optimized) : 22 Watt
+Consumption (typical) : 26 Watt
+Consumption (max) : 28 Watt
+Voltage : AC 100-240V
+Stand-by : 0.5 Watt
+Power Supply : External Power Adaptor",607 x 396 x 180 mm,"Net : 4.8 kg
+Net Without Stand : 2.8 kg
+Gross : 6.5 kg",BLACK,"Monitor
+1 x AC/DC Adapter
+1 x Quick Start Guide
+1 x 3-pin Plug (IEC C13 / CEE22)
+1 x DisplayPort Cable (v1.2; Male-Male)",3 Years,"Frequency Horizontal : 30 ~ 268KHz
+Frequency Horizontal : 48 ~ 240Hz",,,,,HDR10,,
+ACER,4990.0,SKU-250127364,https://ihavecpu.com/product/27364/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-acer-nitro-vg250q-fbmiipx-24-ips-fhd-300hz,Keyboard,2025-09-18 23:25:09.353789+07:00,https://ihavecpu.com/product/27364/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-acer-nitro-vg250q-fbmiipx-24-ips-fhd-300hz,ACER,"25""","24.5"" IPS",1920 x 1080,FHD,16.7 Million 8 bits,250 nits,1000 : 1,1ms (VRB),16 : 9,300Hz,Flat screen,0.2832 mm,178° (H) / 178° (V),sRGB : 99%,AMD FreeSync™ Premium,,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort
+1 x Audio Out",Power Supply : 100-240 V External,557.8 x 419.5 x 240.1 mm,,BLACK,,3 Years,,"HDMI : 1920 x 1080 @240Hz
+DisplayPort : 1920 x 1080 @300Hz",2 x 2 Watt Speakers,"VESA Wall Mounting : 100x100mm
+Tilt : -5° ~ +25°",543.744 x 302.616 (mm),HDR10,,
+AOC,4450.0,SKU-250127587,https://ihavecpu.com/product/27587/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-27g42e-67-27-ips-fhd-180hz-(3y),Keyboard,2025-09-18 23:25:16.058785+07:00,https://ihavecpu.com/product/27587/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-27g42e-67-27-ips-fhd-180hz-(3y),AOC,"27""","27"" IPS",1920 x 1080,FHD,16.7 Million,300 cd/m²,1000 : 1 (Typ) 80 Million : 1 (DCR),0.5ms (MPRT) 1ms (GtG),16 : 9,180Hz,Flat screen,0.3108 x 0.3108 mm,178° (H) / 178° (V) (CR > 10),"NTSC : 104% (CIE1976)
+sRGB : 128% (CIE1931)
+DCI-P3 : 95% (CIE1976)",Adaptive-Sync,,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4",22 Watt,613.9 x 449.7 x 197.6 mm,6.4 kg,BLACK & RED,,3 Years,,1920 x 1080 @180Hz DisplayPort™ HDMI™,No,,,HDR10,,Delta E< 2
+AOC,5900.0,SKU-250635125,https://ihavecpu.com/product/35125/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-q27g4f-67-27-ips-2k-180hz-(3y),Keyboard,2025-09-18 23:25:22.921644+07:00,https://ihavecpu.com/product/35125/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-q27g4f-67-27-ips-2k-180hz-(3y),AOC,"27""","27"" IPS",2560 x 1440,2K QHD,16.7 Million,300 cd/m² (Typical),1000 : 1 (Typical) Mega ∞ DCR,"0.5ms (MPRT)
+1ms (GtG)",16 : 9,180Hz,Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V),"NTSC : 102% (CIE1976)
+sRGB : 120% (CIE1931)
+DCI-P3 : 93% (CIE1976)",NVIDIA® G-SYNC® Compatible,,Yes,Yes,"1 x HDMI 2.0 (HDCP 2.2)
+1 x DisplayPort 1.4 (HDCP 2.2)","Consumption (typical) : 23 Watt
+Power Supply : Internal 100-240 V ～1.5A 50/60Hz",613.9 x 385.6~515.6 x 239.7 mm,"Net Weight without stand : 3.4 kg
+Net Weight with stand : 4.8 kg
+Weight with Packaging : 7.93 kg",BLACK & RED,,3 Years,,"HDMI : 2560 x 1440 @144Hz
+DisplayPort : 2560 x 1440 @180Hz",No,"VESA Mount : 100x100mm
+Height Adjustment : 0~140mm
+Tilt : -5° ~ +23°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°",596.736 x 335.664 mm,HDR10,,Delta E< 2
+GIGABYTE,4150.0,SKU-240821595,https://ihavecpu.com/product/21595/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-gs27fa-27-ips-fhd-180hz-(3y),Keyboard,2025-09-18 23:25:29.973755+07:00,https://ihavecpu.com/product/21595/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-gs27fa-27-ips-fhd-180hz-(3y),GIGABYTE,"27""","27"" IPS",1920 x 1080,FHD,16.7 Million,300 cd/m² (Typ.),1000 : 1,1ms (MPRT),16 : 9,180Hz,Flat screen,0.3108 x 0.3108 mm,178° (H) / 178° (V),sRGB : 105%,"AMD FreeSync™ Premium
+Adaptive-Sync",Non-Glare,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Earphone Jack","Power Input : 100-240 V 50/60Hz
+Power Off Mode : 0.3 Watt
+Power Saving Mode : 0.5 Watt
+Power Consumption : 23 Watt",619 x 447 x 172 mm,"Net Weight with stand : 5.02 kg
+Net Weight without stand : 4.1 kg
+Gross Weight : 6.91 kg",BLACK,,3 Years,,DisplayPort : 1920 x 1080 (Up to 180Hz),No,"VESA Wall Mounting : 100x100mm
+Tilt -5° ~ +20°",596.74 x 335.66 mm,HDR Ready,,
+VIEWSONIC,4750.0,SKU-250127371,https://ihavecpu.com/product/27371/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg2709a-27-ips-fhd-240hz-(3y),Keyboard,2025-09-18 23:25:36.914956+07:00,https://ihavecpu.com/product/27371/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg2709a-27-ips-fhd-240hz-(3y),VIEWSONIC,"27""","27"" IPS Technology",1920 x 1080,FHD (Full HD),16.7 Million,250 cd/m² (Typ.),1000 : 1 (Typ.),1ms (MPRT),16 : 9,240Hz,Flat screen,0.311 x 0.311 mm,178° (H) / 178° (V),"NTSC : 72% (Typ)
+sRGB : 104% (Typ)",AMD FreeSync™,Anti-Glare 3H Hard Coating,Yes,Software solution,"1 x 3.5mm Audio Out
+2 x HDMI 1.4
+1 x DisplayPort
+Power in : DC Socket (Center Positive)","Eco Mode (Conserve) : 24 Watt
+Eco Mode (Optimized) : 28 Watt
+Consumption (typical) : 30 Watt
+Consumption (max) : 34 Watt
+Voltage : AC 100-240V
+Stand-by : 0.5 Watt
+Power Supply : External Power Adaptor",677 x 494 x 168 mm,"Net : 12.4 kg
+Net Without Stand : 8.0 kg
+Gross : 16.3 kg",BLACK,"Monitor
+1 x AC/DC Adapter
+1 x Quick Start Guide
+1 x 3-pin Plug (IEC C13 / CEE22)
+1 x DisplayPort Cable (v1.2; Male-Male)",3 Years,,,,,,HDR10,,Delta E< 1
+ASUS,5590.0,SKU-250735607,https://ihavecpu.com/product/35607/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-tuf-gaming-vg279qm5a-27-ips-fhd-240hz-(3y),Keyboard,2025-09-18 23:25:43.613701+07:00,https://ihavecpu.com/product/35607/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-tuf-gaming-vg279qm5a-27-ips-fhd-240hz-(3y),ASUS,"27""","27"" Fast IPS",1920 x 1080,(Full HD),16.7 Million,300 cd/m² (Typ.),1000 : 1 (Typ.),"1ms (GtG)
+0.3ms (GtG at Min)",16 : 9,240Hz,Flat screen,0.311 mm,178° (H) / 178° (V),sRGB : 99%,"AMD FreeSync™ Premium
+NVIDIA® G-SYNC® Compatible
+VESA AdaptiveSync",Anti-Glare,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort 1.4 (HBR2)
+1 x Earphone Jack","Power Consumption : ≦18 Watt
+Power Saving Mode : <0.5 Watt
+Power Off Mode : <0.3 Watt
+Voltage : 100-240 V 50/60Hz",615 x 453 x 193 mm,"Net Weight without stand : 3.7 kg
+Net Weight with stand : 4.5 kg
+Gross Weight : 6.1 kg",,"1 x Quick Start Guide
+1 x DisplayPort Cable
+Warranty Card
+1 x Power cord
+L-shaped Screwdriver",3 Years,"DisplayPort : 267~267KHz (H) / 48~240Hz (V)
+HDMI : 30 ~ 225KHz (H) / 48~240Hz (V)",,2 x 2 Watt Speakers,"Kensington Lock : Yes
+VESA Wall Mounting : 100x100mm
+Height Adjustment : No
+Tilt : -5° ~ +23°",596.736 x 335.664 mm,HDR10,,
+AOC,6190.0,SKU-250533020,https://ihavecpu.com/product/33020/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-q27g42ze-67-27-ips-2k-240hz(oc-260hz)-(3y),Keyboard,2025-09-18 23:25:50.382681+07:00,https://ihavecpu.com/product/33020/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-q27g42ze-67-27-ips-2k-240hz(oc-260hz)-(3y),AOC,"27""","27"" Fast IPS",2560 x 1440,2K QHD,16.7 Million,300 cd/m² (Typ.),1300: 1 (Typical) Mega ∞ DCR,"1ms (GtG)
+0.3ms (MPRT)",16 : 9,"240Hz
+260Hz (overclock)",Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V),"NTSC : 107% (CIE1976)
+sRGB : 120% (CIE1931)
+DCI-P3 : 98.5% (CIE1976)",Adaptive-Sync,Anti-Glare,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Earphone Jack","Power Supply : Internal 100-240 V ～1.5A / 50/60Hz
+Consumption (typical) : 35 Watt",613.9 x 449.7 x 197.6 mm,"Net Weight without stand : 3.45 kg
+Net Weight with stand : 3.84 kg
+Weight with Packaging : 6.1 kg",,,3 Years,,"DisplayPort : 2560 x 1440 @260Hz (OC)
+HDMI : 2560 x 1440 @144Hz",No,"VESA Wall Mounting : 100x100mm
+Tilt : -5° ~ +23°",596.74 x 335.66 mm,HDR10,,Delta E< 2
+ACER,6190.0,SKU-250837748,https://ihavecpu.com/product/37748/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-acer-predator-xb273u-x1bmiiprx-27-ips-2k-200hz-(3y),Keyboard,2025-09-18 23:25:57.203701+07:00,https://ihavecpu.com/product/37748/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-acer-predator-xb273u-x1bmiiprx-27-ips-2k-200hz-(3y),ACER,"27""","27"" IPS",2560 x 1440,2K WQHD,1.07 Billion (8bits+FRC),"400 nits (HDR Peak)
+350 nits",100 Million : 1 Max (ACM),"1ms (GtG)
+0.5ms (GtG at Min)",16 : 9,200Hz,Flat screen,,178° (H) / 178° (V),DCI-P3 : 90%,AMD FreeSync™ Premium,,,,"2 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Audio Out",Power Supply : 100-240 V Internal,614.2 x 420~570 x 246 mm,5.54 kg,BLACK/DARK GRAY,,3 Years,,"DisplayPort : 2560 x 1440 @200Hz
+HDMI : 2560 x 1440 @144Hz",2 x 2 Watt Speakers,"VESA Mount : 100x100mm
+Height Adjustment : 150mm
+Tilt : -5° ~ +25°
+Swivel : -20° ~ +20°
+Pivot : -90° ~ +90°",597.6 x 336.15 mm,VESA DisplayHDR™ 400,,
+DAHUA,5290.0,SKU-240923469,https://ihavecpu.com/product/23469/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm27-e331a-27-ips-2k-180hz-(3y),Keyboard,2025-09-18 23:26:12.197571+07:00,https://ihavecpu.com/product/23469/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dahua-lm27-e331a-27-ips-2k-180hz-(3y),DAHUA,"27""","27"" IPS",2560 x 1440,2K QHD,16.7 Million 8 bits,300 cd/m²,1000 : 1,1ms (MPRT),16 : 9,180Hz,Flat screen,,178° (H) / 178° (V),"sRGB : 120%
+NTSC : 85%",Adaptive-Sync,,Yes,Yes,"2 x DisplayPort 1.4
+2 x HDMI 2.1
+1 x 3.5mm Audio Out","Input Voltage : 100-240 V 12V 2.5A 50/60Hz
+Power Type : External Power Adaptor
+Power Standby Mode : Less than 0.5 Watt
+Consumption (max) : 54 Watt",556.38 x 328.44 x 67.20 mm,"Net Weight : 4.7 kg
+Gross Weight : 6.61 kg",BLACK,,3 Years,,DisplayPort : 2560 x 1440 (Up to 180Hz),No,"VESA Mount : 100x100mm
+Height 100mm
+Tilt : -2° ~ 15°
+Swivel : -20° ~ +20°
+Pivot : -­90° ~ 90°",,,,
+VIEWSONIC,6290.0,SKU-250634411,https://ihavecpu.com/product/34411/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-vx2758a-2k-pro-4-27-ips-2k-180hz-(3y),Keyboard,2025-09-18 23:26:18.684537+07:00,https://ihavecpu.com/product/34411/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-vx2758a-2k-pro-4-27-ips-2k-180hz-(3y),VIEWSONIC,"27""","27"" IPS",2560 x 1440,2K QHD,16.7 Million 8 bits,300 cd/m² (Typ.),"1000 : 1 (Typ.)
+80 Million : 1 (DCR)",1ms (MPRT),16 : 9,180Hz,Flat screen,0.233 x 0.233 mm,178° (H) / 178° (V),"DCI-P3 : 95% coverage (Typ)
+NTSC : 97% (Typ)
+sRGB : 137% (Typ)","NVIDIA® G-SYNC® Compatible
+AMD FreeSync™","Anti-Glare
+3H Hard Coating",Yes,Software solution,"2 x HDMI 2.0 (HDCP 2.2)
+1 x DisplayPort 1.4
+1 x 3.5mm Audio Out
+Power in : 3-pin Socket","Consumption (typical) : 39 Watt
+Eco Mode (Conserve) : 24 Watt
+Eco Mode (Optimized) : 32 Watt
+Consumption (max) : 42 Watt
+Stand-by : 0.5 Watt
+Voltage : AC 100-240V
+Power Supply : Internal",241.8 x 167.1~226.1 x 84.1 mm,"Net Weight without stand : 4.5 kg
+Net Weight with stand : 6.3 kg
+Weight with Packaging : 8.1 kg",BLACK,"Monitor
+Stand
+1 x Quick Start Guide
+1 x 3-pin Plug
+1 x DisplayPort Cable",3 Years,,,,"Kensington Lock : Yes
+Height Adjustment : 150mm
+Tilt : -5° ~ +20°
+Swivel : 90°
+Pivot : -90° ~ +90°
+VESA Mount : 100x100mm",,HDR10,,
+ASUS,6590.0,SKU-250635210,https://ihavecpu.com/product/35210/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-tuf-gaming-vg27aq5a-27-ips-2k-210hz(oc)-(3y),Keyboard,2025-09-18 23:26:25.374363+07:00,https://ihavecpu.com/product/35210/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-tuf-gaming-vg27aq5a-27-ips-2k-210hz(oc)-(3y),ASUS,"27""","27"" Fast IPS",2560 x 1440,2K QHD,1.073 Billion (10 bits),300 cd/m² (Typ.),1300: 1 (Typ.),"1ms (GtG)
+0.3ms (GtG at Min)",16 : 9,210Hz (overclock),Flat screen,0.233 mm,178° (H) / 178° (V),"sRGB : 130%
+DCI-P3 : 95%",Adaptive-Sync,Anti-Glare,Yes,Yes,"2 x HDMI v2.0
+1 x DisplayPort 1.4 (HBR2)
+1 x USB 3.2 Gen1 Type-C Port
+1 x Earphone Jack","Power Consumption : <20.8 Watt
+Power Saving Mode : <0.5 Watt
+Power Off Mode : <0.3 Watt
+Voltage : 100-240 V 50/60Hz",615 x 455 x 214 mm,"Net Weight without stand : 4.2 kg
+Net Weight with stand : 5.0 kg
+Weight with Packaging : 7.1 kg",,"1 x HDMI Cable
+1 x Quick Start Guide
+1 x DisplayPort Cable
+Warranty Card
+1 x Power cord
+L-shaped Screwdriver",3 Years,"HDMI : 30 ~ 233KHz (H) / 48 ~ 144Hz (V)
+DisplayPort : 30 ~ 311KHz (H) / 48~210Hz (V)",,2 x 2 Watt Speakers,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Tilt : -5° ~ +20°",596.74 x 335.66 mm,HDR10,,
+BENQ,7290.0,SKU-250431910,https://ihavecpu.com/product/31910/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-mobiuz-ex251-24.5-ips-fhd-220hz-(3y),Keyboard,2025-09-18 23:26:32.397844+07:00,https://ihavecpu.com/product/31910/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-mobiuz-ex251-24.5-ips-fhd-220hz-(3y),BENQ,"24""","24.5"" IPS",1920 x 1080,FHD (Full HD),16.7 Million,"350 cd/m² (Typ.)
+400 cd/m² (HDR Peak)",1000 : 1 (Typ.),1ms (GtG),16 : 9,220Hz,Flat screen,,178° (H) / 178° (V),sRGB : 99%,AMD FreeSync™,Anti-Glare,Yes,Yes,"2 x HDMI v2.0
+1 x DisplayPort 1.2
+1 x USB-C 3.2 Gen 1 5Gbps (Data only)
+2 x USB-A Downstream 3.2 Gen 1 1.5Gbps with Power Delivery Charging 4.5 Watt
+1 x Headphone jack","Voltage : 100-240 V
+Consumption (typical) : 18 Watt
+Consumption (max) : 55 Watt
+Consumption (Sleep Mode) : <0.5 Watt",428.7 x 557.7 x 211.7 mm,"Net Weight : 4.2 kg
+Gross Weight : 6.7 kg",WHITE,"Monitor
+Stand",3 Years,,"HDMI : 1920 x 1080 @220Hz
+DisplayPort : 1920 x 1080 @220Hz",2 x 2.5 Watt Speakers,"VESA Mount : 100x100mm
+Tilt : -5° ~ +20°",,"HDR10
+VESA DisplayHDR™ 400",,
+SAMSUNG,4990.0,SKU-240519087,https://ihavecpu.com/product/19087/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g4-ls25bg400eexxt-25-ips-fhd-240hz-(3y),Keyboard,2025-09-18 23:26:39.293206+07:00,https://ihavecpu.com/product/19087/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g4-ls25bg400eexxt-25-ips-fhd-240hz-(3y),SAMSUNG,"25""","25"" IPS",1920 x 1080,FHD,16.7 Million,"320 cd/m² (Min)
+400 cd/m² (Typical)","1000 : 1 (Typ.)
+Mega ∞ DCR",1ms (GtG),16 : 9,240Hz,Flat screen,,178° (H) / 178° (V),sRGB : 99%,"AMD FreeSync™ Premium
+NVIDIA® G-SYNC® Compatible",Anti-Glare,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort 1.4","Power Input : AC 100-240V
+Power Type : External Adaptor
+Consumption (max) : 35 Watt",558.5 x 552.9 x 244.8 mm,"Net Weight without stand : 2.8 kg
+Net Weight with stand : 4.50 kg
+Net Weight with Packaging : 6.0 kg",BLACK,,3 Years,,,No,"Wall Mountable : 100x100mm
+Height 0~120mm
+Tilt -3° ~ +22°
+Swivel : +15° ~ -15°",543.7 x 302.6 mm,HDR10,,
+LG,6390.0,SKU-250736031,https://ihavecpu.com/product/36031/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-27gs75q-b-27-ips-2k-180hz-(o-c-200hz)-(3y),Keyboard,2025-09-18 23:26:45.948548+07:00,https://ihavecpu.com/product/36031/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-27gs75q-b-27-ips-2k-180hz-(o-c-200hz)-(3y),LG,"27""","27"" IPS",2560 x 1440,2K QHD,16.7 Million,"300 cd/m² (Typ.)
+240 cd/m² (Min)","1000 : 1 (Typ.)
+700: 1 (Min.)",1ms (GtG at Faster),16 : 9,180Hz up to 200Hz (overclock),Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V),sRGB : 99% (CIE1931) (Typ),"NVIDIA® G-SYNC® Compatible
+AMD FreeSync™",,Yes,Yes,"2 x HDMI
+1 x DisplayPort 1.4
+1 x Headphone jack","Consumption (Sleep Mode) : <0.5 Watt
+Consumption (DC Off) : <0.3 Watt
+Power Input : 100-240 V 50/60Hz
+External Power Adaptor",613.5 x 467.7~577.7 x 253.7 mm,"Net Weight without stand : 4.1 kg
+Net Weight with stand : 6.0 kg
+Weight with Packaging : 8.4 kg",,,3 Years,,,,"VESA Mount : 100x100mm
+Height Adjustment : 110mm
+Tilt : -5° ~ +15°
+Pivot : 90°",,HDR10,,
+AOC,7390.0,SKU-240720951,https://ihavecpu.com/product/20951/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-u27b3af-67-27-ips-4k-60hz-(3y),Keyboard,2025-09-18 23:26:52.236837+07:00,https://ihavecpu.com/product/20951/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-u27b3af-67-27-ips-4k-60hz-(3y),AOC,"27""","27"" IPS WLED",3840 x 2160,4K UHD,1.07 Billion (8bits+FRC),350 cd/m² (Typ.),"1000 : 1 (Typical)
+20 Million : 1 (DCR)",4ms (GtG),16 : 9,60Hz,Flat screen,,178° (H) / 178° (V),"sRGB : 128.7% (CIE1931)
+sRGB : 125.1% (CIE1976)
+DCI-P3 : 94.9% (CIE1931)
+DCI-P3 : 99.6% (CIE1976)
+Adobe RGB : 95.4% (CIE1931)
+Adobe RGB : 107.2% (CIE1976)
+NTSC : 91.1% (CIE1931)
+NTSC : 109% (CIE1976)
+BT 709 : 128.7% (CIE1931)
+BT 709 : 125.1% (CIE1976)
+BT 2020 : 68.1% (CIE1931)
+BT 2020 : 72.6% (CIE1976)",Adaptive-Sync,"Anti-Glare
+3H hardness",Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort 1.4","Voltage : 100-240 V 50/60Hz
+Power (Max) : 52 Watt
+Power (Typical) : 27 Watt
+Power Standby Mode : 0.5 Watt
+Power Off Mode : 0.3 Watt",363.8 x 614 x 45.7 mm,"Gross Weight : 8.74 kg
+Net Weight : 5.2 kg
+Net Weight without stand : 3.64 kg",BLACK,,3 Years,,DisplayPort : 3840 x 2160 (Up to 60Hz),2 x 2 Watt Speakers,"VESA Wall Mounting : 100x100mm
+Tilt : -5° ~ +20°
+Height Adjustment : 110mm",597.88 x 336.31 mm,HDR10,,
+VIEWSONIC,7190.0,SKU-241226533,https://ihavecpu.com/product/26533/portable-monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%81%E0%B8%9E%E0%B8%B2)-viewsonic-vx1754-17-ips-fhd-144hz-(3y),Keyboard,2025-09-18 23:26:59.114233+07:00,https://ihavecpu.com/product/26533/portable-monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%81%E0%B8%9E%E0%B8%B2)-viewsonic-vx1754-17-ips-fhd-144hz-(3y),VIEWSONIC,"17""","17"" IPS",1920 x 1080,FHD,16.7 Million,250 cd/m²,800: 1 (Typ.),4ms (Typical GTG),16 : 9,144Hz,Flat screen,,170° (H) / 170° (V),NTSC : 45% (Typ),FreeSync,,,Software solution,"1 x Mini HDMI
+1 x 3.5mm Audio Out
+Power in : 1 x USB Type-C","Eco Mode (Conserve) : 10W
+Eco Mode (Optimized) : 11 Watt
+Consumption (typical) : 12 Watt
+Consumption (max) : 13W
+Voltage : DC 5V 9V 12V 15V 20 V
+Stand-by : <0.5 Watt
+Power Supply : External (Optional)",476 x 368 x 121 mm,"Net : 21 kg
+Net Without Stand : 2 kg
+Gross : 4.6 kg",GRAY,"Monitor
+1 x Quick Start Guide
+1 x USB Type-C Cable Male-Male
+1 x mini HDMI to HDMI Cable (v1.4; Male-Male)
+1 x Sleeve case",3 Years,,,,,,,,
+XIAOMI,8900.0,SKU-250736270,https://ihavecpu.com/product/36270/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-xiaomi-a27ui-27-ips-4k-60hz-(3y),Keyboard,2025-09-18 23:27:05.334312+07:00,https://ihavecpu.com/product/36270/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-xiaomi-a27ui-27-ips-4k-60hz-(3y),XIAOMI,"27""","27"" IPS",3840 x 2160,4K UHD,1.07 Billion 10 bits (8bits+FRC),360 nits (Typical),1200 : 1 (Typical),6ms,16 : 9,60Hz,Flat screen,0.1554 x 0.1554 mm,178° (H) / 178° (V),"DCI-P3 : 95%
+sRGB : 100%",,,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort 1.4
+2 x USB-A 2.0
+1 x USB-C
+1 x Audio Out","Power (Max) : 120 Watt
+Power Input : 24 V",613 x 511 x 185 mm,Net Weight : 5.5 kg,BLACK,"1 x HDMI Cable
+Setup Guide / User manual
+Power adapter
+1 x USB-C cable
+1 x Screw",3 Years,,,,"VESA Mount : 75x75mm
+Height Adjustment : 0~120mm
+Tilt : -5° ~ +21°
+Swivel : -35˚ ~ +35˚
+Pivot : -92˚ ~ 92˚",,HDR10,,Delta E< 1
+AOC,8990.0,SKU-250837624,https://ihavecpu.com/product/37624/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-q27g40xmn-27-fast-va-qd-miniled-2k-180hz-(3y),Keyboard,2025-09-18 23:27:11.937976+07:00,https://ihavecpu.com/product/37624/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-aoc-q27g40xmn-27-fast-va-qd-miniled-2k-180hz-(3y),AOC,"27""","27"" Fast VA Mini-LED",2560 x 1440,2K QHD,16.7 Million,"450 cd/m² (Typ.)
+1200 cd/m² (HDR Peak)","5000 : 1 (Typical)
+80 Million : 1 (DCR)",1ms (GtG),16 : 9,180Hz,Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V),"NTSC : 130% (CIE1976)
+sRGB : 148% (CIE1931)
+DCI-P3 : 119% (CIE1976)",Adaptive-Sync,,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x Earphone Jack","Consumption (typical) : 37 Watt
+Power Supply : Internal 100-240 V ～1.5A 50/60Hz",614 x 462.9 x 194.1 mm,"Net Weight without stand : 5.38 kg
+Net Weight with stand : 6.35 kg
+Weight with Packaging : 8.89 kg",BLACK & RED,,3 Years,,"DisplayPort : 2560 x 1440 @180Hz
+HDMI : 2560 x 1440 @144Hz",No,"VESA Mount : 100x100mm
+Tilt : -5° ~ +23°",596.736 x 335.664 mm,VESA DisplayHDR™ 1000,,Delta E< 2
+VIEWSONIC,7390.0,SKU-240720326,https://ihavecpu.com/product/20326/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-vx2758a-2k-pro-3-27-ips-2k-240hz-(3y),Keyboard,2025-09-18 23:27:18.885430+07:00,https://ihavecpu.com/product/20326/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-vx2758a-2k-pro-3-27-ips-2k-240hz-(3y),VIEWSONIC,"27""","27"" IPS Technology",2560 x 1440,QHD (Quad HD),1.07 Billion 10 bits (8bits+FRC),300 cd/m² (Typ.),"1000 : 1 (Typ.)
+80 Million : 1 (DCR)",1ms (MPRT),16 : 9,240Hz,Flat screen,0.233 x 0.233 mm,178° (H) / 178° (V),"NTSC : 92% size (Typ)
+sRGB : 130% size / 99% coverage (Typ)","FreeSync for HDMI
+FreeSync Premium for DP","Anti-Glare
+3H Hard Coating",Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4
+1 x 3.5mm Audio Out
+Power in : 3-pin Socket (IEC C14 / CEE22)","Eco Mode (Conserve) : 19 Watt
+Eco Mode (Optimized) : 24 Watt
+Consumption (typical) : 28 Watt
+Consumption (max) : 30 Watt
+Voltage : AC 100-240V
+Stand-by : 0.5 Watt
+Power Supply : Internal",614.1 x 453.35 x 180.26 mm.,"Net : 4.9 kg
+Net Without Stand : 4.50 kg
+Gross : 6.4 kg",BLACK,"Monitor
+1 x Quick Start Guide
+1 x 3-pin Plug (IEC C13 / CEE22)
+1 x DisplayPort Cable (v1.4; Male-Male)",3 Years,"Frequency Horizontal : HDMI : (v2.1) 24 ~ 222KHz (H) / DisplayPort : 24 ~ 255KHz
+Frequency Vertical : HDMI : (v2.1) 48 ~ 144Hz (V) / DisplayPort : (v1.4) 48~240Hz (V)","HDMI : 2560 x 1440 (Up to 240Hz)
+DisplayPort : 2560 x 1080 (Up to 240Hz)",,"VESA Wall Mounting : 100x100mm
+Kensington Lock : Yes
+Tilt : -5° ~ +20°",,HDR10,,
+SAMSUNG,6990.0,SKU-240922689,https://ihavecpu.com/product/22689/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g5-g50d-ls27dg502eexxt-27-ips-2k-180hz-(3y),Keyboard,2025-09-18 23:27:25.751985+07:00,https://ihavecpu.com/product/22689/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g5-g50d-ls27dg502eexxt-27-ips-2k-180hz-(3y),SAMSUNG,"27""","27"" IPS",2560 x 1440,2K QHD,16.7 Million,350 cd/m² (Typical),1000 : 1 (Typ.),1ms (GtG),16 : 9,180Hz,Flat screen,,178° (H) / 178° (V),sRGB : 99%,AMD FreeSync™,Anti-Glare,Yes,Yes,"1 x HDMI 2.0
+1 x DisplayPort 1.2","Power Input : AC 100-240V
+Power Type : External Power Adaptor
+Consumption (max) : 48 Watt",613 x 552 x 263.5 mm,"Net Weight without stand : 3.4 kg
+Net Weight with stand : 6.4 kg
+Net Weight with Packaging : 8.3 kg",BLACK,,3 Years,,,No,"Wall Mountable : 100x100mm
+Height 0~120mm
+Tilt -2˚(±2˚) ~ +25˚(±2˚)
+Swivel : -30°(± 3°) ~ +30°(± 3°)
+Pivot -92°(± 2°) ~ +92°(± 2°)",596.736 x 335.664 mm,VESA DisplayHDR™ 400,,
+MSI,8900.0,SKU-250634699,https://ihavecpu.com/product/34699/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-275upd-e14-27-ips-4k-144hz-fhd-288hz-(3y),Keyboard,2025-09-18 23:27:39.998152+07:00,https://ihavecpu.com/product/34699/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-275upd-e14-27-ips-4k-144hz-fhd-288hz-(3y),MSI,"27""","27"" IPS",3840 x 2160,4K UHD,1.07 Billion 10 bits (8bits+FRC),250 cd/m² (SDR),1500 : 1 (Typ.),1ms (MPRT),16 : 9,"144Hz (Normal)
+288Hz (Dual Mode)",Flat screen,0.1554 x 0.1554 mm,178° (H) / 178° (V),"Adobe RGB : 84%
+DCI-P3 : 90%
+sRGB : 130%",Adaptive-Sync,Anti-Glare,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4a (HBR3)
+1 x Headphone jack",Power Input : 100-240 V 50/60Hz,613.3 x 534.2 x 227.9 mm,"Net Weight : 6.1 kg
+Gross : 8.7 kg",BLACK,"Monitor
+Stand
+1 x Quick Start Guide
+1 x DisplayPort Cable
+1 x Power cord",3 Years,,"HDMI : 3840 x 2160 (Up to 144Hz) / 1920 x 1080 (Up to 288Hz)
+DisplayPort : 3840 x 2160 (Up to 144Hz) / 1920 x 1080 (Up to 288Hz)",,"VESA Mount : 100x100mm
+Height Adjustment : 0~130mm
+Tilt : -5° ~ +20°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°",596.736 x 335.664 mm,HDR Ready,,
+MSI,9900.0,SKU-250837616,https://ihavecpu.com/product/37616/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-274qrfw-x32-27-rapid-ips-2k-320hz-(3y),Keyboard,2025-09-18 23:27:46.880386+07:00,https://ihavecpu.com/product/37616/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-274qrfw-x32-27-rapid-ips-2k-320hz-(3y),MSI,"27""","27"" Rapid IPS",2560 x 1440,2K WQHD,1.07 Billion 10 bits (8bits+FRC),"300 cd/m² (SDR)
+400 cd/m² (HDR Peak)","1000 : 1
+100 Million : 1 (DCR)",0.5ms (GtG) (GtG at Min),16 : 9,320Hz,Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V),"Adobe RGB : 95% (CIE1976)
+DCI-P3 : 97% (CIE1976)
+sRGB : 129% (CIE1976)",Adaptive-Sync,Anti-Glare,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4a (HBR3)
+1 x Audio Out","Power Input : 100-240 V 50/60Hz
+Power Type : Internal Power Board",613.5 x 405 x 227.9 mm,"Net Weight : 6.7 kg
+Gross Weight : 9.3 kg",WHITE,"1 x Quick Start Guide
+1 x DisplayPort Cable
+1 x Power cord
+4x Stand Screw",3 Years,70.5~460KHz (H) / 48~320Hz (V),,,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 0~130mm
+Tilt : -5° ~ +20°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°",596.736 x 335.664 mm,VESA DisplayHDR™ 400,,
+DELL,9990.0,SKU-250735255,https://ihavecpu.com/product/35255/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-alienware-aw2725dm-27-ips-2k-180hz-(3y),Keyboard,2025-09-18 23:27:53.688179+07:00,https://ihavecpu.com/product/35255/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-alienware-aw2725dm-27-ips-2k-180hz-(3y),DELL,"27""","27"" Fast IPS",2560 x 1440,2K WQHD,1.07 Billion,400 cd/m²,1000 : 1,"4ms (GtG at Fast)
+2ms (GtG at Super Fast)
+1ms (GtG at Extreme)",16 : 9,180Hz,Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V),DCI-P3 : 95% (CIE1976),"NVIDIA® G-SYNC® Compatible
+AMD FreeSync™
+VESA AdaptiveSync","Anti-Glare
+3H hardness",Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4
+1 x USB-A Downstream port 5Gbps with Battery Charging 1.2
+1 x USB-A Downstream port 5Gbps
+1 x USB-B Upstream port 5Gbps","Power Consumption : 25 Watt
+Consumption (max) : 80 Watt
+Power Standby Mode : 0.3 Watt
+Power Off Mode : 0.3 Watt
+Input Voltage : AC 100-240V 50/60Hz",612.9 x 409~519 x 205.9 mm,"Net Weight without stand : 4.2 kg
+Net Weight with stand : 6.5 kg",,"1 x HDMI Cable
+1 x DisplayPort Cable
+1 x Power cable
+1 x USB Type-B to A Cable
+Alienware Sticker
+QR Card",3 Years,"DisplayPort : 30~285KHz (H)
+HDMI : 30 ~ 230KHz (H)",,No,"VESA Mount : 100x100mm
+Height Adjustment : 110mm
+Tilt : -5° ~ +21°
+Swivel : -20° ~ +20°
+Pivot : -90° ~ +90°",,VESA DisplayHDR™ 400,109,
+DELL,9900.0,SKU-250634312,https://ihavecpu.com/product/34312/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-ultrasharp-u2424he-23.8-ips-fhd-120hz-usb-c-(3y),Keyboard,2025-09-18 23:28:00.510840+07:00,https://ihavecpu.com/product/34312/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-ultrasharp-u2424he-23.8-ips-fhd-120hz-usb-c-(3y),DELL,"24""","23.8"" IPS",1920 x 1080,FHD,16.7 Million,250 cd/m² (Typical),1000 : 1 (Typical),"5ms (Fast)
+8ms (Normal)",16 : 9,120Hz,Flat screen,0.0915 x 0.2745 mm,178° (H) / 178° (V),"sRGB : 100%
+BT 709 : 100%
+DCI-P3 : 85%",,Anti-Glare 3H hardness,Yes,Yes,"1 x HDMI 1.4
+1 x DisplayPort 1.4 (DRR for Microsoft Windows)
+1 x DisplayPort 1.4 (out) (MST)
+1 x USB-C Upstream port (Video + Data) (DP alt.) w/ 90W PD
+1 x USB-C Upstream port (Data only) 10Gbps 3.2 Gen 2
+1 x USB-C Downstream port SuperSpeed 10Gbps 3.2 Gen 2 with Power Delivery Charging 15 Watt
+3 x USB-A Downstream port SuperSpeed 10Gbps 3.2 Gen 2
+1 x Audio line-out
+1 x RJ45 (2.5GbE)
+1 x USB-A Downstream port SuperSpeed 10Gbps 3.2 Gen 2 with BC1.2 power charging","Consumption (max) : 210 Watt
+Power On Mode : 14.5 Watt
+Power Off Mode : 0.3 Watt
+Power Standby Mode : 0.5 Watt
+Voltage : 100-240 V 50/60Hz ± 3Hz",538 x 364 ~ 496 x 182 mm,"Net Weight without stand : 3.90 kg
+Net Weight with stand : 5.9 kg
+Weight with Packaging : 8.4 kg",,"Monitor
+Stand
+1 x Quick Start Guide
+1 x Power cable
+1 x USB-C cable
+1 x USB-A cable",3 Years,,,No,"VESA Mount : 100x100mm
+Height Adjustment : 150mm
+Tilt : -5° ~ +21°
+Swivel : -45° ~ +45°
+Pivot : -90° ~ +90°",527.04 x 296.46 mm,,92.53,Delta E< 2
+ASUS,10900.0,SKU-250634409,https://ihavecpu.com/product/34409/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-rog-strix-xg279cns-27-ips-fhd-360hz-(o-c-380hz)-(3y),Keyboard,2025-09-18 23:28:07.290235+07:00,https://ihavecpu.com/product/34409/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-rog-strix-xg279cns-27-ips-fhd-360hz-(o-c-380hz)-(3y),ASUS,"27""","27"" Fast IPS",1920 x 1080,FHD,16.7 Million,400 cd/m² (Typ.),1000 : 1 (Typ.),"1ms (GtG)
+0.3ms (GtG at Min)",16 : 9,"360Hz
+380Hz (overclock)",Flat screen,,178° (H) / 178° (V) (CR > 10),sRGB : 110%,"AMD FreeSync™ Premium
+NVIDIA® G-SYNC® Compatible",Anti-Glare,Yes,Yes,"1 x HDMI 2.1
+1 x DisplayPort 1.4 (HBR3)
+1 x USB-C DP Alt mode with Power Delivery Charging 7.5 Watt
+1 x Earphone Jack","Power Consumption : 20 Watt
+Power Saving Mode : 0.5 Watt
+Power Off Mode : <0.3 Watt
+Voltage : 100-240 V 50/60Hz",614.1 x 218.8 x 510.3 mm,"Net Weight without stand : 3.90 kg
+Net Weight with stand : 6.5 kg
+Weight with Packaging : 9.0 kg",,"Monitor
+Stand
+1 x Quick Start Guide
+1 x DisplayPort Cable
+Warranty Card
+1 x Power cord
+ROG pouch
+ROG sticker",3 Years,"HDMI : 27~404KHz (H) / 48~360 Hz (V)
+DisplayPort : 470 ~ 470KHz (H) / 48~380 Hz (V)","HDMI : 1920 x 1080 @360Hz
+DisplayPort : 1920 x 1080 @380Hz",No,"Kensington Lock : Yes
+VESA Wall Mounting : 100x100mm
+Height Adjustment : 0~120mm
+Tilt : -5° ~ +20°
+Swivel : -45° ~ +45°
+Pivot : -90° ~ +90°",596.736 x 335.664 mm,VESA DisplayHDR™ 400,,
+XIAOMI,11390.0,SKU-250736269,https://ihavecpu.com/product/36269/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-xiaomi-g-pro-27i-27-ips-miniled-2k-180hz-(3y),Keyboard,2025-09-18 23:28:14.149776+07:00,https://ihavecpu.com/product/36269/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-xiaomi-g-pro-27i-27-ips-miniled-2k-180hz-(3y),XIAOMI,"27""","27"" Fast IPS Mini-LED",2560 x 1440,2K,1.07 Billion 10 bits,"1000 nits (Peak)
+600 nits (Typical)",1000 : 1,1ms (Typical GTG),16 : 9,180Hz,Flat screen,,178° (H) / 178° (V),"DCI-P3 : 99%
+Adobe RGB : 97%
+sRGB : 100%",AMD FreeSync™,,Yes,Yes,"2x DisplayPort™ 1.4
+2 x HDMI 2.0
+1 x Audio Out","Power Input : 24 V
+Power (Max) : 65 Watt",613.35 x 526.5 x 169.45 mm,Net Weight : 6.8 kg,WHITE/BLACK,"1 x DisplayPort Cable
+Setup Guide / User manual
+Power adapter
+1 x Screw",3 Years,,,No,"VESA Mount : 75x75mm
+Tilt : -5° ~ +21°
+Swivel : -35˚ ~ 35˚
+Pivot : -92˚ ~ 92˚
+Height Adjustment : 0~120mm",,VESA DisplayHDR™ 1000,,Delta E< 2
+GIGABYTE,8990.0,SKU-250330066,https://ihavecpu.com/product/30066/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-gs27u-27-ips-4k-160hz-(3y),Keyboard,2025-09-18 23:28:20.915277+07:00,https://ihavecpu.com/product/30066/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-gs27u-27-ips-4k-160hz-(3y),GIGABYTE,"27""","27"" IPS",3840 x 2160,4K,16.7 Million,350 cd/m² (Typ.),1000 : 1,1ms (MPRT),16 : 9,160Hz,Flat screen,0.15525(H) x 0.15525(V) mm,178° (H) / 178° (V),"DCI-P3 : 95%
+sRGB : 127%",Adaptive-Sync,Non-Glare,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort
+1 x Earphone Jack",34 Watt,,,BLACK,,3 Years,,,No,,,VESA DisplayHDR™ 400,,
+BENQ,11900.0,SKU-250431909,https://ihavecpu.com/product/31909/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-mobiuz-ex271q-27-ips-2k-180hz-(3y),Keyboard,2025-09-18 23:28:27.322520+07:00,https://ihavecpu.com/product/31909/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-mobiuz-ex271q-27-ips-2k-180hz-(3y),BENQ,"27""","27"" IPS",2560 x 1440,2K QHD,1.07 Billion,"350 cd/m² (Typ.)
+400 cd/m² (HDR Peak)",1000 : 1,1ms (GtG),16 : 9,180Hz,Flat screen,,178° (H) / 178° (V),DCI-P3 : 95%,AMD FreeSync™,Anti-Glare,Yes,Yes,"2 x HDMI v2.0
+1 x DisplayPort 1.4
+1 x USB-C (DP alt. w/ PD Charging 65W)
+2 x USB Type C Upstream 3.2 Gen 1 5Gbps (Data only)
+2 x USB-A Downstream 3.2 Gen 1 5Gbps with Power Delivery Charging 4.5 Watt
+1 x Headphone jack","Voltage : 100-240 V
+Consumption (typical) : 23.5 Watt
+Consumption (max) : 170 Watt
+Consumption (Sleep Mode) : <0.5 Watt",545.4 x 613.8 x 276.8 mm,"Net Weight : 7.2 kg
+Gross Weight : (10.80 lbs) 10.6 kg",WHITE,"Monitor
+Stand
+1 x HDMI Cable
+1 x USB Type-C Cable
+Setup Guide / User manual
+1 x AC Power Cable
+1 x USB-C TO USB-A Cable
+Factory Calibration",3 Years,,"HDMI : 2560 x 1440 @144Hz
+DisplayPort : 2560 x 1440 @180Hz",YES,"VESA Mount : 100x100mm
+Tilt : -5° ~ +15°
+Swivel : +15° ~ -15°
+Pivot : 90°
+Height Adjustment : 100mm",,"HDR10
+VESA DisplayHDR™ 400",,
+MSI,12900.0,SKU-250634697,https://ihavecpu.com/product/34697/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-274qpf-x30mv-27-rapid-va-mini-led-2k-300hz-(3y),Keyboard,2025-09-18 23:28:34.187585+07:00,https://ihavecpu.com/product/34697/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-274qpf-x30mv-27-rapid-va-mini-led-2k-300hz-(3y),MSI,"27""","27"" Rapid VA Mini-LED",2560 x 1440,2K WQHD,1.07 Billion 10 bits (8bits+FRC),"1000 cd/m² (HDR Peak)
+400 cd/m² (SDR)","100 Million : 1 (DCR)
+4500:1 (Typ.)",0.5ms (GtG at Min),16 : 9,300Hz,Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V),"Adobe RGB : 99%
+DCI-P3 : 97%
+sRGB : 152%",Adaptive-Sync,Anti-Glare,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4a (HBR3)
+1 x Headphone jack","Power Input : 100-240 V 50/60Hz
+Power Type : External Adaptor 19V 5.79 A",613.1 x 423.5 x 227.9 mm,"Net Weight : 7.5 kg
+Gross Weight : 11 kg",,"Monitor
+Stand
+1 x Quick Start Guide
+1 x DisplayPort Cable
+1 x AC Adapter
+1 x Power cord
+4x VESA Wall Mount Screw",3 Years,88.56~432.14KHz (H) / 48~300Hz (V),"HDMI : 2560 x 1440 (Up to 300Hz)
+DisplayPort : 2560 x 1440 (Up to 300Hz)",No,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Tilt : -5° ~ +20°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°
+Height Adjustment : 0~110mm",596.736 x 335.664 mm,VESA DisplayHDR™ 1000,,Delta E< 2
+MSI,10900.0,SKU-13524,https://ihavecpu.com/product/11623/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-g274qpx-27-ips-2k-240hz-(3y),Keyboard,2025-09-18 23:28:41.478511+07:00,https://ihavecpu.com/product/11623/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-g274qpx-27-ips-2k-240hz-(3y),MSI,"27""","27"" Rapid IPS",2560 x 1440,2K WQHD,1.07 Billion (10 bits) (8bits+FRC),400 nits (HDR Peak),1000 : 1,1ms (GtG),16 : 9,240Hz,Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V),"sRGB : 136% / 99% (CIE1976)
+DCI-P3 : 108% / 97% (CIE1976)
+Adobe RGB : 116% / 97% (CIE1976)
+REC709 : 136% / 99% (CIE1976)
+Rec.2020 : 79% / 78% (CIE1976)",NVIDIA® G-SYNC®,,Yes,Yes,"2 x HDMI 2.0
+1 x DisplayPort 1.4a
+1x USB Type-C (DP alt.)
+1 x Headphone",Power Input : 100-240 V 50/60Hz,613.5 x 196.5 x 402.1 mm,"Net Weight without stand : 3.92 kg
+Net Weight with stand : 5.95 kg
+Gross Weight : 8.1 kg",,,3 Years,,,,"Kensington Lock : Yes
+VESA Mount : 75x75mm
+Height Adjustment : 0~130mm
+Tilt : -5° ~ +20°
+Swivel : -45° ~ +45°
+Pivot : -90° ~ +90°",596.736 x 335.664 mm,VESA DisplayHDR™ 400,,
+MSI,13900.0,SKU-250229166,https://ihavecpu.com/product/29166/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-274qrf-qd-e2-monster-hunter-edition-27-rapid-ips-2k-180hz-(3y),Keyboard,2025-09-18 23:28:47.944716+07:00,https://ihavecpu.com/product/29166/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-274qrf-qd-e2-monster-hunter-edition-27-rapid-ips-2k-180hz-(3y),MSI,"27""","27"" Rapid IPS",2560 x 1440,WQHD 2K,1.07 Billion (10 bits) (8bits+FRC),400 cd/m² (Typ.) (HDR Peak),1000 : 1,1ms,16 : 9,180Hz,Flat screen,0.2331 x 0.2331 mm,178° (H) / 178° (V),"Adobe RGB : 98%
+DCI-P3 : 98%
+sRGB : 150%",Adaptive-Sync,Anti-Glare,Yes,Yes,"2 x HDMI (WQHD@144Hz)
+1 x DisplayPort 1.4a
+1x USB Type-C (DP alt. w/ PD Charging 65W)",N/A,613 x 402 x 196 mm,3.95 kg,BLACK & RED,,3 Years,64.56 ~ 266.4 KHz (H) 48~180Hz (V),,No,,,VESA DisplayHDR™ 400,,
+ASUS,14900.0,SKU-250735606,https://ihavecpu.com/product/35606/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-rog-strix-xg27ucs-27-ips-4k-160hz-(3y),Keyboard,2025-09-18 23:28:54.615557+07:00,https://ihavecpu.com/product/35606/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-rog-strix-xg27ucs-27-ips-4k-160hz-(3y),ASUS,"27""","27"" Fast IPS",3840 x 2160,4K UHD,1.073 Billion,"400 cd/m² (Typ.)
+450 cd/m² (HDR Peak)",1000 : 1 (Typ.),1ms (GtG),16 : 9,160Hz,Flat screen,0.155 x 0.155 mm,178° (H) / 178° (V),"sRGB : 130%
+DCI-P3 : 95%","NVIDIA® G-SYNC® Compatible
+AMD FreeSync™",Anti-Glare,Yes,Yes,"1 x HDMI 2.1
+1 x DisplayPort 1.4
+1 x USB-C (DP alt.) w/ 15W PD
+1 x Earphone Jack","Power Consumption : 26 Watt
+Power Saving Mode : <0.5 Watt
+Power Off Mode : <0.3 Watt
+Voltage : 100-240 V 50/60Hz",614.8 x 512.8 x 218.8 mm,"Net Weight without stand : 3.88 kg
+Net Weight with stand : 6.57 kg
+Gross Weight : 10.05 kg",,"1 x Quick Start Guide
+1 x DisplayPort Cable
+Warranty Card
+1 x Power cord
+ROG pouch
+ROG sticker",3 Years,"USB-C DisplayPort : 380 ~ 380KHz (H) / 48~160Hz (V)
+HDMI : 30 ~ 380KHz (H) / 48~160Hz (V)",,No,"Kensington Lock : Yes
+1/4"" Tripod Socket : Yes
+VESA Wall Mounting : 100x100mm
+Height Adjustment : 0~120mm
+Tilt : -5° ~ +20°
+Swivel : -45° ~ +45°
+Pivot : -90° ~ +90°",596.736 x 335.664 mm,VESA DisplayHDR™ 400,163,
+MSI,16990.0,SKU-250735477,https://ihavecpu.com/product/35477/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mpg-274urdfw-e16m-27-rapid-ips-mini-led-4k-160hz-fhd-320hz-(3y),Keyboard,2025-09-18 23:29:10.256274+07:00,https://ihavecpu.com/product/35477/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mpg-274urdfw-e16m-27-rapid-ips-mini-led-4k-160hz-fhd-320hz-(3y),MSI,"27""","27"" Rapid IPS Mini-LED",3840 x 2160,4K UHD,1.07 Billion 10 bits (8bits+FRC),"1000 cd/m² (HDR Peak)
+400 cd/m² (SDR)","1000 : 1 (Typ.)
+100 Million : 1 (DCR)",0.5ms (GtG at Min),16 : 9,"160Hz (Dual Mode)
+320Hz (Normal)",Flat screen,0.15525(H) x 0.15525(V) mm,178° (H) / 178° (V),"Adobe RGB : 100%
+DCI-P3 : 98%
+sRGB : 140%",Adaptive-Sync,Anti-Glare,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4a (HBR3)
+1 x USB Type-C (DP alt.) w/ 98W PD
+2 x USB 2.0 Type-A Ports
+1 x USB 2.0 Type-B Port
+1 x Headphone jack","Power Input : 100-240 V 50/60Hz
+Power Type : External Adaptor",613.1 x 400.85 x 202.38 mm,"Net Weight : 8.2 kg
+Gross Weight : 12.4 kg",,"1 x HDMI Cable
+1 x Quick Start Guide
+1 x USB Type-C Cable
+1 x DisplayPort Cable
+1 x AC Adapter
+1 x Power cord
+4x VESA Wall Mount Screw
+1 x USB Type-B to A Cable",3 Years,"Normal 180~356KHz (H) / 48~160Hz (V)
+Dual Mode 180~356KHz (H) / 48~320Hz (V)","3840 x 2160 (Up to 160Hz)
+1920 x 1080 (Up to 320Hz)",No,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 0~110mm
+Tilt : -5° ~ +20°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°",596.16 x 335.34 mm,VESA DisplayHDR™ 1000,,Delta E< 2
+VIEWSONIC,14900.0,SKU-250431912,https://ihavecpu.com/product/31912/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg2737-27-ips-fhd-520hz-(3y),Keyboard,2025-09-18 23:29:17.486085+07:00,https://ihavecpu.com/product/31912/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg2737-27-ips-fhd-520hz-(3y),VIEWSONIC,"27""","27"" IPS",1920 x 1080,FHD,16.7 Million 8 bits (6bits+FRC),400 cd/m² (Typ.),"1000 : 1 (Typ.)
+80 Million : 1 (DCR)",1ms (Typical GTG),16 : 9,520Hz,Flat screen,0.311 x 0.311 mm,178° (H) / 178° (V),"sRGB : 125% / 99% coverage (Typ)
+NTSC : 89% (Typ)",AMD FreeSync™ Premium,"Anti-Glare
+3H Hard Coating",Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort
+2 x USB-A 3.2 Downstream
+1 x USB-B 3.2 Upstream port","Eco Mode (Conserve) : 34 Watt
+Eco Mode (Optimized) : 39 Watt
+Consumption (typical) : 43 Watt
+Consumption (max) : 62 Watt
+Stand-by : 0.5 Watt",613.8 x 385.8~515.8 x 190 mm,"Net Weight without stand : 5.4 kg
+Net Weight with stand : 7.5 kg
+Gross Weight : 9.8 kg",,,3 Years,"Frequency Horizontal : 30~600KHz (H)
+Frequency Vertical : 48~520Hz (V)",,2 x 2 Watt Speakers,"Kensington Lock : Yes
+Cable Organization : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 130mm
+Tilt : -5° ~ +20°
+Swivel : 90°
+Pivot : -90°/90°",,HDR10,,
+BENQ,18900.0,SKU-250533035,https://ihavecpu.com/product/33035/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-zowie-xl2546x-24.1-tn-dyac2-fhd-280hz-(3y),Keyboard,2025-09-18 23:29:24.155373+07:00,https://ihavecpu.com/product/33035/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-zowie-xl2546x-24.1-tn-dyac2-fhd-280hz-(3y),BENQ,"24.1""","24.1"" TN",1920 x 1080,FHD,,320 cd/m²,1000 : 1 (Typ.),,16 : 9,280Hz,Flat screen,0.28 x 0.28 mm,,,,,Yes,Yes,"3 x HDMI 2.0
+1 x DisplayPort 1.2
+1 x Headphone jack","Power On Mode : ≦65 Watt
+Voltage : 100-240 V",576 x 517 - 362 x 209 mm,"Net Weight : 5.8 Kg
+Gross Weight : 11.5 kg",BLACK,"Monitor
+Stand
+1 x HDMI Cable
+1 x DisplayPort Cable
+S Switch V (5-way)
+Shield V
+1 x Power cable",3 Years,,,,"VESA Wall Mounting : 100x100mm
+Height Adjustment : 155mm
+Tilt : -5 ~ +35°
+Swivel : -45° ~ +45°",535.68 x 298.08 mm,,,
+VIEWSONIC,18900.0,SKU-250432089,https://ihavecpu.com/product/32089/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg275d1-4k-27-ips-4k-160hz-fhd-320hz-(3y),Keyboard,2025-09-18 23:29:30.351307+07:00,https://ihavecpu.com/product/32089/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg275d1-4k-27-ips-4k-160hz-fhd-320hz-(3y),VIEWSONIC,"27""","26.9"" IPS",3840 x 2160,4K UHD,1.07 Billion (10 bits) (8bits+FRC),300 cd/m² (Typ.),"1000 : 1 (Typ.)
+80 Million : 1 (DCR)",0.5ms (MPRT),16 : 9,"160Hz
+320Hz",Flat screen,0.155 x 0.155 mm,178° (H) / 178° (V),"DCI-P3 : 94% (Typ)
+NTSC : 91% (Typ)
+sRGB : 128% / 99% coverage (Typ)","AMD FreeSync™ Premium
+NVIDIA® G-SYNC® Compatible","Anti-Glare
+3H Hard Coating",Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort
+1 x USB-C 3.2 DisplayPort Alt Mode ( 65 Watt power charger )
+1 x 3.5mm Audio Out
+Power in : DC Socket (Center Positive)","Eco Mode (Conserve) : 32 Watt
+Eco Mode (Optimized) : 38 Watt
+Consumption (typical) : 46 Watt
+Consumption (max) : 47 Watt
+Voltage : AC 100-240V
+Stand-by : 0.5 Watt
+Power Supply : External Power Adaptor",614.1 x 441.62~571.62 x 243.07 mm,"Net Weight without stand : 4.4 kg
+Net Weight with stand : 6.3 kg
+Gross Weight : 9.6 kg",,"1 x HDMI Cable
+1 x AC/DC Adapter
+1 x Quick Start Guide
+1 x 3-pin Plug
+1 x USB Type-C Cable
+1 x DisplayPort Cable",3 Years,"Frequency Horizontal : HDMI : 30~351KHz (H) DisplayPort and Type-C : 30~350KHz (H)
+Frequency Vertical : 48~160Hz (V)","3840 x 2160 @160Hz
+1920 x 1080 @320Hz",2 x 2 Watt Speakers,"Kensington Lock : Yes
+Cable Organization : Yes
+VESA Mount : 75x75mm
+Height Adjustment : 130mm
+Tilt : -3° ~ +20°
+Swivel : 90°
+Pivot : -­90° ~ 90°",,HDR10,,
+MSI,19900.0,SKU-250431913,https://ihavecpu.com/product/31913/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-273qp-qd-oled-x24-26.5-qd-oled-2k-240hz-(3y),Keyboard,2025-09-18 23:29:37.328046+07:00,https://ihavecpu.com/product/31913/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-273qp-qd-oled-x24-26.5-qd-oled-2k-240hz-(3y),MSI,"27""","26.5"" QD-OLED",2560 x 1440,2K WQHD,1.07 Billion (10 bits),"1000 nits (Typ.) (Peak 1000 with 3% APL)
+450 nits (Typ.) (HDR TrueBlack 400) (10% APL)
+250 nits (SDR)",1500000:1 (Typ.),0.03ms (GtG),16 : 9,240Hz,Flat screen,0.2292 x 0.2292 mm,178° (H) / 178° (V),"Adobe RGB : 98% (CIE1976)
+DCI-P3 : 99% (CIE1976)
+sRGB : 138% (CIE1976)",Adaptive-Sync,,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4a (HBR3)
+1 x Audio Out",Power Input : 100-240 V 50/60Hz,610.11 x 227.9 x 532.01 mm,Weight (NW / GW) : 6.7 kg / 9.65 kg,,"1 x Quick Start Guide
+1 x DisplayPort Cable
+Power adapter
+1 x Power cord
+2x Stand Screw
+4x VESA Wall Mount Screw",3 Years,,"HDMI : 2560 x 1440 (Up to 240Hz)
+DisplayPort : 2560 x 1440 (Up to 240Hz)",No,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 0~130mm
+Tilt : -5° ~ +20°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°",590.42 x 333.72 mm,VESA DisplayHDR™ 400 True Black,,
+GIGABYTE,19900.0,SKU-250938556,https://ihavecpu.com/product/38556/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-aorus-mo27q28g-27-oled-2k-280hz-(3y),Keyboard,2025-09-18 23:29:44.060026+07:00,https://ihavecpu.com/product/38556/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-aorus-mo27q28g-27-oled-2k-280hz-(3y),GIGABYTE,"27""","27"" WOLED",2560 x 1440,2K QHD,1.07 Billion 10 bits,"335 cd/m² (Typ, SDR APL 100%)
+1500 cd/m² (Typ, HDR APL 1.5%)",1.5 Million :: 1,0.03ms (GtG),16 : 9,280Hz,Flat screen,0.2292 x 0.2292 mm,178° (H) / 178° (V),"DCI-P3 : 99.5%
+BT 2020 : 84%",NVIDIA® G-SYNC® Compatible,Anti-Reflection,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4
+1 x USB-C Upstream port Alternate Mode with Power Delivery up to 18 Watt
+2 x USB-A 3.2 Downstream port
+1 x USB-B 3.2 Upstream port
+1 x Earphone Jack","Power Consumption : 35 Watt
+Power Saving Mode : <0.5 Watt
+Power Off Mode : <0.3 Watt
+Voltage : AC 100-240V ~ 50/60Hz
+Power Type : Power Adapter",604.4 x 526.5 x 187.5 mm,"Net Weight without stand : 4.05 kg
+Net Weight with stand : 6.0 kg
+Gross Weight : 8.75 kg",BLACK,"1 x HDMI Cable
+1 x Quick Start Guide
+1 x DisplayPort Cable
+Warranty Card
+1 x Power cable
+Color pre-calibration report
+1 x USB Cable",3 Years,,,2 x 5 Watt Speakers,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 130mm
+Tilt : -5° ~ +21°
+Swivel : +15° ~ -15°
+Pivot : -0°~+90°",586.75 x 330.05 mm,VESA DisplayHDR™ 500 True Black,,Delta E< 2
+MSI,21900.0,SKU-250735475,https://ihavecpu.com/product/35475/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-272qpw-qd-oled-x28-26.5-qd-oled-2k-280hz-(3y),Keyboard,2025-09-18 23:29:51.103615+07:00,https://ihavecpu.com/product/35475/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-272qpw-qd-oled-x28-26.5-qd-oled-2k-280hz-(3y),MSI,"27""","26.5""",2560 x 1440,2K WQHD,1.07 Billion 10 bits,"1000 nits (Typ.) (Peak 1000 with 3% APL)
+450 nits (Typ.) (HDR TrueBlack 400) (10% APL)
+250 nits (SDR)",1500000:1 (Typ.),0.03ms (GtG),16 : 9,280Hz,Flat screen,0.2292 x 0.2292 mm,178° (H) / 178° (V),"Adobe RGB : 98% (CIE1976)
+DCI-P3 : 99% (CIE1976)
+sRGB : 138% (CIE1976)",Adaptive-Sync,Anti-Reflection,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4a (HBR3)
+1x USB Type-C (DP alt.) w/ 15W PD
+1 x Headphone jack",Power Input : 100-240 V 50/60Hz,611.1 x 532.84 x 241.9 mm,"Net Weight : 6.8 kg
+Gross Weight : 10.49 kg",WHITE,"1 x Quick Start Guide
+1 x DisplayPort Cable
+1 x AC Power cord
+4x VESA Wall Mount Screw",3 Years,,,No,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 0~110mm
+Tilt : -5° ~ +20°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°",590.42 x 333.72 mm,VESA DisplayHDR™ 400 True Black,,Delta E< 2
+DELL,22900.0,SKU-250331052,https://ihavecpu.com/product/31052/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-alienware-aw2725qf-27-ips-4k-180hz-(3y),Keyboard,2025-09-18 23:29:58.123166+07:00,https://ihavecpu.com/product/31052/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-alienware-aw2725qf-27-ips-4k-180hz-(3y),DELL,"27""","27"" IPS Technology",3840 x 2160,4K UHD,1.07 Billion,"600 cd/m² (HDR Peak)
+400 cd/m² (Typical)",1000 : 1,"1ms (GtG at Extreme)
+0.5ms (GtG)",16 : 9,"165Hz up to 180Hz (overclock)
+330Hz up to 360Hz (overclock)",Flat screen,0.1554 x 0.1554 mm,178° (H) / 178° (V),DCI-P3 : 95% (CIE1976),"NVIDIA® G-SYNC® Compatible
+VESA AdaptiveSync","Anti-Glare
+3H hardness",,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4
+1 x USB-B 3.2 Gen 1 Upstream port 5.0Gbps
+3 x USB-A 3.2 Gen 1 USB Downstream Port 5.0Gbps
+1 x USB-C 3.2 Gen 1 USB Downstream Port 5.0Gbps with BC1.2 power charging","Consumption (typical) : 26.1 W
+Consumption (max) : 140 W
+Voltage : 1.60 Ah",611.44 x 518.68 x 243.70 mm,"Net Weight without stand : 4.7 kg
+Net Weight with stand : 7.1 kg",,,3 Years,,"HDMI : 3840 x 2160 @165Hz (Up to 180Hz) / 1920 x 1080 @330Hz (Up to 360Hz)
+DisplayPort : 3840 x 2160 @165Hz (Up to 180Hz) / 1920 x 1080 @330Hz (Up to 360Hz)",No,"VESA Mount : Yes
+VESA Mounting Interface : 100x100mm
+Maximum Adjustable Height : 4.33in
+Tilt : -5° ~ +21°
+Swivel : -20° ~ +20°
+Pivot : -90° ~ +90°",,VESA DisplayHDR™ 600,163 (PPI),Delta E< 2
+DELL,22900.0,SKU-250634305,https://ihavecpu.com/product/34305/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-ultrasharp-u2725qe-27-ips-4k-120hz-usb-c-(3y),Keyboard,2025-09-18 23:30:04.940875+07:00,https://ihavecpu.com/product/34305/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-ultrasharp-u2725qe-27-ips-4k-120hz-usb-c-(3y),DELL,"27""","27"" Fast IPS",3840 x 2160,4K UHD,1.07 Billion,"600 cd/m²
+450 cd/m²",3000 : 1,"5ms (GtG at Fast)
+8ms (GtG)",16 : 9,120Hz,Flat screen,0.1554 x 0.1554 mm,178° (H) / 178° (V),"DCI-P3 : 99% (CIE1976) (Typ)
+sRGB : 100% (CIE1931) (Typ)
+BT 709 : 100%",,3H hardness,Yes,Yes,"1 x HDMI 2.1
+1 x DisplayPort 1.4 (DSC) (DRR for Microsoft Windows)
+1 x DisplayPort 1.4 (out)
+1 x Thunderbolt™ 4 Upstream port Extended Power Range up to 140 Watt
+1 x Thunderbolt™ 4 Downstream port 15 Watt
+1 x USB-C Upstream port 10Gbps
+4 x USB-A Downstream port 10Gbps
+2 x USB-C Downstream port with Power Delivery Charging 15 Watt
+1 x USB-A Downstream port 10Gbps with BC1.2 power charging
+1 x RJ45 (2.5GbE)
+1 x Audio line-out","Power On Mode : 25 Watt 25.4 Watt
+Consumption (max) : 325 Watt
+Power Off Mode : 0.3 Watt
+Power Standby Mode : 0.5 Watt
+Input Voltage : AC 100-240V",612 x 535 x 189 mm,"Net Weight without stand : 5.2 kg
+Net Weight with stand : 7.0 kg",,"Monitor
+Stand
+1 x DisplayPort Cable
+1 x Power cable
+1 x USB-C TO USB-A Cable
+1 x Thunderbolt 4 passive cable",3 Years,"Frequency Horizontal : 30~275KHz (H)
+Frequency Vertical : 40~120Hz (V)",,No,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 150mm
+Tilt : -5° ~ +21°
+Swivel : -45° ~ +45°
+Pivot : -90° ~ +90°",,VESA DisplayHDR™ 600,163,Delta E< 1.5
+GIGABYTE,24900.0,SKU-250432228,https://ihavecpu.com/product/32228/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-aorus-fo27q2-27-qd-oled-2k-240hz-(3y),Keyboard,2025-09-18 23:30:11.802042+07:00,https://ihavecpu.com/product/32228/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-aorus-fo27q2-27-qd-oled-2k-240hz-(3y),GIGABYTE,"27""","27"" OLED",2560 x 1440,2K (Quad HD),1.07 Billion (10 bits),"1000 cd/m² (Typ, HDR APL 3%)
+250 cd/m² (Typ, SDR APL 100%)",1.5 Million :: 1,0.03ms (GtG),16 : 9,240Hz,Flat screen,0.2292 x 0.2292 mm,178° (H) / 178° (V),DCI-P3 : 99%,AMD FreeSync™ Premium Pro,Anti-Reflection,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4
+USB Type C DP ALT.
+USB 3.2 Type B : Upstream
+2 x USB Type A Downstream
+1 x Earphone Jack
+1 x Microphone Jack","Power Type : Power Adapter
+Voltage : 100-240 V 50/60Hz
+Power Off Mode : <0.3 Watt
+Power Saving Mode : <0.5 Watt
+Power Consumption : 40 Watt",610.3 x 532.5 x 158.6 mm.,"Net Weight without stand : 4.6 kg
+Net Weight with stand : 6.8 kg
+Gross Weight : 9.97 kg",BLACK,"Monitor
+Stand
+1 x HDMI Cable
+1 x DisplayPort Cable
+Setup Guide / User manual
+2 x AC Power cord
+USB Upstream Cable",3 Years,,"DisplayPort : 2560 x 1440 @240Hz
+HDMI : 2560 x 1440 @240Hz",2 x 5 Watt Speakers,"Kensington Lock : Yes
+VESA Wall Mounting : 100x100mm
+Tilt : -5° ~ +20°
+Swivel : -20° ~ +20°
+Pivot : -0°~+90°
+Height Adjustment : 130mm",590.42 x 333.72 mm,VESA HDR TrueBlack 400,,Delta E< 2
+BENQ,22990.0,SKU-240923139,https://ihavecpu.com/product/23139/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-zowie-xl2566x-24.1-tn-fhd-400hz-(3y),Keyboard,2025-09-18 23:30:18.866578+07:00,https://ihavecpu.com/product/23139/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-zowie-xl2566x-24.1-tn-fhd-400hz-(3y),BENQ,"24.1""","24.1"" TN",1920 x 1080,FHD,,320 cd/m²,1000 : 1,,16 : 9,400Hz,Flat screen,0.28 x 0.28 mm,,,Adaptive-Sync,,Yes,Yes,"3 x HDMI 2.0
+1 x DisplayPort 1.4
+1 x 3.5mm Audio Out",65 Watt,576 x 517 - 362 x 209 mm,5.8 Kg,BLACK,,3 Years,,,,,,,,
+VIEWSONIC,19900.0,SKU-250432088,https://ihavecpu.com/product/32088/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg272-2k-oled-27-240hz-(3y),Keyboard,2025-09-18 23:30:24.818704+07:00,https://ihavecpu.com/product/32088/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-viewsonic-xg272-2k-oled-27-240hz-(3y),VIEWSONIC,"27""","26.5"" OLED",2560 x 1440,2K QHD,1.07 Billion (10 bits),450 cd/m² (Typ.),150000 : 1 (Typ.),0.02ms (Typical GTG),16 : 9,240Hz,Flat screen,0.229 x 0.229 mm,178° (H) / 178° (V),"DCI-P3 : 97% coverage (Typ)
+NTSC : 97% (Typ)
+sRGB : 137% (Typ)","AMD FreeSync™ Premium
+NVIDIA® G-SYNC® Compatible","Anti-Glare
+3H Hard Coating",Yes,Yes,"2 x HDMI 2.1
+2 x DisplayPort
+3 x USB-A 3.2 Downstream
+1 x USB-B 3.2 Upstream
+1 x USB-C DisplayPort Alt Mode ( 15 Watt power charger )
+1 x 3.5mm Audio Out
+Power in : DC Socket (Center Positive)","Eco Mode (Conserve) : 30 Watt
+Eco Mode (Optimized) : 34 Watt
+Consumption (typical) : 42 Watt
+Consumption (max) : 55 Watt
+Voltage : AC 100-240V
+Stand-by : 0.5 Watt
+Power Supply : External Power Adaptor",604.42 x 447.81~566.60 x 216.9 mm,"Net Weight without stand : 10.6 kg
+Net Weight with stand : 15.3 kg
+Gross Weight : 22.9 kg",,"1 x AC/DC Adapter
+1 x Quick Start Guide
+1 x 3-pin Plug
+1 x USB A/B Cable
+1 x DisplayPort Cable
+1 x Remote control",3 Years,"Frequency Horizontal : HDMI : 30 ~ 160KHz (H) DisplayPort and Type-C : 15 ~ 255KHz (H)
+Frequency Vertical : HDMI : 30~240Hz (V) DisplayPort and Type-C : 48~240Hz (V)",,2 x 3 Watt Speakers,"Kensington Lock : Yes
+Cable Organization : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 120mm
+Tilt : -5° ~ +20°
+Swivel : 40°
+Pivot : -90° ~ +90°",,HDR10,,
+DELL,28900.0,SKU-250736030,https://ihavecpu.com/product/36030/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-ultrasharp-u3225qe-32-ips-4k-120hz-usb-c-(3y),Keyboard,2025-09-18 23:30:40.049196+07:00,https://ihavecpu.com/product/36030/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-ultrasharp-u3225qe-32-ips-4k-120hz-usb-c-(3y),DELL,"32""","31.5"" IPS Black",3840 x 2160,4K UHD,1.07 Billion,"600 cd/m²
+450 cd/m²",3000 : 1,"5ms (GtG at Fast)
+8ms (GtG)",16 : 9,120Hz,Flat screen,0.18159 mm,178° (H) / 178° (V),"DCI-P3 : 99% (CIE1976) (Typ)
+sRGB : 100% (CIE1931) (Typ)
+BT 709 : 100%",,3H hardness,Yes,Yes,"1 x DisplayPort 1.4 (DSC)
+1x DisplayPort™ 1.4 (out)
+1 x HDMI 2.1
+1 x Thunderbolt™ 4 Upstream port (DP1.4 (HDCP 2.2) with DSC support, PD: Up to 140W EPR, 2/4 Lanes switching)
+1 x Thunderbolt™ 4 Downstream port (Daisy Chain) 15 Watt
+1 x USB-C 10Gbps Upstream port
+4 x USB-A 10Gbps
+1 x RJ45 (2.5GbE)
+1 x 3.5mm Audio Out
+1 x USB-A 10Gbps with BC1.2
+2 x USB-C 10Gbps Downstream port","Power Consumption : 30.5 Watt
+Power Standby Mode : 0.5 Watt
+Power Off Mode : 0.3 Watt
+Consumption (max) : 335 Watt
+Input Voltage : AC 100-240V 14.5 Watt 50/60Hz",713.2 x 468.8~618.9 x 214.8 mm,"Net Weight without stand : 6.5 kg
+Net Weight with stand : 9.3 kg",,"1 x DisplayPort Cable
+1 x Power cable
+1 x USB-C TO USB-A Cable
+QR Card
+1 x Thunderbolt 4 passive cable
+Drivers and Documentation Media
+Safety Information",3 Years,"Frequency Horizontal : 30~275KHz (H)
+Frequency Vertical : 48~120Hz (V)",,No,"VESA Mount : 100x100mm
+Height Adjustment : Up to 150 mm (5.9"")
+Tilt : -5° ~ +21°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°",,VESA DisplayHDR™ 600,140,Delta E< 1.5
+MSI,27900.0,SKU-240519292,https://ihavecpu.com/product/19292/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mpg-271qrx-qd-oled-27-2k-360hz-(3y),Keyboard,2025-09-18 23:30:47.101097+07:00,https://ihavecpu.com/product/19292/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mpg-271qrx-qd-oled-27-2k-360hz-(3y),MSI,"27""","27"" QD-OLED",2560 x 1440,2K WQHD,1.07 Billion,250 nits (Typ.),"100 Million : 1 (DCR)
+1500000:1 (Typ.)",0.03ms (GtG),16 : 9,360Hz,Flat screen,0.2292 x 0.2292 mm,178° (H) / 178° (V),"Adobe RGB : 98% (CIE1976)
+DCI-P3 : 99% (CIE1976)
+sRGB : 138% (CIE1976)",AMD FreeSync™ Premium Pro,Anti-Reflection,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4a
+1 x USB-C (DP alt.) w/ 90W PD
+2 x USB-A 2.0
+1 x USB-B 2.0
+1 x Headphone jack",Power Input : 100-240 V 50/60Hz,610 x 422 x 242 mm,"Net Weight : 8.3 kg
+Gross Weight : 10.9 kg",,,3 Years,,,No,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 0~110mm
+Tilt : -5° ~ +20°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°",590.42 x 333.72 mm,VESA DisplayHDR™ 400 True Black,,Delta E< 2
+MSI,29900.0,SKU-250837190,https://ihavecpu.com/product/37190/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-272qp-qd-oled-x50-26.5-qd-oled-2k-500hz-(3y),Keyboard,2025-09-18 23:30:53.888528+07:00,https://ihavecpu.com/product/37190/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mag-272qp-qd-oled-x50-26.5-qd-oled-2k-500hz-(3y),MSI,"27""","26.5"" QD-OLED",2560 x 1440,2K WQHD,1.07 Billion (10 bits),"1000 nits (Typ.) (Peak 1000 with 3% APL)
+300 nits (SDR)
+500 nits (Typ.) (True Black 500 with 10% APL)",1500000:1 (Typ.),0.03ms (GtG),16 : 9,500Hz,Flat screen,0.2292 x 0.2292 mm,178° (H) / 178° (V),"DCI-P3 : 99% (CIE1976)
+sRGB : 138% (CIE1976)
+Adobe RGB : 98% (CIE1976)",AMD FreeSync™ Premium Pro,Anti-Reflection,Yes,Yes,"1 x Headphone jack
+2 x USB 2.0 Type-A Ports
+1 x USB 2.0 Type-B Port
+1x DisplayPort™ 1.4a (HBR3)
+2 x HDMI 2.1",Power Input : 100-240 V 50/60Hz,610 x 532 x 242 mm,Weight (NW / GW) : 8.0 kg / 11.5 kg,,"1 x HDMI Cable
+1 x Quick Start Guide
+1 x DisplayPort Cable
+1 x Power cord
+Microfiber cloth
+4x VESA Wall Mount Screw",3 Years,31.2~835KHz (H) / 48~500Hz (V),"HDMI : 2560 x 1440 (Up to 500Hz)
+DisplayPort : 2560 x 1440 (Up to 500Hz)
+Type-C : 2560 x 1440 (Up to 500Hz)",,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 0~110mm
+Tilt Adjustment : -5° ~ +20°
+Swivel Adjustment : -30° ~30°
+Pivot : -­90° ~ 90°",590.42 x 333.72 mm,VESA DisplayHDR™ 500 True Black,,Delta E< 2
+LG,25900.0,SKU-250329930,https://ihavecpu.com/product/29930/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-27gs95qe-b-26.5-inch-oled-2k-240hz-(3y),Keyboard,2025-09-18 23:31:00.566035+07:00,https://ihavecpu.com/product/29930/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-lg-ultragear-27gs95qe-b-26.5-inch-oled-2k-240hz-(3y),LG,"26.5""","26.5"" OLED",2560 x 1440,2K,16.7 Million,"275 cd/m²
+250 cd/m²","1200000:1 (Min.)
+1500000:1 (Typ.)",0.03ms (GtG),16 : 9,240Hz,Flat screen,110.8 mm,"178º(R/L), 178º(U/D)","DCI-P3 : 90% (CIE1976) (Min)
+DCI-P3 : 98.5% (CIE1976) (Typ)","NVIDIA® G-SYNC® Compatible
+AMD FreeSync™ Premium Pro",,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4",,604.4 x 574.4 x 258 mm,7.35 kg,BLACK,,3 Years,,,No,Display Position Adjustments : Tilt / Height / Swivel / Pivot 100x100mm,,VESA DisplayHDR™ 400 True Black,,
+ASUS,31900.0,SKU-250634911,https://ihavecpu.com/product/34911/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-proart-display-pa27jcv-27-ips-5k-60hz-(3y),Keyboard,2025-09-18 23:31:07.302543+07:00,https://ihavecpu.com/product/34911/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-proart-display-pa27jcv-27-ips-5k-60hz-(3y),ASUS,"27""","27"" IPS",5120 x 2880,5K,1.073 Billion (10 bits),"400 cd/m² (Typ.)
+500 cd/m² (HDR Peak)","3000 : 1 (Max)
+1500 : 1 (Typ.)",5ms (GtG),16 : 9,60Hz,Flat screen,0.116 mm,178° (H) / 178° (V),"sRGB : 100%
+Adobe RGB : 95%
+DCI-P3 : 99%",Adaptive-Sync,"Anti-Glare
+Low-Reflection",Yes,Yes,"1 x HDMI 2.1
+1 x DisplayPort 1.4
+3 x USB 3.2 Gen1 Type-A Ports
+1 x USB 3.2 Gen1 Type-C Port DP Alt mode
+1 x Earphone Jack","Power Consumption : 31 Watt
+Power Saving Mode : <0.5 Watt
+Voltage : 100-240 V 50/60Hz",612.2 x 538.1 x 215 mm,"Net Weight without stand : 4.1 kg
+Net Weight with stand : 5.9 kg
+Weight with Packaging : 8.7 kg",,"1 x HDMI Cable
+1 x Quick Start Guide
+Warranty Card
+1 x Power cord
+Microfiber cloth
+1 x USB-C cable",3 Years,15 ~ 135KHz (H) / 48~60Hz (V),,2 x 2 Watt Speakers,"Kensington Lock : Yes
+VESA Wall Mounting : 100x100mm
+Tilt : -5° ~ +23°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°
+Height Adjustment : 0~130mm",596.74 x 335.66 mm,"HDR10
+VESA DisplayHDR™ 500",218,Delta E< 2
+DELL,32900.0,SKU-250532846,https://ihavecpu.com/product/32846/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-alienware-aw2725q-27-qd-oled-4k-240hz-(3y),Keyboard,2025-09-18 23:31:14.479881+07:00,https://ihavecpu.com/product/32846/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-alienware-aw2725q-27-qd-oled-4k-240hz-(3y),DELL,"27""","26.7"" QD-OLED",3840 x 2160,4K UHD,1.07 Billion,"1000 cd/m² (HDR Peak)
+250 cd/m² (Typical)",1500000:1,0.03ms (GtG),16 : 9,240Hz,Flat screen,0.153 (H) x 0.153 (V),178° (H) / 178° (V),DCI-P3 : 99% (CIE1976),"NVIDIA® G-SYNC® Compatible
+AMD FreeSync™ Premium Pro
+VESA AdaptiveSync",Anti-reflective,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4
+3 x USB-A Downstream 5Gbps
+1 x USB-B Upstream 5Gbps
+1 x USB-C Downstream 5Gbps with Power Delivery up to 15 Watt","Consumption (typical) : 39.4 Watt
+Consumption (max) : 190 Watt
+Power Standby Mode : 0.5 Watt
+Power Off Mode : 0.3 Watt",609.6 x 516.1 x 210 mm,"Net Weight without stand : 4.30 kg
+Net Weight with stand : 6.8 kg",,"Monitor
+Stand
+1 x HDMI Cable
+1 x DisplayPort Cable
+1 x Power cable
+Microfiber cloth
+1 x USB Type-B to A Cable
+Alienware Sticker
+QR Card",3 Years,,"HDMI : 3840 x 2160 @240Hz
+DisplayPort : 3840 x 2160 @240Hz",No,"VESA Mount : 100x100mm
+Height Adjustment : 110mm
+Tilt : -5° ~ +21°
+Swivel : -20° ~ +20°
+Pivot : -90° ~ +90°",,"VESA DisplayHDR™ 400 True Black
+Dolby Vision",166,
+SAMSUNG,29900.0,SKU-250634900,https://ihavecpu.com/product/34900/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g6-ls27fg602sexxt-27-qd-oled-2k-500hz-(3y),Keyboard,2025-09-18 23:31:21.433659+07:00,https://ihavecpu.com/product/34900/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g6-ls27fg602sexxt-27-qd-oled-2k-500hz-(3y),SAMSUNG,"27""","27"" QD-OLED",2560 x 1440,2K QHD,Max 1 Billion,"200 cd/m² (Min)
+300 cd/m² (Typ.)",1 Million : 1,0.03ms (GtG),16 : 9,500Hz,Flat screen,,178° (H) / 178° (V),DCI Coverage : 99% (CIE1976),"NVIDIA® G-SYNC® Compatible
+AMD FreeSync™ Premium Pro",Glare Free,Yes,Yes,"2 x HDMI 2.1 (HDCP 2.2)
+1 x DisplayPort 1.4 (HDCP 2.2)
+2 x USB-A Downstream / Service
+1 x USB-B Upstream
+1 x Headphone jack","Consumption (max) : 140 Watt
+Power Supply : AC 100-240V
+Power Type : External Adaptor",611.7 x 554.2 x 263.5 mm.,"Net Weight without stand : 3.8 kg
+Net Weight with stand : 6.9 kg
+Weight with Packaging : 10.6 kg",SILVER,"1 x HDMI Cable
+1 x DisplayPort Cable
+1 x Power cable
+1 x USB 3.0 cable",3 Years,,,No,"VESA Mount : 100x100mm
+Height Adjustment : 120 ±5.0mm
+Tilt : -2˚(±2˚) ~ +25˚(±2˚)
+Swivel : -30°(± 3°) ~ +30°(± 3°)
+Pivot : -92°(± 2°) ~ +92°(± 2°)",590.42 x 333.72 mm,"VESA DisplayHDR™ 500 True Black
+HDR10+ Gaming",,
+ASUS,32900.0,SKU-250837409,https://ihavecpu.com/product/37409/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-rog-strix-xg248qsg-ace-24.1-super-tn-610hz-(oc)-(3y),Keyboard,2025-09-18 23:31:28.221693+07:00,https://ihavecpu.com/product/37409/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-rog-strix-xg248qsg-ace-24.1-super-tn-610hz-(oc)-(3y),ASUS,"24""","24.1"" Super TN",1920 x 1080,FHD,16.7 Million,"350 cd/m² (Typ.)
+400 cd/m² (HDR Peak)",1000 : 1 (Typ.),"0.1ms (GtG at Min)
+0.7ms (GtG)",16 : 9,610Hz (overclock),Flat screen,0.279 mm,170° (H) / 160° (V),"DCI-P3 : 90%
+sRGB : 125%","AMD FreeSync™ Premium
+NVIDIA® G-SYNC® Compatible",Anti-Glare,Yes,Yes,"1 x DisplayPort 1.4 (DSC)
+2 x HDMI 2.1
+1 x Earphone Jack","Power Consumption : 24 Watt
+Power Saving Mode : <0.5 Watt
+Power Off Mode : <0.3 Watt
+Voltage : 100-240 V 50/60Hz",557 x 514 x 188 mm,"Net Weight without stand : 3.3 kg
+Net Weight with stand : 5.6 kg
+Gross Weight : 8.2 kg",,"1 x Quick Start Guide
+1 x DisplayPort Cable
+Warranty Card
+Power adapter
+1 x Power cord
+ROG pouch
+ROG sticker",3 Years,"HDMI : 27~851KHz (H) / 24~610Hz (V)
+DisplayPort : 27~851KHz (H) / 24~610Hz (V)",,,"1/4"" Tripod Socket : Yes
+Kensington Lock : Yes
+Lighting effect (Aura) : Aura Sync
+VESA Wall Mounting : 100x100mm
+Height Adjustment : 0~160mm
+Tilt : -5 ~ +35°
+Swivel : -45° ~ +45°",535.68 x 298.08 mm,"HDR10
+VESA DisplayHDR™ 400",,Delta E< 2
+SAMSUNG,28990.0,SKU-240619682,https://ihavecpu.com/product/19682/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g6-ls27dg602sexxt-27-oled-2k-360hz-(3y),Keyboard,2025-09-18 23:31:35.157092+07:00,https://ihavecpu.com/product/19682/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g6-ls27dg602sexxt-27-oled-2k-360hz-(3y),SAMSUNG,"27""","27"" OLED",2560 x 1440,2K QHD,1.07 Billion 10 bits,"200 cd/m² (Min)
+250 cd/m² (Typ.)",1 Million : 1,0.03ms (GtG),16 : 9,360Hz,Flat screen,,178° (H) / 178° (V),DCI-P3 : 99% (CIE1976),AMD FreeSync™ Premium Pro,Anti-Glare,Yes,Yes,"2 x HDMI
+1 x DisplayPort","Power Input : AC 100-240V
+Power Type : External Adaptor
+Consumption (max) : 140 Watt",611.7 x 554.2 x 263.5 mm.,"Net Weight without stand : 3.8 kg
+Net Weight with stand : 6.9 kg
+Net Weight with Packaging : 9.6 kg",SILVER,,3 Years,,,No,"Wall Mountable : 100x100mm
+Height 0~120mm
+Tilt -2˚(±2˚) ~ +25˚(±2˚)
+Swivel : -30°(± 3°) ~ +30°(± 3°)
+Pivot -92°(± 2°) ~ +92°(± 2°)",590.42 x 333.72 mm,"HDR10
+HDR10+ Gaming",,
+MSI,36900.0,SKU-250431915,https://ihavecpu.com/product/31915/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mpg-272urx-qd-oled-26.5-qd-oled-4k-240hz-(3y),Keyboard,2025-09-18 23:31:42.006325+07:00,https://ihavecpu.com/product/31915/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mpg-272urx-qd-oled-26.5-qd-oled-4k-240hz-(3y),MSI,"27""","26.5"" QD-OLED",3840 x 2160,4K UHD,1.07 Billion (10 bits),"1000 nits (Typ.) (Peak 1000 with 3% APL)
+450 nits (Typ.) (HDR TrueBlack 400) (10% APL)
+250 nits (SDR)","100 Million : 1 (DCR)
+1500000:1 (Typ.)",0.03ms (GtG),16 : 9,240Hz,Flat screen,0.153 (H) x 0.153 (V),178° (H) / 178° (V),"Adobe RGB : 98% (CIE1976)
+DCI-P3 : 99% (CIE1976)
+sRGB : 138% (CIE1976)",NVIDIA® G-SYNC® Compatible,Anti-Glare,,,"2 x HDMI 2.1
+1 x DisplayPort 2.1a (UHBR 20)
+1 x USB Type-C (DP alt.) w/ 98W PD
+2 x USB-A 5Gbps
+1 x USB-B 5Gbps
+1 x Audio Out",Power Input : 100-240 V 50/60Hz,,,BLACK,"1 x HDMI Cable
+1 x Quick Start Guide
+1 x DisplayPort Cable
+1 x Power cord
+4x VESA Wall Mount Screw
+1 x USB Type-B to A Cable",3 Years,,"HDMI : 3840 x 2160 (Up to 240Hz)
+DisplayPort : 3840 x 2160 (Up to 240Hz)
+Type-C : 3840 x 2160 (Up to 240Hz)",No,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Tilt : -5° ~ +20°
+Swivel : -30° ~ +30°
+Pivot : -90° ~ +90°
+Height Adjustment : 0~110mm",589.97 x 332.93 mm,VESA DisplayHDR™ 400 True Black,,
+DELL,31500.0,SKU-240518910,https://ihavecpu.com/product/18910/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-alienware-aw2725df-26.7-qd-oled-2k-360hz-(3y),Keyboard,2025-09-18 23:31:48.449303+07:00,https://ihavecpu.com/product/18910/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-dell-alienware-aw2725df-26.7-qd-oled-2k-360hz-(3y),DELL,"27""","26.7"" QD-OLED",2560 x 1440,2K QHD,1.07 Million,"1000 cd/m² (HDR Peak)
+250 cd/m² (SDR)
+400 cd/m² (HDR TrueBlack 400)",1.5 Million :: 1 (at SDR and HDR),0.03ms (Gray-To-Gray),16 : 9,360Hz,Flat screen,0.2292 x 0.2292 mm,178° (H) / 178° (V),DCI-P3 : 99% (Typ),"AMD FreeSync™ Premium Pro
+VESA AdaptiveSync",Anti-Glare,Yes,Yes,"2 x DisplayPort 1.4 (HDCP 1.4 & 2.3) (Supports up to QHD 2560 x 1440 360 Hz, HDR, VRR)
+1 x HDMI (HDCP 1.4 & 2.3) (Supports up to QHD 2560 x 1440 144 Hz TMDS, HDR, VRR as per specified in HDMI 2.1)
+1 x USB 3.2 Gen1 Port 5.0Gbps Type-B upstream port (Rear)
+1 x USB 3.2 Gen1 Port 5.0Gbps Type-C downstream port which supports BC1.2 power-charging (Bottom)
+1 x USB 3.2 Gen1 Port 5.0Gbps Type-A downstream port (Bottom)
+2 x USB 3.2 Gen1 Ports 5.0Gbps Type-A downstream port (Rear)","Power Input : 100-240 V 50/60Hz ± 3Hz
+Power Type : External Adaptor
+Power Off Mode : Less than 0.3 Watt
+Power Standby Mode : Less than 0.5 Watt
+Power On Mode : 27 Watt
+Consumption (max) : 130 Watt",609.11 x 516.2 x 243.69 mm,"Net Weight with stand : 4.30 kg
+Net Weight with Packaging : 10 kg",BLACK,"Monitor
+Stand
+1 x USB A/B Cable
+1 x DisplayPort Cable
+Setup Guide / User manual
+1 x ฝาครอบ I/O
+1 x ผ้าไมโครไฟเบอร์
+1 x สติ๊กเกอร์ Alienware",3 Years,,"DisplayPort : 2560 x 1440 (Up to 360Hz)
+HDMI : 2560 x 1440 (Up to 144Hz)",No,"VESA Mount : 100x100mm
+Height 110mm
+Tilt -5° ~ +21°
+Swivel : -20° ~ +20°
+Pivot -90° ~ +90°",,VESA HDR TrueBlack 400,111,Delta E< 1
+SAMSUNG,35900.0,SKU-250534126,https://ihavecpu.com/product/34126/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g8-ls27fg812sexxt-27-qd-oled-4k-240hz-(3y),Keyboard,2025-09-18 23:31:55.332755+07:00,https://ihavecpu.com/product/34126/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-samsung-odyssey-g8-ls27fg812sexxt-27-qd-oled-4k-240hz-(3y),SAMSUNG,"27""","27"" OLED",3840 x 2160,4K UHD,Max 1 Billion,"200 cd/m² (Min)
+250 cd/m² (Typical)",1 Million : 1,0.03ms (GtG),16 : 9,240Hz,Flat screen,,178° (H) / 178° (V),DCI Coverage : 99% (CIE1976),AMD FreeSync™ Premium Pro,Glare Free,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4
+1 x USB-A Downstream / Service
+1 x USB-A Downstream
+1 x USB-B Upstream
+1 x Headphone jack","Consumption (max) : 140 W
+Power Supply : AC 100-240V
+Power Type : External Adaptor",611.7 x 554.2 x 263.5 mm.,"Net Weight without stand : 3.8 kg
+Net Weight with stand : 6.9 kg
+Weight with Packaging : 9.5 kg",SILVER,"1 x HDMI Cable
+1 x DisplayPort Cable
+1 x Power cable
+1 x USB 3.0 cable",3 Years,,,No,"VESA Wall Mounting : 100x100mm
+Height Adjustment : 120 ±5.0mm
+Tilt : -2˚(±2˚) ~ +25˚(±2˚)
+Swivel : -30°(± 3°) ~ +30°(± 3°)
+Pivot : -92°(± 2°) ~ +92°(± 2°)",589.97 x 332.93 mm,"VESA DisplayHDR™ 400 True Black
+HDR10+ Gaming",,
+MSI,40900.0,SKU-250431914,https://ihavecpu.com/product/31914/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mpg-321urxw-qd-oled-31.5-qd-oled-4k-240hz-(3y),Keyboard,2025-09-18 23:32:10.432044+07:00,https://ihavecpu.com/product/31914/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-msi-mpg-321urxw-qd-oled-31.5-qd-oled-4k-240hz-(3y),MSI,"32""","31.5"" QD-OLED",3840 x 2160,4K UHD,1.07 Billion (10 bits),"1000 nits (Typ.) (Peak 1000 with 3% APL)
+450 nits (Typ.) (HDR TrueBlack 400) (10% APL)
+250 nits (SDR)",1500000:1 (Typ.),0.03ms (GtG),16 : 9,240Hz,Flat screen,0.1814 x 0.1814 mm,178° (H) / 178° (V),"Adobe RGB : 97%
+DCI-P3 : 99%
+sRGB : 138%",NVIDIA® G-SYNC® Compatible,Anti-Reflection,,Yes,"2 x HDMI 2.1
+1 x DisplayPort 1.4a
+1x USB Type-C (DP alt.) w/ 90W PD
+2 x USB 2.0 Type-A Ports
+1 x USB 2.0 Type-B Port
+1 x Audio Out",Power Input : 100-240 V 50/60Hz,718.3 x 613.6 x 158.6 mm,Weight (NW / GW) : 9.6 kg / 12.3 kg,,"1 x HDMI Cable
+1 x Quick Start Guide
+1 x DisplayPort Cable
+1 x Power cord
+4x VESA Wall Mount Screw
+1 x USB Type-B to A Cable",3 Years,,"HDMI : 3840 x 2160 (Up to 240Hz)
+DisplayPort : 3840 x 2160 (Up to 240Hz)
+Type-C : 3840 x 2160 (Up to 240Hz)",No,"Kensington Lock : Yes
+VESA Mount : 100x100mm
+Height Adjustment : 0~110mm
+Tilt : -5° ~ +15°
+Swivel : -30° ~ +30°
+Pivot : -10° ~ +10°",699.48 x 394.73 mm,VESA DisplayHDR™ 400 True Black,,Delta E< 2
+BENQ,40900.0,SKU-250431880,https://ihavecpu.com/product/31880/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-zowie-xl2586x-24.5-tn-dyac-fhd-600hz-(3y),Keyboard,2025-09-18 23:32:17.333499+07:00,https://ihavecpu.com/product/31880/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-benq-zowie-xl2586x-24.5-tn-dyac-fhd-600hz-(3y),BENQ,"24.5""","24.1"" TN",1920 x 1080,FHD,,320 cd/m² (Typ.),1000 : 1,,16 : 9,600Hz,Flat screen,0.28 x 0.28 mm,,,Adaptive-Sync,,Yes,Yes,"3 x HDMI 2.1
+1 x DisplayPort 1.4
+1 x Headphone jack","Power On Mode : ≦65 Watt
+Voltage : 100-240 V",576 x 517 - 362 x 209 mm,"Net Weight : 5.9 kg
+Gross Weight : 11.6 kg",BLACK,"Monitor
+1 x HDMI Cable
+1 x DisplayPort Cable
+S Switch V (5-way)
+Shield V
+1 x Power cable",3 Years,,"HDMI : 1920 x 1080 @600Hz
+DisplayPort : 1920 x 1080 @600Hz",,"VESA Wall Mounting : 100x100mm
+Height Adjustment : 155mm
+Swivel : -45° ~ +45°
+Tilt : -5 ~ +35°",535.68 x 298.08 mm,,,
+GIGABYTE,39990.0,SKU-250331198,https://ihavecpu.com/product/31198/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-aorus-fo32u2p-31.5-qd-oled-4k-240hz-(3y),Keyboard,2025-09-18 23:32:23.543341+07:00,https://ihavecpu.com/product/31198/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-gigabyte-aorus-fo32u2p-31.5-qd-oled-4k-240hz-(3y),GIGABYTE,"31.5""","31.5"" OLED",3840 x 2160,4K UHD,1.07 Billion (10 bits),"250 cd/m² (Typ, SDR APL 100%)
+1000 nits (Typ, HDR APL 3%)",1.5 Million :: 1,0.03ms (GtG),16 : 9,240Hz,Flat screen,0.181(H) x 0.181(V) mm,178° (H) / 178° (V),DCI-P3 : 99%,AMD FreeSync™ Premium Pro,Anti-Reflection,Yes,Yes,"2 x HDMI 2.1
+1 x DisplayPort 2.1 (UHBR 20) (in)
+1 x DisplayPort 1.4 (HBR3) (out)
+1 x Mini DisplayPort™ 2.1 (UHBR 20)
+1 x USB Type-C Alternate Mode Upstream port with Power Delivery up to 65 Watt
+2 x USB 3.2 Downstream ports
+1 x USB 3.2 Upstream port
+1 x Earphone Jack
+1 x Microphone Jack","Power Consumption : 78 Watt
+Power Saving Mode : <0.5 Watt
+Power Off Mode : <0.3 Watt
+Voltage : AC 100-240V 50/60Hz",718.3 x 613.6 x 158.6 mm,"Net Weight without stand : 6.2 kg
+Net Weight with stand : 8.53 kg",,,3 Years,,DisplayPort 2.1 (UHBR 20) : 3840 x 2160 @240Hz & 7680 x 4320 @60Hz,2 x 5 Watt Speakers,"VESA Wall Mounting : 100x100mm
+Height Adjustment : 130mm
+Tilt : -5° ~ +20°
+Swivel : ±20°
+Pivot : -0°~+90°",699.48 x 394.73 mm,VESA DisplayHDR™ 400 True Black,,Delta E< 2
+ASUS,59900.0,SKU-250735608,https://ihavecpu.com/product/35608/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-proart-oled-pa32ucdm-31.5-qd-oled-4k-240hz-(3y),Keyboard,2025-09-18 23:32:30.463741+07:00,https://ihavecpu.com/product/35608/monitor-(%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)-asus-proart-oled-pa32ucdm-31.5-qd-oled-4k-240hz-(3y),ASUS,"32""","31.5"" QD-OLED",3840 x 2160,4K UHD,1.073 Billion (10 bits),"1000 cd/m² (HDR Peak)
+250 cd/m² (Typ.)",1500000:1 (Typ.),0.1ms (GtG),16 : 9,240Hz,Flat screen,0.182 x 0.182 mm,178° (H) / 178° (V),"sRGB : 100%
+DCI-P3 : 99%",Adaptive-Sync,Anti-Reflection,Yes,Yes,"2 x Thunderbolt™ 4 (Daisy Chain)
+1 x HDMI 2.1
+1 x USB-A 3.2 Gen 2
+1 x USB-C 3.2 Gen 2 with Power Delivery up to 96 Watt","Power Consumption : 32 Watt
+Power Saving Mode : <0.5 Watt
+Power Off Mode : <0.3 Watt
+Voltage : 100-240 V / 50/60Hz",717.3 x 602.5 x 228 mm,"Net Weight without stand : 6.5 kg
+Net Weight with stand : 9.0 kg
+Gross Weight : 16.6 kg",,"1 x HDMI Cable
+1 x Quick Start Guide
+Warranty Card
+1 x Power cord
+1 x USB-C TO USB-A Cable
+1 x Quick release stand
+Color pre-calibration report
+Welcome Card",3 Years,"HDMI : 15~583KHz (H) / 48~240Hz (V)
+Thunderbolt : 15~583KHz (H) / 48~240Hz (V)",,2 x 3 Watt Speakers,"Kensington Lock : Yes
+Proximity Sensor : Yes
+VESA Wall Mounting : 100x100mm
+Height Adjustment : 0~130mm
+Tilt : -5° ~ +20°
+Ambient Light Sensor : Yes
+Pivot : -90° ~ +90°",699.48 x 394.73 mm,"HDR10
+HLG
+Dolby Vision",140,Delta E< 1

@@ -1,0 +1,868 @@
+product_name,product_sku,product_price,brand,cpu_support,cpu_socket,chipset,memory_slots,memory_type,max_memory,onboard_graphics,onboard_audio_chipset,audio_channels,expansion_slots,storage,rear_panel_io,lan_chipset,lan_speed,dimensions,power_pin,form_factor,warranty,scrap_url,scrap_date,category
+ASROCK,SKU-141986,1490.0,ASROCK,"AMD Ryzen 3000 G-Series
+AMD Ryzen 3000 Series
+AMD Ryzen 4000 G-Series
+AMD Ryzen 5000 G-Series
+AMD Ryzen 5000 Series",AM4,AMD A520,2 x DIMM,DDR4,64GB,Integrated Graphic on Processor,Realtek ALC887/897,7.1 CH HD Audio,"1 x PCIe 3.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x HDMI™ port
+4 x USB 3.2 Gen 1 ports
+2 x USB 2.0 ports
+1 x LAN port
+1 x D-Sub port
+3 x Audio jacks",Realtek RTL8111H,10/100/1000 Mbps,23.0 cm x 20.1 cm,24+4 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/5069/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am4)-asrock-a520m-hvs,2025-09-18 04:18:41.325586+07:00,Mainboard
+MSI,SKU-141978,1490.0,MSI,"AMD Ryzen 3000 G-Series
+AMD Ryzen 3000 Series
+AMD Ryzen 4000 Series
+AMD Ryzen 5000 G-Series
+AMD Ryzen 5000 Series",AM4,AMD A520,2 x DIMM,DDR4,64GB,Integrated Graphic on Processor,Realtek ALC892/ALC897 Codec,7.1-Channel High Definition Audio,"1 x PCIe 3.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x HDMI™ port
+4 x USB 3.2 Gen 1 ports
+2 x USB 2.0 ports
+1 x LAN port
+3 x Audio jacks
+1 x DVI-D port",Realtek RTL8111H,10/100/1000 Mbps,23.6 cm x 20.0 cm,24+4 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/5512/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am4)-msi-a520m-a-pro,2025-09-18 04:18:45.603190+07:00,Mainboard
+GIGABYTE,SKU-16683,1490.0,GIGABYTE,"AMD Ryzen 3000 G-Series
+AMD Ryzen 3000 Series
+AMD Ryzen 4000 G-Series
+AMD Ryzen 4000 Series
+AMD Ryzen 5000 G-Series
+AMD Ryzen 5000 Series",AM4,AMD A520,2 x DIMM,DDR4,64GB,Requires a CPU With Integrated Graphics.,Realtek,2/4/5.1/7.1-channel,"1 x PCIe 3.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x HDMI™ port
+4 x USB 3.2 Gen 1 ports
+2 x USB 2.0 ports
+1 x LAN port
+1 x D-Sub port
+3 x Audio jacks",Realtek 1Gb Ethernet,100/1000 Mbps,23.3 x 19.8 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/14140/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am4)-gigabyte-a520m-k-v2-(rev.1.1),2025-09-18 04:18:49.740437+07:00,Mainboard
+ASUS,SKU-130477,1600.0,ASUS,"AMD Ryzen 3000 Series
+AMD Ryzen 4000 G-Series
+AMD Ryzen 4000 Series
+AMD Ryzen 5000 G-Series
+AMD Ryzen 5000 Series",AM4,AMD A520,2 x DIMM,DDR4,64GB,Integrated Graphics CPU ( actual support depend on CPU ),Realtek RTL8111H,7.1-Channel High Definition Audio,"1 x PCIe 3.0 x16 Slot
+2 x PCIe 3.0 x16 Slots","4 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x HDMI™ port
+4 x USB 3.2 Gen 1 ports
+2 x USB 2.0 ports
+1 x D-Sub port
+3 x Audio jacks
+1 x RJ-45 port",Realtek RTL8111H,10/100/1000 Mbps,22.6 cm x 22.6 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/4524/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am4)-asus-prime-a520m-k-(3y),2025-09-18 04:18:53.795101+07:00,Mainboard
+GIGABYTE,SKU-16682,1790.0,GIGABYTE,"12th Gen
+13th Gen
+14th Gen",LGA 1700,Intel® H610,2 x DIMM,DDR4,64GB,Requires a CPU With Integrated Graphics.,Realtek Audio CODEC,2/4/5.1/7.1-channel,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","2 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","2 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports",Realtek 1Gb Ethernet,10/100/1000 Mbps,22.6 cm x 18.8 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/14139/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-gigabyte-h610m-k-ddr4-(rev.2.0),2025-09-18 04:18:57.861804+07:00,Mainboard
+MSI,SKU-240518893,1790.0,MSI,"12th Gen
+13th Gen
+14th Gen",LGA 1700,Intel® H610,2 x DIMM,DDR4,64GB,Integrated Graphics Processor,Realtek® ALC897 Codec,7.1-Channel High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","2 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+1 x LAN port
+3 x Audio jacks
+2 x USB 3.2 Gen 1 Type-A ports",Realtek RTL8111H 1Gbps,100/1000 Mbps,23.6 cm x 20.0 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/18893/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-msi-pro-h610m-s-ddr4-(3y),2025-09-18 04:19:01.924635+07:00,Mainboard
+ASROCK,SKU-250127910,1790.0,ASROCK,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® H610,2 x DIMM,DDR4,64GB,Requires a CPU With Integrated Graphics.,Realtek ALC897 Audio Codec,7.1 CH HD Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","2 x HDMI™ ports
+4 x USB 2.0 ports
+1 x LAN port
+3 x Audio jacks
+1 x PS/2 Keyboard/Mouse combo port
+2 x USB 3.2 Gen 1 Type-A ports",Realtek 8111H,10/100/1000 Mbps,22.0 cm x 19.3 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/27910/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-asrock-h610m-h2-m.2-d4-(3y),2025-09-18 04:19:05.960268+07:00,Mainboard
+GIGABYTE,SKU-241226650,2100.0,GIGABYTE,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® H610,2 x DIMM,DDR5,128GB,Integrated Graphics Processor-Intel® HD Graphics support,Realtek® Audio CODEC,2/4/5.1/7.1-channel,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","2 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+2 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x RJ-45 port",Realtek GbE LAN,10/100/1000 Mbps,22.6 cm x 18.8 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/26650/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-gigabyte-h610m-k-v2-ddr5-(rev.1.0)-(3y),2025-09-18 04:19:10.032764+07:00,Mainboard
+ASUS,SKU-07072,2190.0,ASUS,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® H610,2 x DIMM,DDR4,64GB,Integrated Graphics Processor (Depends on CPU),Realtek,7.1 Surround Sound High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+2 x USB 3.2 Gen 1 ports
+2 x USB 2.0 ports
+1 x LAN port
+1 x D-Sub port
+3 x Audio jacks
+2 x PS/2 Keyboard/Mouse port",Realtek 1Gb Ethernet,10/100/1000 Mbps,24.4 cm x 21.1 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/7072/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-asus-prime-h610m-e-d4-csm-ddr4,2025-09-18 04:19:14.097265+07:00,Mainboard
+MSI,SKU-10550,2190.0,MSI,"AMD Ryzen 7000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 9000 Series",AM5,AMD A620,2 x DIMM,DDR5,64GB,Requires a CPU With Integrated Graphics.,Realtek ALC897,7.1-Channel High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCI Express 3.0 x1 slot","4 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x HDMI™ port
+2 x USB 2.0 ports
+1 x LAN port
+1 x D-Sub port
+3 x Audio jacks
+1 x PS/2 Keyboard/Mouse combo port
+4 x USB 3.2 Gen 1 Type-A ports",Realtek RTL8111H,10/100/1000 Mbps,24.4 cm x 20.1 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/11514/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-msi-pro-a620m-e,2025-09-18 04:19:18.153549+07:00,Mainboard
+ASROCK,SKU-250837756,2190.0,ASROCK,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® H610,2 x DIMM,DDR5,96GB,Intel® Xe Graphics Architecture (Gen 12),Realtek ALC897 Codec,7.1 CH HD sound system,"1 x PCI Express 3.0 x1 slot
+1 x PCI Express 4.0 x16 slot","4 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+2 x HDMI™ ports
+4 x USB 2.0 ports
+2 x USB 3.2 Gen 1 Type-A ports
+1 x RJ45 LAN port",Realtek 8111H,10/100/1000 Mbps,22.0 cm x 19.3 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/37756/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-asrock-h610m-h2-m.2-d5-(3y),2025-09-18 04:19:22.217970+07:00,Mainboard
+ASROCK,SKU-250938368,2190.0,ASROCK,"AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD A620,2 x DIMM,DDR5,128GB,Integrated AMD RDNA™ graphics,Realtek ALC897 Audio Codec,"7.1 CH HD Audio
+Nahimic Audio","2 x PCI Express 3.0 x1 slots
+1 x PCI Express 4.0 x16 slot","2 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+2 x HDMI™ ports
+2 x USB 2.0 ports
+2 x Antenna Mounting Points
+1 x BIOS FlashBack button
+4 x USB 3.2 Gen 1 Type-A ports
+1 x RJ45 LAN port
+HD Audio Jacks: Line in / Front Speaker / Microphone",Realtek RTL8111H,10/100/1000 Mbps,244 x 229 mm.,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/38368/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asrock-a620am-h2-(3y),2025-09-18 04:19:26.264083+07:00,Mainboard
+GIGABYTE,SKU-240519136,2490.0,GIGABYTE,"AMD Ryzen 3000 G-Series
+AMD Ryzen 3000 Series
+AMD Ryzen 4000 G-Series
+AMD Ryzen 4000 Series
+AMD Ryzen 5000 G-Series
+AMD Ryzen 5000 Series",AM4,AMD B550,4 x DIMM,DDR4,128GB,Requires a CPU With Integrated Graphics.,Realtek ALC1220-VB,2/4/5.1/7.1-channel,"1 x PCI Express 3.0 x1 slot
+1 x PCI Express 3.0 x4 slot
+1 x PCI Express 4.0 x16 slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","4 x USB 2.0 ports
+4 x USB 3.2 Gen 1 Type-A ports",Realtek 1Gb Ethernet,10/100/1000 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/19136/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am4)-gigabyte-b550m-ds3h-rev-1.7-(3y),2025-09-18 04:19:38.786533+07:00,Mainboard
+GIGABYTE,SKU-241226653,2490.0,GIGABYTE,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® B760,2 x DIMM,DDR4,64GB,Requires a CPU With Integrated Graphics.,Realtek,2/4/5.1/7.1-channel,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x HDMI™ port
+2 x USB 2.0 ports
+1 x LAN port
+1 x D-Sub port
+3 x Audio jacks
+4 x USB 3.2 Gen 1 Type-A ports",Realtek 1Gb Ethernet,100/1000 Mbps,23.0 cm x 21.5 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/26653/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-gigabyte-b760m-h-ddr4-(rev.1.0)-(3y),2025-09-18 04:19:42.841994+07:00,Mainboard
+ASROCK,SKU-11972,2590.0,ASROCK,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® B760,4 x DIMM,DDR4,128GB,Intel® Xe Graphics Architecture (Gen 12),ALC897 Codec,7.1 CH HD Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 4.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+2 x USB 2.0 ports
+3 x Audio jacks
+2 x Antenna Ports
+1 x RJ-45 port
+1 x PS/2 Keyboard/Mouse combo port
+1 x USB 3.2 Gen 2 Type-C Port
+3 x USB 3.2 Gen 1 Type-A ports",Realtek 8111H,10/100/1000 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/11438/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)-(1700)-asrock-b760m-pg-lightning-ddr4,2025-09-18 04:19:46.898452+07:00,Mainboard
+GIGABYTE,SKU-250432456,2690.0,GIGABYTE,CORE ULTRA,LGA 1851,Intel® H810,2 x DIMM,DDR5,128GB,Integrated Graphics Processor-Intel® HD Graphics support,Realtek Audio CODEC,2/4/5.1/7.1-channel,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+2 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x RJ-45 port",Realtek GbE LAN,10/100/1000 Mbps,22.6 cm x 18.8 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/32456/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-gigabyte-h810m-k-(rev-1.0)-(3y),2025-09-18 04:19:50.975357+07:00,Mainboard
+MSI,SKU-10078,2790.0,MSI,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® B760,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,Realtek ALC897 Codec,7.1 CH HD Audio,"1 x PCIe 4.0 x16 Slot
+2 x PCIe 4.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+4 x USB 2.0 ports
+1 x LAN port
+1 x VGA port
+3 x Audio jacks
+1 x USB 3.1 Gen 1 port
+2 x PS/2 Keyboard/Mouse port
+1 x USB 3.2 Gen 2 Type-C Port",Realtek RTL8111H,10/100/1000 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/11477/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-msi-pro-b760m-p-ddr5,2025-09-18 04:19:55.043971+07:00,Mainboard
+GIGABYTE,SKU-241024270,2790.0,GIGABYTE,"12th Gen
+13th Gen
+14th Gen",LGA 1700,Intel® B760,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek® Audio CODEC,2/4/5.1/7.1-channel,"1 x PCIe 4.0 x16 Slot
+2 x PCIe 3.0 x1 Slots","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x DisplayPort
+1 x HDMI™ port
+2 x USB 2.0 ports
+1 x D-Sub port
+3 x Audio jacks
+1 x RJ-45 port
+3 x USB 3.2 Gen 1 Type-A ports",Realtek GbE LAN,10/100/1000 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/24270/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-gigabyte-b760m-d3hp-ddr5-(rev.1.0)-(3y),2025-09-18 04:19:59.114506+07:00,Mainboard
+ASUS,SKU-250432394,2790.0,ASUS,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® H610,2 x DIMM,DDR5,4096GB,Requires a CPU With Integrated Graphics.,Realtek,7.1 Surround Sound High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x DisplayPort
+1 x HDMI™ port
+1 x VGA port
+1 x Realtek 1Gb Ethernet port
+3 x Audio jacks
+2 x USB 3.2 Gen 1 5Gbps Type-A
+2 x USB 2.0 Type-A ports",Realtek 1Gb Ethernet,10/100/1000 Mbps,24.4 cm x 21.1 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/32394/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-asus-prime-h610m-e-(3y),2025-09-18 04:20:03.195227+07:00,Mainboard
+GIGABYTE,SKU-16957,2990.0,GIGABYTE,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® B760,4 x DIMM,DDR4,128GB,Integrated Graphics Processor-Intel® HD Graphics support,Realtek® Audio CODEC,2/4/5.1/7.1-channel,"1 x PCIe 4.0 x16 Slot
+4 x PCIe 3.0 x16 slots","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x DisplayPort
+1 x HDMI™ port
+1 x USB 3.2 Gen 2 port
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x RJ-45 port
+1 x USB 3.2 Gen 2x2 Type-C port",Realtek GbE LAN,10/100 Mbps,30.5 cm x 24.4 cm,24+8 Pin,ATX,3 Years,https://ihavecpu.com/product/14138/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-gigabyte-b760-ds3h-ddr4-(rev.1.0),2025-09-18 04:20:07.282947+07:00,Mainboard
+MSI,SKU-13695,3450.0,MSI,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD B650,4 x DIMM,DDR5,256 GB,Requires a CPU With Integrated Graphics.,Realtek® ALC897 Codec,7.1 CH HD Audio,"1 x PCIe 4.0 x16 Slot
+2 x PCIe 3.0 x1 Slots","3 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x DisplayPort
+1 x HDMI™ port
+2 x USB 3.2 Gen 2 ports
+2 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports
+1 x LAN port
+1 x VGA port
+3 x Audio jacks
+1 x BIOS FlashBack button",Realtek® 8125BG 2.5G LAN,100/1000/2500 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/11515/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-msi-pro-b650m-p,2025-09-18 04:20:11.416873+07:00,Mainboard
+GIGABYTE,SKU-16716,3450.0,GIGABYTE,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD B650,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,Realtek® Audio CODEC,2/4/5.1/7.1-channel,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+2 x DisplayPorts
+1 x HDMI™ port
+1 x USB 3.2 Gen 1 port
+3 x USB 3.2 Gen 1 ports
+2 x USB 2.0 ports
+3 x Audio jacks
+1 x RJ-45 port",Realtek 2.5GbE LAN,10/100/1000/2500 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/14142/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-gigabyte-b650m-d3hp,2025-09-18 04:20:15.564882+07:00,Mainboard
+ASROCK,SKU-250127909,3490.0,ASROCK,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD B650,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC897 Codec,7.1 CH HD Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+3 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+2 x Antenna Ports
+1 x RJ-45 port
+1 x Flash BIOS button
+2 x USB 3.2 Gen 1 Type-A ports
+1 x USB 10Gbps Type-A
+1 x USB 10Gbps Type-C",Realtek Dragon RTL8125BG,10/100/1000/2500 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/27909/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asrock-b650m-pg-lightning-ddr5-(3y),2025-09-18 04:20:19.655751+07:00,Mainboard
+GIGABYTE,SKU-250938455,3490.0,GIGABYTE,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® B760,4 x DIMM,DDR4,128GB,Integrated Graphics Processor (Depends on CPU),Realtek® Audio CODEC,"2/4/5.1/7.1-channel
+High Definition Audio",2 x PCI Express 4.0 x16 slots,"4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x HDMI™ port
+3 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports
+1 x Optical S/PDIF Out connector
+2 x Audio jacks
+1 x RJ-45 port
+1 x USB 3.2 Gen 2 Type-A Port
+1 x USB 3.2 Gen 2x2 Type-C port
+2 x SMA antenna connectors (2T2R)",Realtek 2.5GbE LAN,100/1000/2500 Mbps,24.4 cm x 24.4 cm,24+4+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/38455/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-gigabyte-b760m-aorus-elite-ax-ddr4-(rev.1.1)-(3y),2025-09-18 04:20:23.744801+07:00,Mainboard
+ASUS,SKU-08630,3620.0,ASUS,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® B760,4 x DIMM,DDR5,128GB,Requires a CPU With Integrated Graphics.,Realtek,7.1 Surround Sound High Definition Audio,3 x PCI Express 4.0 x16 slots,"4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x DisplayPort
+2 x HDMI™ ports
+4 x USB 2.0 ports
+1 x LAN port
+3 x Audio jacks
+1 x PS/2 Keyboard/Mouse combo port
+2 x USB 3.2 Gen 2 Type-A ports",Realtek 2.5Gb Ethernet,100/1000/2500 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/8630/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)-(1700)-asus-prime-b760m-a,2025-09-18 04:20:36.282717+07:00,Mainboard
+ASROCK,SKU-240519084,3690.0,ASROCK,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD B650,4 x DIMM,DDR5,192GB,N/A,Realtek ALC897 Codec,7.1 CH HD Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+3 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+2 x Antenna Ports
+1 x RJ-45 port
+1 x USB 3.2 Gen 2 Type-C Port
+1 x Flash BIOS button
+1 x USB 3.2 Gen 2 Type-A Port
+2 x USB 3.2 Gen 1 Type-A ports",Realtek Dragon RTL8125BG,10/100/1000/2500 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/19084/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asrock-b650m-pg-lightning-wifi-ddr5-(3y),2025-09-18 04:20:40.356520+07:00,Mainboard
+ASUS,SKU-13897,3720.0,ASUS,"AMD Ryzen 7000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 9000 Series",AM5,AMD B650,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,Realtek Audio Codec,7.1 Surround Sound High Definition Audio,3 x PCIe 4.0 x16 Slot,2 x M.2 Socket,"1 x PS/2 Keyboard/Mouse port
+1 x DisplayPort
+1 x HDMI™ port
+2 x USB 3.2 Gen 2 ports
+2 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports
+1 x VGA port
+3 x Audio jacks
+1 x BIOS FlashBack button
+1 x Realtek 2.5Gb Ethernet port",Realtek 2.5Gb Ethernet,100/1000/2500 Mbps,24.4 cm x 24.4 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/11499/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asus-prime-b650m-a-ii,2025-09-18 04:20:44.501834+07:00,Mainboard
+GIGABYTE,SKU-250837781,4290.0,GIGABYTE,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD B650,2 x DIMM,DDR5,128GB (2x 64GB),Integrated Graphics Processor with AMD Radeon™ Graphics support,Realtek® Audio CODEC,"2/4/5.1/7.1-channel
+High Definition Audio","1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+1 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x HDMI™ port
+2 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports
+1 x D-Sub port
+3 x Audio jacks
+1 x Q-Flash Plus button
+1 x RJ-45 port",Realtek 2.5GbE LAN,100/1000/2500 Mbps,240 x 225 mm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/37781/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-gigabyte-b650m-gaming-wifi-(rev1.2)-(3y),2025-09-18 04:20:48.565960+07:00,Mainboard
+ASUS,SKU-250127776,4390.0,ASUS,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD B650,2 x DIMM,DDR5,96GB,Requires a CPU With Integrated Graphics.,Realtek Audio CODEC,7.1 Surround Sound High Definition Audio,2 x PCIe 4.0 x16 Slot,"4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x Wi-Fi Module
+1 x Realtek 2.5Gb Ethernet port
+2 x USB 10Gbps Type-A
+2 x USB 5Gbps Type-A",Realtek 2.5Gb Ethernet,100/1000/2500 Mbps,24.4 x 22.5 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/27776/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asus-b650m-ayw-wifi-(3y),2025-09-18 04:20:52.647109+07:00,Mainboard
+ASUS,SKU-241024426,4450.0,ASUS,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® B760,2 x DIMM,DDR5,96GB,Integrated Graphic on Processor,Realtek Audio Codec,7.1 Surround Sound High Definition Audio,"1 x PCIe 4.0 x16 Slot
+2 x PCIe 4.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x HDMI™ port
+3 x Audio jacks
+1 x Wi-Fi Module
+1 x Realtek 2.5Gb Ethernet port
+4 x USB 3.2 Gen 1 5Gbps Type-A
+2 x USB 2.0 Type-A ports",Realtek 2.5Gb Ethernet,100/1000/2500 Mbps,24.4 cm x 21.1 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/24426/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-asus-b760m-ayw-wifi-(3y),2025-09-18 04:20:56.735638+07:00,Mainboard
+MSI,SKU-14469,4790.0,MSI,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® B760,4 x DIMM,DDR5,256 GB,Requires a CPU With Integrated Graphics.,Realtek ALC897 Codec,7.1 CH HD Audio,"1 x PCIe 4.0 x16 Slot
+3 x PCIe 3.0 x1 Slots
+1 x PCIe 4.0 x4 slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x DisplayPort
+1 x HDMI™ port
+2 x USB 3.2 Gen 2 ports
+4 x USB 2.0 ports
+2 x Antenna Mounting Points
+1 x RJ-45 port
+1 x USB 3.2 Gen 2 Type C port
+1 x Intel® 2.5Gb Ethernet port",Realtek RTL8125BG,10/100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+4 Pin,ATX,3 Years,https://ihavecpu.com/product/11466/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-msi-b760-gaming-plus-wifi,2025-09-18 04:21:00.948884+07:00,Mainboard
+COLORFUL,SKU-250532826,5290.0,COLORFUL,"AMD Ryzen 7000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 9000 Series",AM5,AMD B850,2 x DIMM,DDR5,96GB,,Realtek ALC897,2/4/5.1-channel,1 x PCIe 5.0 x16 Slot,"2 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+2 x USB 3.2 Gen 1 5Gbps Type-A
+1 x 2.5G LAN
+1 x USB 3.2 Gen 2 10Gbps Type-A
+1 x USB 3.2 Gen 2 10Gbps Type-C",Realtek® 8125BG 2.5G LAN,100/1000/2500 Mbps,17.0 cm x 17.0 cm,24+8 Pin,Mini-ITX,3 Years,https://ihavecpu.com/product/32826/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-colorful-cvn-b850i-gaming-frozen-v14-(3y),2025-09-18 04:21:05.119194+07:00,Mainboard
+GIGABYTE,SKU-11979,5490.0,GIGABYTE,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® B760,4 x DIMM,DDR5,256GB,Integrated Graphics Processor-Intel® HD Graphics support,Realtek Audio CODEC,"2/4/5.1/7.1-channel
+High Definition Audio","1 x PCI Express 4.0 x4 slot
+1 x PCI Express 4.0 x16 slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+3 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports
+1 x Optical S/PDIF Out connector
+2 x Audio jacks
+1 x RJ-45 port
+1 x USB 3.2 Gen 2 Type-A Port
+1 x USB 3.2 Gen2x2 Type-C port
+2 x SMA antenna connectors (2T2R)",Realtek 2.5GbE LAN,100/1000/2500 Mbps,24.4 cm x 24.4 cm,24+8+4 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/11456/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-gigabyte-b760m-aorus-pro-ax-(rev.1.0),2025-09-18 04:21:19.650162+07:00,Mainboard
+ASROCK,SKU-250634919,5790.0,ASROCK,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD B850,4 x DIMM,DDR5,256GB,Integrated AMD RDNA™ graphics,Realtek ALC897 Audio Codec,7.1 CH HD Audio,"1 x PCIe 5.0 x16 Slot
+1 x PCIe 4.0 x4 slot","4 x SATA3 6Gb/s port(s)
+3 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+2 x Antenna Ports
+1 x RJ-45 port
+1 x BIOS FlashBack button
+1 x USB 3.2 Gen 2 Type C port
+2 x USB 3.2 Gen 1 Type-A ports
+1 x USB 3.2 Gen 2 10Gbps Type-A",Realtek Dragon RTL8125BG,10/100/1000/2500 Mbps,24.4 cm x 24.4 cm,24+8+4 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/34919/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asrock-b850m-pro-rs-wifi-(3y),2025-09-18 04:21:23.743588+07:00,Mainboard
+COLORFUL,SKU-250532833,5990.0,COLORFUL,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,192GB,,Realtek ALC897,2/4/5.1-channel,"1 x PCIe 5.0 x16 Slot
+1 x PCIe 4.0 x4 slot","4 x SATA3 6Gb/s port(s)
+5 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ 2.0 port
+3 x Audio jacks
+4 x USB 3.2 Gen 1 5Gbps Type-A
+1 x 2.5G LAN
+1 x USB 3.2 Gen 2x2 20Gbps Type-C
+2 x USB 3.2 Gen 2 10Gbps Type-A
+1 x USB 3.2 Gen 2 10Gbps Type-C",RTL8125BG 2.5Gbit LAN,100/1000/2500 Mbps,24.5 cm x 24.5 cm,24+8+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/32833/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-colorful-battle-ax-z890m-plus-v20-(3y),2025-09-18 04:21:27.795184+07:00,Mainboard
+MSI,SKU-250431581,6450.0,MSI,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD B650,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC897 Codec,7.1-Channel High Definition Audio,"1 x PCIe 3.0 x1 Slot
+2 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+1 x LAN port
+2 x Antenna Ports
+1 x Flash BIOS button
+4 x USB 3.2 Gen 1 5Gbps Type-A
+1 x USB 3.2 Gen 2x2 20Gbps Type-C
+3 x USB 3.2 Gen 2 10Gbps Type-A
+6 x Audio jacks",Realtek® 8125BG 2.5G LAN,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/31581/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-msi-b650-gaming-plus-wifi-(3y),2025-09-18 04:21:42.329835+07:00,Mainboard
+MSI,SKU-06344,6990.0,MSI,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® Z790,4 x DIMM,DDR5,256GB,Integrated Graphics Processor (Depends on CPU),Realtek ALC897 Codec,7.1-Channel High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x16 Slot
+1 x PCIe 5.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","6 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x PS/2 Keyboard/Mouse port
+1 x DisplayPort
+1 x HDMI™ port
+1 x USB 3.2 Gen 2 port
+2 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports
+1 x LAN port
+2 x Antenna Mounting Points
+6 x Gold-plated audio jacks
+1 x BIOS FlashBack button",Intel 2.5Gb Ethernet,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/6344/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-msi-pro-z790-p-wifi-ddr5,2025-09-18 04:21:54.810182+07:00,Mainboard
+MSI,SKU-241125787,7290.0,MSI,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X670,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC897 Codec,7.1-Channel High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x16 Slot
+1 x PCIe 5.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x Wi-Fi/Bluetooth
+1 x Flash BIOS button
+4 x USB 3.2 Gen 1 5Gbps Type-A
+1 x 2.5G LAN
+1 x USB 20Gbps Type-C
+3 x USB 10Gbps Type-A",Realtek RTL8125BG,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/25787/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-msi-x670e-gaming-plus-wifi-(3y),2025-09-18 04:21:58.868407+07:00,Mainboard
+GIGABYTE,SKU-250432461,7390.0,GIGABYTE,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,256GB,Integrated Graphics Processor,Realtek Audio CODEC,2/4/5.1/7.1-channel,"1 x PCIe 5.0 x16 Slot
+2 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+3 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+2 x antenna connectors (2T2R)
+3 x Audio jacks
+1 x Q-Flash Plus button
+1 x RJ-45 port
+1 x USB 3.2 Gen 2 Type-A Port
+3 x USB 3.2 Gen 1 Type-A ports
+2 x USB4 40Gbps Type-C",Realtek 2.5GbE LAN,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+4 Pin,ATX,3 Years,https://ihavecpu.com/product/32461/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-gigabyte-x870-gaming-wifi6-(rev.1.0)-(3y),2025-09-18 04:22:03.039928+07:00,Mainboard
+MSI,SKU-250330024,7590.0,MSI,"14th Gen
+13th Gen
+12th Gen",LGA 1700,Intel® Z790,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC897,7.1-Channel High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x16 Slot
+1 x PCIe 5.0 x16 Slot
+1 x PCIe 3.0 x1 Slot","6 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+4 x USB 2.0 ports
+1 x LAN port
+2 x Antenna Ports
+1 x Flash BIOS button
+1 x PS/2 Keyboard/Mouse combo port
+2 x USB 3.2 Gen 1 5Gbps Type-A
+1 x USB 3.2 Gen 2x2 20Gbps Type-C
+1 x USB 3.2 Gen 2 10Gbps Type-A
+6 x Audio jacks",Intel 2.5Gb Ethernet,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/30024/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1700)-msi-z790-gaming-plus-wifi-(3y),2025-09-18 04:22:07.131926+07:00,Mainboard
+MSI,SKU-250127594,7990.0,MSI,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC897,7.1-Channel High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 5.0 x16 Slot
+2 x PCIe 3.0 x16 Slots","4 x SATA3 6Gb/s port(s)
+3 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+1 x LAN port
+3 x Audio jacks
+1 x Clear CMOS button
+2 x Antenna Ports
+1 x Flash BIOS button
+1 x USB 20Gbps Type-C
+2 x USB 10Gbps Type-A
+2 x USB 5Gbps Type-A
+1 x USB4 40Gbps Type-C",Realtek 8126VB 5G LAN,100/1000/2500/5000 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/27594/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-msi-pro-x870-p-wifi-(3y),2025-09-18 04:22:11.232209+07:00,Mainboard
+GIGABYTE,SKU-250329862,7990.0,GIGABYTE,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek Audio CODEC,2/4/5.1/7.1-channel High Definition Audio,"1 x PCIe 5.0 x16 Slot
+2 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+4 x USB 2.0 ports
+2 x antenna connectors (2T2R)
+3 x Audio jacks
+1 x RJ-45 port
+3 x USB 3.2 Gen 1 Type-A ports
+2 x USB 3.2 Gen 2 Type-A ports
+1 x USB4 40Gbps Type-C",Realtek 2.5GbE LAN,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/29862/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-gigabyte-z890-eagle-wifi7-(rev-1.1)-(3y),2025-09-18 04:22:15.328408+07:00,Mainboard
+GIGABYTE,SKU-241024415,8290.0,GIGABYTE,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek Audio Codec,2/4/5.1/7.1-channel,"2 x PCIe 4.0 x16 Slot
+1 x PCIe 5.0 x8 slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+4 x USB 2.0 ports
+2 x antenna connectors (2T2R)
+2 x Audio jacks
+1 x Optical S/PDIF out
+1 x RJ-45 port
+3 x USB 3.2 Gen 1 Type-A ports
+2 x USB 3.2 Gen 2 Type-A ports
+1 x USB4 40Gbps Type-C",Realtek 2.5GbE LAN,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/24415/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-gigabyte-z890-gaming-x-wifi7-(rev-1.1)-(3y),2025-09-18 04:22:19.412830+07:00,Mainboard
+MSI,SKU-241024731,8490.0,MSI,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC897 Codec,7.1-Channel High Definition Audio,"1 x PCIe 5.0 x16 Slot
+2 x PCIe 4.0 x16 Slot
+1 x PCIe 4.0 x1 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+2 x Wi-Fi/Bluetooth
+1 x Flash BIOS button
+1 x PS/2 Keyboard/Mouse combo port
+2 x USB 3.2 Gen 1 5Gbps Type-A
+1 x USB 10Gbps Type-A
+1 x USB 10Gbps Type-C
+1 x Thunderbolt 4 (USB Type-C)
+1 x 5G LAN",Realtek RTL8126,100/1000/2500/5000 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/24731/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-msi-pro-z890-p-wifi-(3y),2025-09-18 04:22:23.653570+07:00,Mainboard
+MSI,SKU-250330083,8490.0,MSI,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek® ALC897 Codec,7.1-Channel High Definition Audio,"1 x PCIe 3.0 x16 Slot
+1 x PCIe 5.0 x16 Slot
+2 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+3 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+3 x Audio jacks
+2 x Wi-Fi/Bluetooth
+1 x 2.5G LAN
+1 x USB 20Gbps Type-C
+2 x USB 5Gbps Type-A
+4 x USB 5Gbps Type-A
+1 x Thunderbolt 4 (USB Type-C)",Realtek 8125D 2.5Gbps LAN,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/30083/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-msi-pro-z890-s-wifi-(3y),2025-09-18 04:22:27.776157+07:00,Mainboard
+ASROCK,SKU-250331214,8490.0,ASROCK,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC1220 Audio Codec,7.1 CH HD Audio with Content Protection,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 5.0 x16 Slot","2 x SATA3 6Gb/s port(s)
+3 x M.2 Socket","1 x HDMI™ port
+2 x Antenna Ports
+1 x Optical S/PDIF out
+1 x RJ-45 port
+6 x USB 2.0 ports
+1 x BIOS FlashBack button
+4 x USB 3.2 Gen 1 Type-A ports
+2 x Gold-plated audio jacks
+2 x USB4 40Gbps Type-C",Realtek Dragon RTL8125BG,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/31214/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asrock-x870-pro-rs-wifi-(3y),2025-09-18 04:22:31.929358+07:00,Mainboard
+ASUS,SKU-240923506,8500.0,ASUS,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,Realtek® Audio CODEC,7.1 Surround Sound High Definition Audio,"1 x PCIe 5.0 x16 Slot
+2 x PCIe 4.0 x16 Slot","2 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x BIOS FlashBack button
+1 x Realtek 2.5Gb Ethernet port
+1 x USB 10Gbps Type-A
+3 x USB 5Gbps Type-A
+2 x USB4 40Gbps Type-C",Realtek 2.5Gb Ethernet,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/23506/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asus-prime-x870-p-csm-(3y),2025-09-18 04:22:36.061564+07:00,Mainboard
+MSI,SKU-250127593,9900.0,MSI,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek® ALC4080 codec,7.1-Channel USB High Performance Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x16 Slot
+1 x PCIe 5.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+1 x LAN port
+2 x Audio jacks
+1 x Clear CMOS button
+2 x Antenna Ports
+1 x Optical S/PDIF out
+1 x Flash BIOS button
+2 x USB 10Gbps Type-A
+1 x USB 10Gbps Type-C
+3 x USB 5Gbps Type-A
+2 x USB4 40Gbps Type-C",Realtek 8126-CG 5G LAN,100/1000/2500/5000 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/27593/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-msi-mag-x870-tomahawk-wifi-(3y),2025-09-18 04:22:40.226723+07:00,Mainboard
+ASUS,SKU-241024402,9990.0,ASUS,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,Realtek® Audio CODEC,7.1 Surround Sound High Definition Audio,"1 x PCIe 5.0 x16 Slot
+3 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+1 x Realtek 2.5Gb Ethernet port
+1 x USB 10Gbps Type-A
+2 x USB 5Gbps Type-A
+1 x Thunderbolt 4 (USB Type-C)",Realtek 2.5Gb Ethernet,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/24402/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-asus-prime-z890-p-wifi-csm,2025-09-18 04:22:52.706256+07:00,Mainboard
+ASUS,SKU-240923505,10300.0,ASUS,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,Realtek® Audio CODEC,7.1 Surround Sound High Definition Audio,"1 x PCIe 5.0 x16 Slot
+3 x PCIe 4.0 x16 Slot","2 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+1 x Realtek 2.5Gb Ethernet port
+1 x USB 10Gbps Type-A
+3 x USB 5Gbps Type-A
+2 x USB4 40Gbps Type-C",Realtek 2.5Gb Ethernet,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/23505/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asus-prime-x870-p-wifi-csm-(3y),2025-09-18 04:22:56.714861+07:00,Mainboard
+GIGABYTE,SKU-241024404,10390.0,GIGABYTE,,LGA 1851,Intel® Z890,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC1220 Audio Codec,2/4/5.1/7.1-channel,"1 x PCIe 5.0 x16 Slot
+2 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+4 x USB 2.0 ports
+2 x antenna connectors (2T2R)
+2 x Audio jacks
+1 x Optical S/PDIF out
+1 x RJ-45 port
+3 x USB 3.2 Gen 1 Type-A ports
+2 x USB 3.2 Gen 2 Type-A ports
+1 x Thunderbolt 4 (USB Type-C)",Realtek 2.5Gb Ethernet,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/24404/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-gigabyte-z890-aorus-elite-wifi7-(rev-1.0)-(3y),2025-09-18 04:23:00.818374+07:00,Mainboard
+GIGABYTE,SKU-241024408,10390.0,GIGABYTE,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC1220 Audio Codec,2/4/5.1/7.1-channel,"1 x PCIe 5.0 x16 Slot
+2 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+4 x USB 2.0 ports
+2 x antenna connectors (2T2R)
+2 x Audio jacks
+1 x Optical S/PDIF out
+1 x RJ-45 port
+3 x USB 3.2 Gen 1 Type-A ports
+2 x USB 3.2 Gen 2 Type-A ports
+1 x Thunderbolt 4 (USB Type-C)",Realtek 2.5GbE LAN,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/24408/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-gigabyte-z890-aorus-elite-wifi7-ice-(rev-1.1)-(3y),2025-09-18 04:23:15.336266+07:00,Mainboard
+GIGABYTE,SKU-250635232,10390.0,GIGABYTE,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,256GB,Integrated Graphics Processor-Intel® HD Graphics support,ALC1220 Codec,2/4/5.1/7.1-channel,"1 x PCIe 5.0 x16 Slot
+2 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+3 x USB 3.2 Gen 1 ports
+4 x USB 2.0 ports
+1 x Optical S/PDIF Out connector
+2 x antenna connectors (2T2R)
+2 x Audio jacks
+1 x RJ-45 port
+2 x USB 3.2 Gen 2 Type-A ports
+1 x Thunderbolt 4 (USB Type-C)",Realtek 2.5GbE LAN,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/35232/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-gigabyte-z890-aorus-elite-wifi7-(rev-1.1)-(3y),2025-09-18 04:23:19.440375+07:00,Mainboard
+ASROCK,SKU-240923503,10490.0,ASROCK,"AMD Ryzen 7000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 9000 Series",AM5,AMD X870,4 x DIMM,DDR5,256GB,Integrated AMD RDNA™ graphics,Realtek ALC4082 Codec,7.1 CH HD Audio with Content Protection,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 5.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+3 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+1 x Antenna Ports
+1 x Optical S/PDIF out
+1 x RJ-45 port
+1 x BIOS FlashBack button
+3 x USB 3.2 Gen 1 Type-A ports
+2 x USB 10Gbps Type-A
+2 x Gold-plated audio jacks
+2 x USB4 40Gbps Type-C",Realtek Dragon RTL8125BG,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/23503/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asrock-x870-steel-legend-wifi-(3y),2025-09-18 04:23:23.481720+07:00,Mainboard
+GIGABYTE,SKU-250228900,10590.0,GIGABYTE,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD B850,2 x DIMM,DDR5,128GB,Integrated AMD RDNA™ graphics,Realtek® ALC4080 codec,2-channel High Definition Audio,1 x PCIe 5.0 x16 Slot,"2 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x HDMI™ port
+2 x USB 2.0 ports
+2 x antenna connectors (2T2R)
+2 x Audio jacks
+1 x Q-Flash Plus button
+1 x RJ-45 port
+1 x USB 3.2 Gen 2 Type C port
+2 x USB 3.2 Gen 2 Type-A ports
+2 x USB 3.2 Gen 1 Type-A ports",Realtek 2.5GbE LAN,100/1000/2500 Mbps,17.0 cm x 17.0 cm,24+8 Pin,Mini-ITX,3 Years,https://ihavecpu.com/product/28900/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-gigabyte-b850i-aorus-pro-(3y),2025-09-18 04:23:27.558845+07:00,Mainboard
+ASUS,SKU-241024262,10600.0,ASUS,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,Realtek® Audio CODEC,7.1 Surround Sound High Definition Audio,"1 x PCIe 5.0 x16 Slot
+3 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+4 x USB 2.0 ports
+3 x Audio jacks
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+1 x Realtek 2.5Gb Ethernet port
+1 x USB 20Gbps Type-C
+3 x USB 10Gbps Type-A",Realtek 2.5Gb Ethernet,10/100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/24262/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-asus-z890-ayw-gaming-wifi-w-(3y),2025-09-18 04:23:31.629540+07:00,Mainboard
+GIGABYTE,SKU-241126185,11790.0,GIGABYTE,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC1220,2/4/5.1/7.1-channel,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x16 Slot
+1 x PCIe 5.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+1 x Optical S/PDIF Out connector
+2 x Audio jacks
+2 x Antenna Ports
+1 x Q-Flash Plus button
+1 x RJ-45 port
+2 x USB 3.2 Gen 2 Type-A ports
+4 x USB 3.2 Gen 1 Type-A ports
+2 x USB4 40Gbps Type-C",Realtek 2.5GbE LAN,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/26185/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-gigabyte-x870-aorus-elite-wifi7-ice-(rev.1.1)-(3y),2025-09-18 04:23:35.724338+07:00,Mainboard
+GIGABYTE,SKU-241126186,11790.0,GIGABYTE,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC1220,2/4/5.1/7.1-channel,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 3.0 x16 Slot
+1 x PCIe 5.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x HDMI™ port
+4 x USB 2.0 ports
+1 x Optical S/PDIF Out connector
+2 x Audio jacks
+2 x Antenna Ports
+1 x Q-Flash Plus button
+1 x RJ-45 port
+2 x USB 3.2 Gen 2 Type-A ports
+4 x USB 3.2 Gen 1 Type-A ports
+2 x USB4 40Gbps Type-C",Realtek 2.5GbE LAN,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/26186/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-gigabyte-x870-aorus-elite-wifi7-(rev.1.1)-(3y),2025-09-18 04:23:39.825404+07:00,Mainboard
+ASUS,SKU-240923507,11960.0,ASUS,"AMD Ryzen 7000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 9000 Series",AM5,AMD X870,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,Realtek ALC1220P Codec,7.1 Surround Sound High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 5.0 x16 Slot","2 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","2 x HDMI™ ports
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+1 x Realtek 2.5Gb Ethernet port
+1 x USB 2.0 Type-A port
+3 x USB 10Gbps Type-A
+4 x USB 5Gbps Type-A
+5 x Audio jacks
+2 x USB4 40Gbps Type-C",Realtek 2.5Gb Ethernet,10/100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/23507/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asus-tuf-gaming-x870-plus-wifi-(3y),2025-09-18 04:23:43.913668+07:00,Mainboard
+ASROCK,SKU-241125630,12590.0,ASROCK,CORE ULTRA,LGA 1851,Intel® Z890,2 x DIMM,DDR5,128GB,Requires a CPU With Integrated Graphics.,Realtek ALC4082 Codec,7.1 CH HD Audio with Content Protection,1 x PCIe 5.0 x16 Slot,"2 x SATA3 6Gb/s port(s)
+3 x M.2 Socket","1 x HDMI™ port
+2 x Antenna Ports
+1 x Optical S/PDIF out
+1 x RJ-45 port
+1 x BIOS FlashBack button
+6 x USB 10Gbps Type-A
+2 x Gold-plated audio jacks
+2 x Thunderbolt 4 (USB Type-C)",Realtek RTL8126,100/1000/2500/5000 Mbps,17.0 cm x 17.0 cm,24+8 Pin,Mini-ITX,3 Years,https://ihavecpu.com/product/25630/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-asrock-z890i-nova-wifi-(3y),2025-09-18 04:23:47.967802+07:00,Mainboard
+ASUS,SKU-250329859,14800.0,ASUS,CORE ULTRA,LGA 1851,Intel® Z890,2 x DIMM,DDR5,128GB,Requires a CPU With Integrated Graphics.,ROG Strix Hive II,,1 x PCIe 5.0 x16 Slot,"2 x SATA3 6Gb/s port(s)
+2 x M.2 Socket","1 x HDMI™ port
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+1 x Intel® 2.5Gb Ethernet port
+2 x USB 2.0 Type-A ports
+1 x USB 20Gbps Type-C
+3 x USB 10Gbps Type-A
+1 x USB 5Gbps Type-A
+2 x Thunderbolt 4 (USB Type-C)",Intel 2.5Gb Ethernet,100/1000/2500 Mbps,17.0 cm x 17.0 cm,24+8 Pin,Micro-ATX,3 Years,https://ihavecpu.com/product/29859/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-asus-rog-strix-z890-i-gaming-wifi-(3y),2025-09-18 04:24:00.412733+07:00,Mainboard
+MSI,SKU-250127592,14990.0,MSI,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek® ALC4080 codec,7.1-Channel USB High Performance Audio,"1 x PCIe 4.0 x16 Slot
+2 x PCIe 5.0 x16 Slots","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x HDMI™ port
+2 x Audio jacks
+1 x Clear CMOS button
+2 x Antenna Ports
+1 x Optical S/PDIF out
+1 x BIOS FlashBack button
+2 x PS/2 Keyboard/Mouse port
+1 x Smart button
+2 x USB 10Gbps Type-C
+2 x USB4 40Gbps Type-C
+9 x USB 10Gbps Type-A","Realtek 8125 2.5Gbps LAN
+Realtek 8126 5Gbps LAN","100/1000/2500 Mbps
+100/1000/2500/5000 Mbps",30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/27592/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-msi-mpg-x870e-carbon-wifi-(3y),2025-09-18 04:24:14.952375+07:00,Mainboard
+GIGABYTE,SKU-241024405,15990.0,GIGABYTE,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC1220 Audio Codec,2/4/5.1/7.1-channel,"1 x PCIe 5.0 x16 Slot
+2 x PCIe 4.0 x16 Slot","4 x SATA3 6Gb/s port(s)
+5 x M.2 Socket","4 x USB 2.0 ports
+2 x antenna connectors (2T2R)
+2 x Audio jacks
+1 x Optical S/PDIF out
+1 x RJ-45 port
+2 x USB 3.2 Gen 2 Type-A ports
+4 x USB 3.2 Gen 1 Type-A ports
+2 x Thunderbolt 4 (USB Type-C)",Realtek 5Gb Ethernet,100/1000/2500/5000 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/24405/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-gigabyte-z890-aorus-pro-ice-(rev-1.0)-(3y),2025-09-18 04:24:19.149908+07:00,Mainboard
+ASUS,SKU-240923510,16700.0,ASUS,"AMD Ryzen 7000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 9000 Series",AM5,AMD X870,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,ROG SupremeFX ALC4080,7.1 Surround Sound High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 5.0 x16 Slot","2 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x HDMI™ port
+2 x Audio jacks
+1 x Clear CMOS button
+1 x Optical S/PDIF out
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+1 x Intel® 2.5Gb Ethernet port
+5 x USB 10Gbps Type-A
+1 x USB 10Gbps Type-C
+4 x USB 5Gbps Type-A
+2 x USB4 40Gbps Type-C",Intel 2.5Gb Ethernet,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/23510/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asus-rog-strix-x870-a-gaming-wifi-(3y),2025-09-18 04:24:23.267268+07:00,Mainboard
+ASUS,SKU-240923527,17100.0,ASUS,"AMD Ryzen 7000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 9000 Series",AM5,AMD X870,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,Realtek ALC1220P Codec,7.1 Surround Sound High Definition Audio,"1 x PCIe 4.0 x16 Slot
+2 x PCIe 5.0 x16 Slots","4 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+3 x Audio jacks
+1 x Clear CMOS button
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+1 x Intel® 2.5Gb Ethernet port
+1 x USB 2.0 Type-A port
+1 x USB 20Gbps Type-C
+7 x USB 10Gbps Type-A
+2 x USB4 40Gbps Type-C
+1 x HDMITM port
+1 x Marvell® AQtion 10Gb Ethernet","Intel 2.5Gb Ethernet
+Marvell AQtion 10Gb Ethernet","100/1000/2500 Mbps
+100/1000/2500/5000/10000 Mbps",30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/23527/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asus-proart-x870e-creator-wifi-(3y),2025-09-18 04:24:27.361909+07:00,Mainboard
+ASUS,SKU-240923509,17900.0,ASUS,"AMD Ryzen 7000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 9000 Series",AM5,AMD X870,4 x DIMM,DDR5,192GB,Requires a CPU With Integrated Graphics.,ROG SupremeFX ALC4080,7.1 Surround Sound High Definition Audio,"1 x PCIe 4.0 x16 Slot
+1 x PCIe 5.0 x16 Slot","2 x SATA3 6Gb/s port(s)
+4 x M.2 Socket","1 x DisplayPort
+1 x HDMI™ port
+2 x Audio jacks
+1 x Clear CMOS button
+1 x Optical S/PDIF out
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+1 x Intel® 2.5Gb Ethernet port
+5 x USB 10Gbps Type-A
+1 x USB 10Gbps Type-C
+4 x USB 5Gbps Type-A
+2 x USB4 40Gbps Type-C",Intel 2.5Gb Ethernet,100/1000/2500 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/23509/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-asus-rog-strix-x870-f-gaming-wifi-(3y),2025-09-18 04:24:31.468510+07:00,Mainboard
+ASUS,SKU-241024288,25300.0,ASUS,CORE ULTRA,LGA 1851,Intel® Z890,2 x DIMM,DDR5,96GB,Requires a CPU With Integrated Graphics.,ROG SupremeFX ALC4080,7.1 Surround Sound High Definition Audio,"2 x PCIe 5.0 x16 Slots
+2 x PCIe 4.0 x4 slots","4 x SATA3 6Gb/s port(s)
+6 x M.2 Socket","1 x Clear CMOS button
+1 x Optical S/PDIF out
+1 x BIOS FlashBack button
+1 x Wi-Fi Module
+1 x PS/2 Keyboard/Mouse combo port
+1 x Realtek 5Gb Ethernet port
+1 x USB 20Gbps Type-C
+4 x USB 10Gbps Type-A
+4 x USB 5Gbps Type-A
+2 x Gold-plated audio jacks
+2 x Thunderbolt 4 (USB Type-C)",Realtek 5Gb Ethernet,100/1000/2500/5000 Mbps,30.5 cm x 24.4 cm,24+8+8 Pin,ATX,3 Years,https://ihavecpu.com/product/24288/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-asus-rog-maximus-z890-apex,2025-09-18 04:24:35.549750+07:00,Mainboard
+MSI,SKU-250330456,53990.0,MSI,"AMD Ryzen 9000 Series
+AMD Ryzen 8000 Series
+AMD Ryzen 7000 Series",AM5,AMD X870,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC4082 Codec + ESS ES9280AQ Combo DAC/HPA,7.1-Channel USB High Performance Audio,"2 x PCIe 5.0 x16 Slots
+1 x PCIe 4.0 x4 slot","5 x SATA3 6Gb/s port(s)
+4 x SATA3 6Gb/s port(s)","2 x LAN port
+2 x Audio jacks
+1 x Clear CMOS button
+2 x Antenna Ports
+1 x Optical S/PDIF out
+1 x Flash BIOS button
+1 x Smart button
+5 x USB 10Gbps Type-C
+2 x USB4 40Gbps Type-C
+8 x USB 10Gbps Type-A","Realtek 8126 5Gbps LAN
+Marvell AQC113CS 10Gbps LAN","100/1000/2500/5000/10000 Mbps
+100/1000/2500/5000 Mbps",30.5 cm x 27.7cm,24+8+8 Pin,E-ATX,3 Years,https://ihavecpu.com/product/30456/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(am5)-msi-meg-x870e-godlike-(3y),2025-09-18 04:24:39.580253+07:00,Mainboard
+MSI,SKU-250330458,54990.0,MSI,CORE ULTRA,LGA 1851,Intel® Z890,4 x DIMM,DDR5,256GB,Requires a CPU With Integrated Graphics.,Realtek ALC4082 Codec + ESS ES9280AQ Combo DAC/HPA,7.1-Channel USB High Performance Audio,"2 x PCIe 5.0 x16 Slots
+1 x PCIe 4.0 x4 slot","4 x SATA3 6Gb/s port(s)
+8 x M.2 Socket","2 x LAN port
+2 x Audio jacks
+1 x Clear CMOS button
+2 x Antenna Ports
+1 x Optical S/PDIF out
+1 x Flash BIOS button
+1 x Smart button
+1 x USB 20Gbps Type-C
+5 x USB 10Gbps Type-C
+8 x USB 10Gbps Type-A
+1 x Thunderbolt 4 (USB Type-C)","Intel Killer E5000B 5G LAN
+Marvell AQC113CS 10Gbps LAN","100/1000/2500/5000/10000 Mbps
+100/1000/2500/5000 Mbps",30.5 cm x 27.7cm,24+8+8 Pin,E-ATX,3 Years,https://ihavecpu.com/product/30458/mainboard-(%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94)(1851)-msi-meg-z890-godlike-(3y),2025-09-18 04:24:43.741981+07:00,Mainboard
